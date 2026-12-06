@@ -256,7 +256,7 @@ function setChamber(next) {
   render();
 }
 
-fetch("data/report.json")
+fetch("data/report.json", { cache: "no-cache" })
   .then((r) => r.json())
   .then((d) => {
     data = d;

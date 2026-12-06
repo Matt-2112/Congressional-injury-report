@@ -71,7 +71,7 @@ const ordinal = (n) => {
 
 const bioguide = new URLSearchParams(location.search).get("m");
 
-fetch("/data/members.json")
+fetch("/data/members.json", { cache: "no-cache" })
   .then((r) => r.json())
   .then((d) => {
     const m = d.members.find((x) => x.bioguide === bioguide);

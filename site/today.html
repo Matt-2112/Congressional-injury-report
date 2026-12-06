@@ -77,7 +77,7 @@ function chamberCard(name, ch) {
   </section>`;
 }
 
-fetch("data/agenda.json")
+fetch("data/agenda.json", { cache: "no-cache" })
   .then((r) => r.json())
   .then((d) => {
     const dateStr = new Date(d.reportDate + "T12:00:00")

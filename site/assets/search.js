@@ -35,7 +35,7 @@
 
   async function load() {
     if (members) return;
-    const d = await fetch("/data/members.json").then((r) => r.json());
+    const d = await fetch("/data/members.json", { cache: "no-cache" }).then((r) => r.json());
     members = d.members;
   }
 
