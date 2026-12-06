@@ -1,53 +1,37 @@
 {
-  "generatedAt": "2026-12-06T02:53:00.732Z",
-  "reportDate": "2026-12-05",
+  "generatedAt": "2026-12-06T18:50:46.138Z",
+  "reportDate": "2026-12-06",
   "recordIssueDate": "2026-12-04",
   "available": true,
-  "headline": "Congress returns Monday with Ukraine support vote poised for the stretch—Senate to decide on H.R. 2913 cloture motion!",
+  "headline": "Congress returns Monday after a Friday wind-down with just two committees scheduled all week.",
   "chambers": {
     "senate": {
       "nextMeeting": "Monday, December 7 at 3:00 PM",
-      "lastSessionSummary": "The Senate was not in session on Friday, December 4. Senate stands adjourned until Monday afternoon.",
+      "lastSessionSummary": "The Senate was not in session on Friday, December 4, and stands adjourned. It will reconvene Monday afternoon to vote on S. Res. 979 for en bloc consideration of certain nominations, followed by a cloture motion vote on proceeding to H.R. 2913, the Ukraine Support Act.",
       "onTheFloor": [
         {
           "measure": "S. Res. 979",
           "title": "En bloc consideration of certain nominations",
-          "status": "vote scheduled for Monday"
+          "status": "adoption vote scheduled Monday"
         },
         {
           "measure": "H.R. 2913",
           "title": "Ukraine Support Act",
-          "status": "cloture vote on motion to proceed expected Monday"
+          "status": "cloture motion vote expected Monday"
         }
       ]
     },
     "house": {
       "nextMeeting": "Tuesday, December 8 at 12:00 PM",
-      "lastSessionSummary": "The House convened for just two minutes on Friday morning before adjourning. Seven bills and eight resolutions were introduced during the brief session.",
-      "onTheFloor": [
-        {
-          "measure": "H.R. 11235-11241",
-          "title": "Various public bills introduced",
-          "status": "introduced"
-        },
-        {
-          "measure": "H.J. Res. 223-228",
-          "title": "Various joint resolutions introduced",
-          "status": "introduced"
-        },
-        {
-          "measure": "H. Res. 1685-1686",
-          "title": "Various resolutions introduced",
-          "status": "introduced"
-        }
-      ]
+      "lastSessionSummary": "The House convened briefly on Friday, December 4, meeting at 10 a.m. and adjourning at 10:02 a.m. Seven new bills and eight resolutions were introduced during the pro forma session, with Representative Bost serving as Speaker pro tempore.",
+      "onTheFloor": []
     }
   },
   "committees": [
     {
       "chamber": "joint",
       "committee": "Commission on Security and Cooperation in Europe",
-      "topic": "Briefing on war spillover into Baltic States, focusing on drones, electronic warfare, and sabotage"
+      "topic": "Briefing on war spillover into the Baltic States, focusing on drones, electronic warfare, and sabotage"
     }
   ]
 }
