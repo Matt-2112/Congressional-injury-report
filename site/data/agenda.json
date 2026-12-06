@@ -1,88 +1,53 @@
 {
-  "generatedAt": "2026-11-19T18:55:07.768Z",
-  "reportDate": "2026-11-19",
-  "recordIssueDate": "2026-11-18",
+  "generatedAt": "2026-12-06T02:53:00.732Z",
+  "reportDate": "2026-12-05",
+  "recordIssueDate": "2026-12-04",
   "available": true,
-  "headline": "Senate advances Survivor Justice Tax Prevention Act post-cloture as anti-fraud bills move to victory lap!",
+  "headline": "Congress returns Monday with Ukraine support vote poised for the stretch—Senate to decide on H.R. 2913 cloture motion!",
   "chambers": {
     "senate": {
-      "nextMeeting": "Thursday, November 19 at 10:00 AM",
-      "lastSessionSummary": "The Senate continued floor debate on H.R. 2347, the Survivor Justice Tax Prevention Act, adopting a substitute amendment 69-27 and securing cloture 65-31 to advance the measure. Meanwhile, two anti-fraud bills cleared the chamber: the Financial Exploitation Prevention Act, which extends investment protections for seniors, and the Veterans Protection from Fraud Act, which enhances criminal penalties for crimes targeting veterans.",
+      "nextMeeting": "Monday, December 7 at 3:00 PM",
+      "lastSessionSummary": "The Senate was not in session on Friday, December 4. Senate stands adjourned until Monday afternoon.",
       "onTheFloor": [
         {
-          "measure": "H.R. 2347",
-          "title": "Survivor Justice Tax Prevention Act - exclude damages from sexual misconduct from gross income for tax purposes",
-          "status": "cloture invoked 65-31, post-cloture debate continues Thursday at 10 a.m."
+          "measure": "S. Res. 979",
+          "title": "En bloc consideration of certain nominations",
+          "status": "vote scheduled for Monday"
         },
         {
-          "measure": "H.R. 2478",
-          "title": "Financial Exploitation Prevention Act - protect seniors from financial exploitation in securities redemptions",
-          "status": "passed"
-        },
-        {
-          "measure": "S. 4445",
-          "title": "Veterans Protection from Fraud Act - enhance criminal penalties for crimes against veterans",
-          "status": "passed"
+          "measure": "H.R. 2913",
+          "title": "Ukraine Support Act",
+          "status": "cloture vote on motion to proceed expected Monday"
         }
       ]
     },
     "house": {
-      "nextMeeting": "Thursday, November 19 at 9:00 AM",
-      "lastSessionSummary": "The House passed the Earth MRI Reauthorization Act 396-14 under suspension of rules, reauthorizing the Earth Mapping Resources Initiative. The chamber also approved the Dismantle Foreign Scam Syndicates Act and the Settlement Agreement Information Database Act, while debate on the Preventive Health Savings Act was postponed for further consideration.",
+      "nextMeeting": "Tuesday, December 8 at 12:00 PM",
+      "lastSessionSummary": "The House convened for just two minutes on Friday morning before adjourning. Seven bills and eight resolutions were introduced during the brief session.",
       "onTheFloor": [
         {
-          "measure": "H.R. 9640",
-          "title": "Earth MRI Reauthorization Act - reauthorize the Earth Mapping Resources Initiative under Infrastructure Investment and Jobs Act",
-          "status": "passed 396-14"
+          "measure": "H.R. 11235-11241",
+          "title": "Various public bills introduced",
+          "status": "introduced"
         },
         {
-          "measure": "H.R. 5490",
-          "title": "Dismantle Foreign Scam Syndicates Act - establish task force to dismantle transnational criminal scam operations",
-          "status": "passed"
+          "measure": "H.J. Res. 223-228",
+          "title": "Various joint resolutions introduced",
+          "status": "introduced"
         },
         {
-          "measure": "H.R. 7934",
-          "title": "Settlement Agreement Information Database Act - require publication of settlement agreements",
-          "status": "passed"
-        },
-        {
-          "measure": "H.R. 4464",
-          "title": "Preventive Health Savings Act - amend Congressional Budget Act scoring of preventive health savings",
-          "status": "debate postponed"
+          "measure": "H. Res. 1685-1686",
+          "title": "Various resolutions introduced",
+          "status": "introduced"
         }
       ]
     }
   },
   "committees": [
     {
-      "chamber": "senate",
-      "committee": "Armed Services",
-      "topic": "Nominations of William Toti (Under Secretary of the Navy), Daniel Zimmerman and Richard Breckenridge (Assistant Secretaries of the Navy), and Arthur Miller (Assistant Secretary of the Navy)"
-    },
-    {
-      "chamber": "senate",
-      "committee": "Banking, Housing, and Urban Affairs",
-      "topic": "Nominations of Jeremy Wiggins (Assistant Secretary of Treasury), Matthew Jones (Assistant Secretary of HUD), David Slade and Michael Rigas (Export-Import Bank), plus Mark Aesch (Federal Transit Administrator) and others"
-    },
-    {
-      "chamber": "senate",
-      "committee": "Foreign Relations",
-      "topic": "Nominations of Elliott Hulse (CEO Millennium Challenge Corporation), Austin Holmes (Ambassador to Haiti), and Asa Pitt (Representative to Organization for the Prohibition of Chemical Weapons)"
-    },
-    {
-      "chamber": "house",
-      "committee": "Science, Space, and Technology",
-      "topic": "Hearing on space weather capabilities and America's ability to weather solar storms"
-    },
-    {
-      "chamber": "house",
-      "committee": "Veterans' Affairs",
-      "topic": "VA Electronic Health Record Modernization status update and go-live assessment"
-    },
-    {
-      "chamber": "house",
-      "committee": "Foreign Affairs - East Asia and the Pacific Subcommittee",
-      "topic": "China's dominance in pharmaceutical production and supply chain vulnerabilities"
+      "chamber": "joint",
+      "committee": "Commission on Security and Cooperation in Europe",
+      "topic": "Briefing on war spillover into Baltic States, focusing on drones, electronic warfare, and sabotage"
     }
   ]
 }
