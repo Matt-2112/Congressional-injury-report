@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-06T18:50:46.138Z",
-  "reportDate": "2026-12-06",
+  "generatedAt": "2026-12-07T23:56:43.892Z",
+  "reportDate": "2026-12-07",
   "recordIssueDate": "2026-12-04",
   "available": true,
-  "headline": "Congress returns Monday after a Friday wind-down with just two committees scheduled all week.",
+  "headline": "Congress returns Monday with Ukraine support and nominations on the agenda after a weekend recess!",
   "chambers": {
     "senate": {
       "nextMeeting": "Monday, December 7 at 3:00 PM",
-      "lastSessionSummary": "The Senate was not in session on Friday, December 4, and stands adjourned. It will reconvene Monday afternoon to vote on S. Res. 979 for en bloc consideration of certain nominations, followed by a cloture motion vote on proceeding to H.R. 2913, the Ukraine Support Act.",
+      "lastSessionSummary": "The Senate was not in session on Friday, December 4, 2026, and stands adjourned. The chamber is set to reconvene Monday with votes scheduled on nominations and Ukraine support measures.",
       "onTheFloor": [
         {
           "measure": "S. Res. 979",
-          "title": "En bloc consideration of certain nominations",
-          "status": "adoption vote scheduled Monday"
+          "title": "En Bloc Consideration of Certain Nominations",
+          "status": "vote scheduled for Monday"
         },
         {
           "measure": "H.R. 2913",
           "title": "Ukraine Support Act",
-          "status": "cloture motion vote expected Monday"
+          "status": "cloture vote on motion to proceed expected Monday"
         }
       ]
     },
     "house": {
       "nextMeeting": "Tuesday, December 8 at 12:00 PM",
-      "lastSessionSummary": "The House convened briefly on Friday, December 4, meeting at 10 a.m. and adjourning at 10:02 a.m. Seven new bills and eight resolutions were introduced during the pro forma session, with Representative Bost serving as Speaker pro tempore.",
+      "lastSessionSummary": "The House convened briefly on Friday for 2 minutes, with the Speaker appointing Representative Bost as Speaker pro tempore. Seven public bills and eight resolutions were introduced before the chamber adjourned.",
       "onTheFloor": []
     }
   },
