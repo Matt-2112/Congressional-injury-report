@@ -1,37 +1,78 @@
 {
-  "generatedAt": "2026-12-07T23:56:43.892Z",
-  "reportDate": "2026-12-07",
-  "recordIssueDate": "2026-12-04",
+  "generatedAt": "2026-12-08T22:05:22.970Z",
+  "reportDate": "2026-12-08",
+  "recordIssueDate": "2026-12-07",
   "available": true,
-  "headline": "Congress returns Monday with Ukraine support and nominations on the agenda after a weekend recess!",
+  "headline": "Senate passes four bills on aviation, parks, border security, and ZIP codes as debate over Saudi nuclear deal and judicial confirmations looms.",
   "chambers": {
     "senate": {
-      "nextMeeting": "Monday, December 7 at 3:00 PM",
-      "lastSessionSummary": "The Senate was not in session on Friday, December 4, 2026, and stands adjourned. The chamber is set to reconvene Monday with votes scheduled on nominations and Ukraine support measures.",
+      "nextMeeting": "Tuesday, December 8 at 10:00 AM",
+      "lastSessionSummary": "The Senate passed four substantive bills Monday: the Aviation Innovation and Global Competitiveness Act updating FAA type certification, the National Park System Long-Term Lease Investment Act, the Shadow Wolves Improvement Act enhancing border security programs, and the CIPZIP Act establishing a ZIP Code pilot program. The chamber also approved three commemorative resolutions and a resolution authorizing en bloc consideration of nominations.",
       "onTheFloor": [
         {
-          "measure": "S. Res. 979",
-          "title": "En Bloc Consideration of Certain Nominations",
-          "status": "vote scheduled for Monday"
+          "measure": "H.R. 2913",
+          "title": "Ukraine Support Act - authorize support for Ukraine",
+          "status": "Cloture motion ripening date TBD by Majority Leader"
         },
         {
-          "measure": "H.R. 2913",
-          "title": "Ukraine Support Act",
-          "status": "cloture vote on motion to proceed expected Monday"
+          "measure": "S.J. Res. 221",
+          "title": "Congressional disapproval of civilian nuclear cooperation agreement with Saudi Arabia",
+          "status": "Motion to proceed vote scheduled 5:30 PM Tuesday"
+        },
+        {
+          "measure": "Trevor Scott Pemberton nomination",
+          "title": "Confirmation vote for U.S. District Judge, Northern District of Oklahoma",
+          "status": "Cloture vote 11:30 AM Tuesday, confirmation vote 2:15 PM if cloture invoked"
+        },
+        {
+          "measure": "Zachary Paul West nomination",
+          "title": "Confirmation vote for U.S. District Judge, Eastern District of Oklahoma",
+          "status": "Cloture vote follows Pemberton vote"
         }
       ]
     },
     "house": {
       "nextMeeting": "Tuesday, December 8 at 12:00 PM",
-      "lastSessionSummary": "The House convened briefly on Friday for 2 minutes, with the Speaker appointing Representative Bost as Speaker pro tempore. Seven public bills and eight resolutions were introduced before the chamber adjourned.",
-      "onTheFloor": []
+      "lastSessionSummary": "The House was not in session on Monday, December 7. The chamber will reconvene Tuesday to consider measures under suspension of the rules.",
+      "onTheFloor": [
+        {
+          "measure": "Measures under suspension of the rules",
+          "title": "Various legislative business",
+          "status": "Scheduled for Tuesday consideration"
+        }
+      ]
     }
   },
   "committees": [
     {
-      "chamber": "joint",
-      "committee": "Commission on Security and Cooperation in Europe",
-      "topic": "Briefing on war spillover into the Baltic States, focusing on drones, electronic warfare, and sabotage"
+      "chamber": "senate",
+      "committee": "Committee on the Judiciary",
+      "topic": "Judicial nominations - business meeting to consider 11 district court nominees and 2 circuit court nominees including Gregory Todd Butler for Fifth Circuit and James Cody Hiland for Eighth Circuit, plus Arthur Kleinschmidt for Assistant Attorney General"
+    },
+    {
+      "chamber": "senate",
+      "committee": "Committee on Commerce, Science, and Transportation",
+      "topic": "Nominations - Peter Feldman for CPSC Commissioner, Christopher Mufarrige for Federal Trade Commissioner, Loren Smith Jr. for Assistant Secretary of Transportation"
+    },
+    {
+      "chamber": "senate",
+      "committee": "Committee on Energy and Natural Resources",
+      "topic": "Federal lands, conservation, and mineral resources - 25+ bills including border security land authorization, coal council reauthorization, and outdoor recreation"
+    },
+    {
+      "chamber": "house",
+      "committee": "Committee on Foreign Affairs - Europe Subcommittee",
+      "topic": "Baltic security crisis - hearing on escalation and security challenges in Baltic States including spillover from Ukraine conflict"
+    },
+    {
+      "chamber": "house",
+      "committee": "Committee on Homeland Security - Subcommittee on Transportation and Maritime Security",
+      "topic": "Drone threats to critical infrastructure - lessons from Ukraine, Iran, and emerging drone security challenges"
+    },
+    {
+      "chamber": "senate",
+      "committee": "Select Committee on Intelligence",
+      "topic": "Chinese transnational criminal organizations - hearings on organized crime affecting American citizens"
     }
   ]
 }

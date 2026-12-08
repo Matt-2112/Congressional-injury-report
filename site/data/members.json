@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:56:52.144Z",
+  "generatedAt": "2026-12-08T22:05:33.141Z",
   "sessionYear": 2026,
   "members": [
     {
@@ -12,9 +12,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 1,
-        "attended": 292,
+        "attended": 296,
         "pct": 99.7,
         "grade": "A+",
         "rank": 8,
@@ -32,25 +32,15 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 24,
-        "attended": 269,
-        "pct": 91.8,
+        "attended": 273,
+        "pct": 91.9,
         "grade": "B",
-        "rank": 92,
+        "rank": 91,
         "of": 100
       },
-      "status": {
-        "status": "QUESTIONABLE",
-        "note": "missed 3 of 6 votes on 2026-12-03",
-        "reason": null,
-        "detail": null,
-        "since": null,
-        "last7": {
-          "missed": 3,
-          "total": 14
-        }
-      }
+      "status": null
     },
     {
       "bioguide": "S000033",
@@ -62,12 +52,12 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 15,
-        "attended": 278,
+        "attended": 282,
         "pct": 94.9,
         "grade": "B+",
-        "rank": 72,
+        "rank": 73,
         "of": 100
       },
       "status": null
@@ -82,10 +72,10 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 19,
-        "attended": 274,
-        "pct": 93.5,
+        "attended": 278,
+        "pct": 93.6,
         "grade": "B+",
         "rank": 80,
         "of": 100
@@ -102,9 +92,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 1,
-        "attended": 292,
+        "attended": 296,
         "pct": 99.7,
         "grade": "A+",
         "rank": 8,
@@ -122,9 +112,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 7,
-        "attended": 286,
+        "attended": 290,
         "pct": 97.6,
         "grade": "A",
         "rank": 47,
@@ -142,9 +132,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 0,
-        "attended": 293,
+        "attended": 297,
         "pct": 100,
         "grade": "A+",
         "rank": 1,
@@ -162,10 +152,10 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 26,
-        "attended": 267,
-        "pct": 91.1,
+        "attended": 271,
+        "pct": 91.2,
         "grade": "B",
         "rank": 93,
         "of": 100
@@ -182,25 +172,15 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 20,
-        "attended": 273,
-        "pct": 93.2,
+        "attended": 277,
+        "pct": 93.3,
         "grade": "B+",
         "rank": 82,
         "of": 100
       },
-      "status": {
-        "status": "QUESTIONABLE",
-        "note": "missed 3 of 6 votes on 2026-12-03",
-        "reason": null,
-        "detail": null,
-        "since": null,
-        "last7": {
-          "missed": 3,
-          "total": 14
-        }
-      }
+      "status": null
     },
     {
       "bioguide": "M000355",
@@ -212,25 +192,15 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 92,
-        "attended": 201,
-        "pct": 68.6,
+        "attended": 205,
+        "pct": 69,
         "grade": "D",
         "rank": 100,
         "of": 100
       },
-      "status": {
-        "status": "QUESTIONABLE",
-        "note": "missed 3 of 6 votes on 2026-12-03",
-        "reason": null,
-        "detail": null,
-        "since": null,
-        "last7": {
-          "missed": 3,
-          "total": 14
-        }
-      }
+      "status": null
     },
     {
       "bioguide": "M001176",
@@ -242,15 +212,25 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
-        "missed": 3,
-        "attended": 290,
-        "pct": 99,
+        "eligible": 297,
+        "missed": 4,
+        "attended": 293,
+        "pct": 98.7,
         "grade": "A",
-        "rank": 21,
+        "rank": 28,
         "of": 100
       },
-      "status": null
+      "status": {
+        "status": "PROBABLE",
+        "note": "back on the floor after sitting out 2026-12-07",
+        "reason": null,
+        "detail": null,
+        "since": null,
+        "last7": {
+          "missed": 1,
+          "total": 17
+        }
+      }
     },
     {
       "bioguide": "R000122",
@@ -262,9 +242,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 0,
-        "attended": 293,
+        "attended": 297,
         "pct": 100,
         "grade": "A+",
         "rank": 1,
@@ -282,25 +262,15 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 20,
-        "attended": 273,
-        "pct": 93.2,
+        "attended": 277,
+        "pct": 93.3,
         "grade": "B+",
         "rank": 82,
         "of": 100
       },
-      "status": {
-        "status": "PROBABLE",
-        "note": "back on the floor after sitting out 2026-11-30",
-        "reason": null,
-        "detail": null,
-        "since": null,
-        "last7": {
-          "missed": 2,
-          "total": 14
-        }
-      }
+      "status": null
     },
     {
       "bioguide": "S001181",
@@ -312,10 +282,10 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 22,
-        "attended": 271,
-        "pct": 92.5,
+        "attended": 275,
+        "pct": 92.6,
         "grade": "B",
         "rank": 87,
         "of": 100
@@ -332,10 +302,10 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 31,
-        "attended": 262,
-        "pct": 89.4,
+        "attended": 266,
+        "pct": 89.6,
         "grade": "B-",
         "rank": 94,
         "of": 100
@@ -352,25 +322,15 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
-        "missed": 13,
-        "attended": 280,
-        "pct": 95.6,
+        "eligible": 297,
+        "missed": 14,
+        "attended": 283,
+        "pct": 95.3,
         "grade": "A-",
-        "rank": 69,
+        "rank": 70,
         "of": 100
       },
-      "status": {
-        "status": "QUESTIONABLE",
-        "note": "missed 3 of 6 votes on 2026-12-03",
-        "reason": null,
-        "detail": null,
-        "since": null,
-        "last7": {
-          "missed": 3,
-          "total": 14
-        }
-      }
+      "status": null
     },
     {
       "bioguide": "C001088",
@@ -382,25 +342,15 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 34,
-        "attended": 259,
-        "pct": 88.4,
+        "attended": 263,
+        "pct": 88.6,
         "grade": "B-",
         "rank": 95,
         "of": 100
       },
-      "status": {
-        "status": "QUESTIONABLE",
-        "note": "missed 3 of 6 votes on 2026-12-03",
-        "reason": null,
-        "detail": null,
-        "since": null,
-        "last7": {
-          "missed": 3,
-          "total": 14
-        }
-      }
+      "status": null
     },
     {
       "bioguide": "B001230",
@@ -412,9 +362,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 0,
-        "attended": 293,
+        "attended": 297,
         "pct": 100,
         "grade": "A+",
         "rank": 1,
@@ -432,10 +382,10 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 73,
-        "attended": 220,
-        "pct": 75.1,
+        "attended": 224,
+        "pct": 75.4,
         "grade": "C-",
         "rank": 99,
         "of": 100
@@ -452,15 +402,25 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
-        "missed": 23,
-        "attended": 270,
-        "pct": 92.2,
+        "eligible": 297,
+        "missed": 24,
+        "attended": 273,
+        "pct": 91.9,
         "grade": "B",
-        "rank": 90,
+        "rank": 91,
         "of": 100
       },
-      "status": null
+      "status": {
+        "status": "PROBABLE",
+        "note": "back on the floor after sitting out 2026-12-07",
+        "reason": null,
+        "detail": null,
+        "since": null,
+        "last7": {
+          "missed": 1,
+          "total": 17
+        }
+      }
     },
     {
       "bioguide": "B001277",
@@ -472,9 +432,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 3,
-        "attended": 290,
+        "attended": 294,
         "pct": 99,
         "grade": "A",
         "rank": 21,
@@ -492,9 +452,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 2,
-        "attended": 291,
+        "attended": 295,
         "pct": 99.3,
         "grade": "A+",
         "rank": 13,
@@ -512,9 +472,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 3,
-        "attended": 290,
+        "attended": 294,
         "pct": 99,
         "grade": "A",
         "rank": 21,
@@ -532,10 +492,10 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 19,
-        "attended": 274,
-        "pct": 93.5,
+        "attended": 278,
+        "pct": 93.6,
         "grade": "B+",
         "rank": 80,
         "of": 100
@@ -552,9 +512,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 6,
-        "attended": 287,
+        "attended": 291,
         "pct": 98,
         "grade": "A",
         "rank": 38,
@@ -572,10 +532,10 @@
       "district": null,
       "title": "President Pro Tempore of the Senate",
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 20,
-        "attended": 273,
-        "pct": 93.2,
+        "attended": 277,
+        "pct": 93.3,
         "grade": "B+",
         "rank": 82,
         "of": 100
@@ -592,9 +552,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 0,
-        "attended": 293,
+        "attended": 297,
         "pct": 100,
         "grade": "A+",
         "rank": 1,
@@ -612,9 +572,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 2,
-        "attended": 291,
+        "attended": 295,
         "pct": 99.3,
         "grade": "A+",
         "rank": 13,
@@ -632,9 +592,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 2,
-        "attended": 291,
+        "attended": 295,
         "pct": 99.3,
         "grade": "A+",
         "rank": 13,
@@ -652,12 +612,12 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 5,
-        "attended": 288,
+        "attended": 292,
         "pct": 98.3,
         "grade": "A",
-        "rank": 35,
+        "rank": 34,
         "of": 100
       },
       "status": null
@@ -672,12 +632,12 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 4,
-        "attended": 289,
-        "pct": 98.6,
+        "attended": 293,
+        "pct": 98.7,
         "grade": "A",
-        "rank": 29,
+        "rank": 28,
         "of": 100
       },
       "status": null
@@ -692,9 +652,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 8,
-        "attended": 285,
+        "attended": 289,
         "pct": 97.3,
         "grade": "A",
         "rank": 52,
@@ -712,12 +672,12 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 10,
-        "attended": 283,
+        "attended": 287,
         "pct": 96.6,
         "grade": "A-",
-        "rank": 62,
+        "rank": 60,
         "of": 100
       },
       "status": null
@@ -732,9 +692,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 3,
-        "attended": 290,
+        "attended": 294,
         "pct": 99,
         "grade": "A",
         "rank": 21,
@@ -752,25 +712,15 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 22,
-        "attended": 271,
-        "pct": 92.5,
+        "attended": 275,
+        "pct": 92.6,
         "grade": "B",
         "rank": 87,
         "of": 100
       },
-      "status": {
-        "status": "PROBABLE",
-        "note": "back on the floor after sitting out 2026-11-30",
-        "reason": null,
-        "detail": null,
-        "since": null,
-        "last7": {
-          "missed": 1,
-          "total": 14
-        }
-      }
+      "status": null
     },
     {
       "bioguide": "M001153",
@@ -782,10 +732,10 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 16,
-        "attended": 277,
-        "pct": 94.5,
+        "attended": 281,
+        "pct": 94.6,
         "grade": "B+",
         "rank": 77,
         "of": 100
@@ -802,23 +752,23 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
-        "missed": 42,
+        "eligible": 297,
+        "missed": 46,
         "attended": 251,
-        "pct": 85.7,
+        "pct": 84.5,
         "grade": "C+",
-        "rank": 97,
+        "rank": 98,
         "of": 100
       },
       "status": {
         "status": "IR",
-        "note": "missed all votes on 12 straight vote days — no announced return",
+        "note": "missed all votes on 14 straight vote days — no announced return",
         "reason": null,
         "detail": null,
         "since": "2026-11-09",
         "last7": {
-          "missed": 14,
-          "total": 14
+          "missed": 17,
+          "total": 17
         }
       }
     },
@@ -832,9 +782,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 7,
-        "attended": 286,
+        "attended": 290,
         "pct": 97.6,
         "grade": "A",
         "rank": 47,
@@ -852,10 +802,10 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 21,
-        "attended": 272,
-        "pct": 92.8,
+        "attended": 276,
+        "pct": 92.9,
         "grade": "B",
         "rank": 85,
         "of": 100
@@ -872,25 +822,15 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 17,
-        "attended": 276,
-        "pct": 94.2,
+        "attended": 280,
+        "pct": 94.3,
         "grade": "B+",
         "rank": 78,
         "of": 100
       },
-      "status": {
-        "status": "QUESTIONABLE",
-        "note": "missed 3 of 6 votes on 2026-12-03",
-        "reason": null,
-        "detail": null,
-        "since": null,
-        "last7": {
-          "missed": 3,
-          "total": 14
-        }
-      }
+      "status": null
     },
     {
       "bioguide": "S001150",
@@ -902,12 +842,12 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 15,
-        "attended": 278,
+        "attended": 282,
         "pct": 94.9,
         "grade": "B+",
-        "rank": 72,
+        "rank": 73,
         "of": 100
       },
       "status": null
@@ -922,9 +862,9 @@
       "district": null,
       "title": "Senate Minority Leader",
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 1,
-        "attended": 292,
+        "attended": 296,
         "pct": 99.7,
         "grade": "A+",
         "rank": 8,
@@ -942,9 +882,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 6,
-        "attended": 287,
+        "attended": 291,
         "pct": 98,
         "grade": "A",
         "rank": 38,
@@ -962,9 +902,9 @@
       "district": null,
       "title": "Senate Majority Leader",
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 0,
-        "attended": 293,
+        "attended": 297,
         "pct": 100,
         "grade": "A+",
         "rank": 1,
@@ -982,9 +922,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 2,
-        "attended": 291,
+        "attended": 295,
         "pct": 99.3,
         "grade": "A+",
         "rank": 13,
@@ -1002,15 +942,25 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
-        "missed": 8,
-        "attended": 285,
-        "pct": 97.3,
-        "grade": "A",
-        "rank": 52,
+        "eligible": 297,
+        "missed": 10,
+        "attended": 287,
+        "pct": 96.6,
+        "grade": "A-",
+        "rank": 60,
         "of": 100
       },
-      "status": null
+      "status": {
+        "status": "QUESTIONABLE",
+        "note": "missed 2 of 3 votes on 2026-12-08",
+        "reason": null,
+        "detail": null,
+        "since": null,
+        "last7": {
+          "missed": 2,
+          "total": 17
+        }
+      }
     },
     {
       "bioguide": "W000779",
@@ -1022,15 +972,25 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
-        "missed": 4,
-        "attended": 289,
-        "pct": 98.6,
+        "eligible": 297,
+        "missed": 5,
+        "attended": 292,
+        "pct": 98.3,
         "grade": "A",
-        "rank": 29,
+        "rank": 34,
         "of": 100
       },
-      "status": null
+      "status": {
+        "status": "PROBABLE",
+        "note": "back on the floor after sitting out 2026-12-07",
+        "reason": null,
+        "detail": null,
+        "since": null,
+        "last7": {
+          "missed": 1,
+          "total": 17
+        }
+      }
     },
     {
       "bioguide": "Y000064",
@@ -1042,9 +1002,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 2,
-        "attended": 291,
+        "attended": 295,
         "pct": 99.3,
         "grade": "A+",
         "rank": 13,
@@ -1062,12 +1022,12 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 4,
-        "attended": 289,
-        "pct": 98.6,
+        "attended": 293,
+        "pct": 98.7,
         "grade": "A",
-        "rank": 29,
+        "rank": 28,
         "of": 100
       },
       "status": null
@@ -1082,12 +1042,12 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 4,
-        "attended": 289,
-        "pct": 98.6,
+        "attended": 293,
+        "pct": 98.7,
         "grade": "A",
-        "rank": 29,
+        "rank": 28,
         "of": 100
       },
       "status": null
@@ -1102,9 +1062,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 3,
-        "attended": 290,
+        "attended": 294,
         "pct": 99,
         "grade": "A",
         "rank": 21,
@@ -1122,25 +1082,15 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 4,
-        "attended": 289,
-        "pct": 98.6,
+        "attended": 293,
+        "pct": 98.7,
         "grade": "A",
-        "rank": 29,
+        "rank": 28,
         "of": 100
       },
-      "status": {
-        "status": "QUESTIONABLE",
-        "note": "missed 3 of 6 votes on 2026-12-03",
-        "reason": null,
-        "detail": null,
-        "since": null,
-        "last7": {
-          "missed": 3,
-          "total": 14
-        }
-      }
+      "status": null
     },
     {
       "bioguide": "K000383",
@@ -1152,12 +1102,12 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 12,
-        "attended": 281,
-        "pct": 95.9,
+        "attended": 285,
+        "pct": 96,
         "grade": "A-",
-        "rank": 67,
+        "rank": 66,
         "of": 100
       },
       "status": null
@@ -1172,12 +1122,12 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 9,
-        "attended": 284,
-        "pct": 96.9,
+        "attended": 288,
+        "pct": 97,
         "grade": "A-",
-        "rank": 57,
+        "rank": 55,
         "of": 100
       },
       "status": null
@@ -1192,10 +1142,10 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 11,
-        "attended": 282,
-        "pct": 96.2,
+        "attended": 286,
+        "pct": 96.3,
         "grade": "A-",
         "rank": 63,
         "of": 100
@@ -1212,25 +1162,15 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 6,
-        "attended": 287,
+        "attended": 291,
         "pct": 98,
         "grade": "A",
         "rank": 38,
         "of": 100
       },
-      "status": {
-        "status": "PROBABLE",
-        "note": "back on the floor after sitting out 2026-11-30",
-        "reason": null,
-        "detail": null,
-        "since": null,
-        "last7": {
-          "missed": 1,
-          "total": 14
-        }
-      }
+      "status": null
     },
     {
       "bioguide": "C001098",
@@ -1242,12 +1182,12 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 5,
-        "attended": 288,
+        "attended": 292,
         "pct": 98.3,
         "grade": "A",
-        "rank": 35,
+        "rank": 34,
         "of": 100
       },
       "status": null
@@ -1262,9 +1202,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 7,
-        "attended": 286,
+        "attended": 290,
         "pct": 97.6,
         "grade": "A",
         "rank": 47,
@@ -1282,9 +1222,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 18,
-        "attended": 275,
+        "attended": 279,
         "pct": 93.9,
         "grade": "B+",
         "rank": 79,
@@ -1302,10 +1242,10 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 23,
-        "attended": 270,
-        "pct": 92.2,
+        "attended": 274,
+        "pct": 92.3,
         "grade": "B",
         "rank": 90,
         "of": 100
@@ -1322,12 +1262,12 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 9,
-        "attended": 284,
-        "pct": 96.9,
+        "attended": 288,
+        "pct": 97,
         "grade": "A-",
-        "rank": 57,
+        "rank": 55,
         "of": 100
       },
       "status": null
@@ -1342,10 +1282,10 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 11,
-        "attended": 282,
-        "pct": 96.2,
+        "attended": 286,
+        "pct": 96.3,
         "grade": "A-",
         "rank": 63,
         "of": 100
@@ -1362,25 +1302,15 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 39,
-        "attended": 254,
-        "pct": 86.7,
+        "attended": 258,
+        "pct": 86.9,
         "grade": "C+",
         "rank": 96,
         "of": 100
       },
-      "status": {
-        "status": "PROBABLE",
-        "note": "back on the floor after sitting out 2026-11-30",
-        "reason": null,
-        "detail": null,
-        "since": null,
-        "last7": {
-          "missed": 2,
-          "total": 14
-        }
-      }
+      "status": null
     },
     {
       "bioguide": "R000605",
@@ -1392,12 +1322,12 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 4,
-        "attended": 289,
-        "pct": 98.6,
+        "attended": 293,
+        "pct": 98.7,
         "grade": "A",
-        "rank": 29,
+        "rank": 28,
         "of": 100
       },
       "status": null
@@ -1412,9 +1342,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 2,
-        "attended": 291,
+        "attended": 295,
         "pct": 99.3,
         "grade": "A+",
         "rank": 13,
@@ -1432,9 +1362,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 6,
-        "attended": 287,
+        "attended": 291,
         "pct": 98,
         "grade": "A",
         "rank": 38,
@@ -1452,9 +1382,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 6,
-        "attended": 287,
+        "attended": 291,
         "pct": 98,
         "grade": "A",
         "rank": 38,
@@ -1472,9 +1402,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 8,
-        "attended": 285,
+        "attended": 289,
         "pct": 97.3,
         "grade": "A",
         "rank": 52,
@@ -1492,9 +1422,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 3,
-        "attended": 290,
+        "attended": 294,
         "pct": 99,
         "grade": "A",
         "rank": 21,
@@ -1512,9 +1442,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 2,
-        "attended": 291,
+        "attended": 295,
         "pct": 99.3,
         "grade": "A+",
         "rank": 13,
@@ -1532,9 +1462,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 2,
-        "attended": 291,
+        "attended": 295,
         "pct": 99.3,
         "grade": "A+",
         "rank": 13,
@@ -1552,15 +1482,25 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
-        "missed": 8,
-        "attended": 285,
-        "pct": 97.3,
-        "grade": "A",
-        "rank": 52,
+        "eligible": 297,
+        "missed": 10,
+        "attended": 287,
+        "pct": 96.6,
+        "grade": "A-",
+        "rank": 60,
         "of": 100
       },
-      "status": null
+      "status": {
+        "status": "QUESTIONABLE",
+        "note": "missed 2 of 3 votes on 2026-12-08",
+        "reason": null,
+        "detail": null,
+        "since": null,
+        "last7": {
+          "missed": 2,
+          "total": 17
+        }
+      }
     },
     {
       "bioguide": "C001114",
@@ -1572,9 +1512,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 13,
-        "attended": 280,
+        "attended": 284,
         "pct": 95.6,
         "grade": "A-",
         "rank": 69,
@@ -1592,23 +1532,23 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 21,
-        "attended": 272,
-        "pct": 92.8,
+        "attended": 276,
+        "pct": 92.9,
         "grade": "B",
         "rank": 85,
         "of": 100
       },
       "status": {
-        "status": "OUT",
-        "note": "missed all 6 votes on 2026-12-03",
+        "status": "PROBABLE",
+        "note": "back on the floor after sitting out 2026-12-03",
         "reason": null,
         "detail": null,
-        "since": "2026-12-03",
+        "since": null,
         "last7": {
           "missed": 6,
-          "total": 14
+          "total": 17
         }
       }
     },
@@ -1622,9 +1562,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 6,
-        "attended": 287,
+        "attended": 291,
         "pct": 98,
         "grade": "A",
         "rank": 38,
@@ -1642,9 +1582,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 14,
+        "eligible": 18,
         "missed": 0,
-        "attended": 14,
+        "attended": 18,
         "pct": 100,
         "grade": "A+",
         "rank": 1,
@@ -1662,9 +1602,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 3,
-        "attended": 290,
+        "attended": 294,
         "pct": 99,
         "grade": "A",
         "rank": 21,
@@ -1682,25 +1622,15 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 9,
-        "attended": 284,
-        "pct": 96.9,
+        "attended": 288,
+        "pct": 97,
         "grade": "A-",
-        "rank": 57,
+        "rank": 55,
         "of": 100
       },
-      "status": {
-        "status": "QUESTIONABLE",
-        "note": "missed 3 of 6 votes on 2026-12-03",
-        "reason": null,
-        "detail": null,
-        "since": null,
-        "last7": {
-          "missed": 3,
-          "total": 14
-        }
-      }
+      "status": null
     },
     {
       "bioguide": "S001217",
@@ -1712,9 +1642,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 1,
-        "attended": 292,
+        "attended": 296,
         "pct": 99.7,
         "grade": "A+",
         "rank": 8,
@@ -1732,12 +1662,12 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 9,
-        "attended": 284,
-        "pct": 96.9,
+        "attended": 288,
+        "pct": 97,
         "grade": "A-",
-        "rank": 57,
+        "rank": 55,
         "of": 100
       },
       "status": null
@@ -1752,23 +1682,23 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 22,
-        "attended": 271,
-        "pct": 92.5,
+        "attended": 275,
+        "pct": 92.6,
         "grade": "B",
         "rank": 87,
         "of": 100
       },
       "status": {
-        "status": "OUT",
-        "note": "missed all 6 votes on 2026-12-03",
+        "status": "PROBABLE",
+        "note": "back on the floor after sitting out 2026-12-03",
         "reason": null,
         "detail": null,
-        "since": "2026-12-03",
+        "since": null,
         "last7": {
           "missed": 6,
-          "total": 14
+          "total": 17
         }
       }
     },
@@ -1782,9 +1712,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 8,
-        "attended": 285,
+        "attended": 289,
         "pct": 97.3,
         "grade": "A",
         "rank": 52,
@@ -1802,15 +1732,25 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
-        "missed": 44,
-        "attended": 249,
-        "pct": 85,
+        "eligible": 297,
+        "missed": 45,
+        "attended": 252,
+        "pct": 84.8,
         "grade": "C+",
-        "rank": 98,
+        "rank": 97,
         "of": 100
       },
-      "status": null
+      "status": {
+        "status": "PROBABLE",
+        "note": "back on the floor after sitting out 2026-12-07",
+        "reason": null,
+        "detail": null,
+        "since": null,
+        "last7": {
+          "missed": 1,
+          "total": 17
+        }
+      }
     },
     {
       "bioguide": "H000273",
@@ -1822,10 +1762,10 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 11,
-        "attended": 282,
-        "pct": 96.2,
+        "attended": 286,
+        "pct": 96.3,
         "grade": "A-",
         "rank": 63,
         "of": 100
@@ -1842,12 +1782,12 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 14,
-        "attended": 279,
-        "pct": 95.2,
+        "attended": 283,
+        "pct": 95.3,
         "grade": "A-",
-        "rank": 71,
+        "rank": 70,
         "of": 100
       },
       "status": null
@@ -1862,9 +1802,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 6,
-        "attended": 287,
+        "attended": 291,
         "pct": 98,
         "grade": "A",
         "rank": 38,
@@ -1882,9 +1822,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 1,
-        "attended": 292,
+        "attended": 296,
         "pct": 99.7,
         "grade": "A+",
         "rank": 8,
@@ -1902,15 +1842,25 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
-        "missed": 11,
-        "attended": 282,
-        "pct": 96.2,
+        "eligible": 297,
+        "missed": 12,
+        "attended": 285,
+        "pct": 96,
         "grade": "A-",
-        "rank": 63,
+        "rank": 66,
         "of": 100
       },
-      "status": null
+      "status": {
+        "status": "PROBABLE",
+        "note": "back on the floor after sitting out 2026-12-07",
+        "reason": null,
+        "detail": null,
+        "since": null,
+        "last7": {
+          "missed": 2,
+          "total": 17
+        }
+      }
     },
     {
       "bioguide": "B001319",
@@ -1922,12 +1872,12 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 15,
-        "attended": 278,
+        "attended": 282,
         "pct": 94.9,
         "grade": "B+",
-        "rank": 72,
+        "rank": 73,
         "of": 100
       },
       "status": null
@@ -1942,9 +1892,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 3,
-        "attended": 290,
+        "attended": 294,
         "pct": 99,
         "grade": "A",
         "rank": 21,
@@ -1962,12 +1912,12 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 15,
-        "attended": 278,
+        "attended": 282,
         "pct": 94.9,
         "grade": "B+",
-        "rank": 72,
+        "rank": 73,
         "of": 100
       },
       "status": null
@@ -1982,9 +1932,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 7,
-        "attended": 286,
+        "attended": 290,
         "pct": 97.6,
         "grade": "A",
         "rank": 47,
@@ -2002,9 +1952,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 6,
-        "attended": 287,
+        "attended": 291,
         "pct": 98,
         "grade": "A",
         "rank": 38,
@@ -2022,9 +1972,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 7,
-        "attended": 286,
+        "attended": 290,
         "pct": 97.6,
         "grade": "A",
         "rank": 47,
@@ -2042,12 +1992,12 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 5,
-        "attended": 288,
+        "attended": 292,
         "pct": 98.3,
         "grade": "A",
-        "rank": 35,
+        "rank": 34,
         "of": 100
       },
       "status": null
@@ -2062,9 +2012,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 6,
-        "attended": 287,
+        "attended": 291,
         "pct": 98,
         "grade": "A",
         "rank": 38,
@@ -2082,12 +2032,12 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 12,
-        "attended": 281,
-        "pct": 95.9,
+        "attended": 285,
+        "pct": 96,
         "grade": "A-",
-        "rank": 67,
+        "rank": 66,
         "of": 100
       },
       "status": null
@@ -2102,9 +2052,9 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 0,
-        "attended": 293,
+        "attended": 297,
         "pct": 100,
         "grade": "A+",
         "rank": 1,
@@ -2122,12 +2072,12 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 293,
+        "eligible": 297,
         "missed": 9,
-        "attended": 284,
-        "pct": 96.9,
+        "attended": 288,
+        "pct": 97,
         "grade": "A-",
-        "rank": 57,
+        "rank": 55,
         "of": 100
       },
       "status": null
@@ -2142,11 +2092,11 @@
       "district": null,
       "title": null,
       "session": {
-        "eligible": 99,
+        "eligible": 103,
         "missed": 5,
-        "attended": 94,
-        "pct": 94.9,
-        "grade": "B+",
+        "attended": 98,
+        "pct": 95.1,
+        "grade": "A-",
         "rank": 72,
         "of": 100
       },

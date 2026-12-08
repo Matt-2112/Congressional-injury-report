@@ -1,10 +1,12 @@
 {
-  "generatedAt": "2026-12-07T23:56:43.848Z",
-  "reportDate": "2026-12-07",
+  "generatedAt": "2026-12-08T22:05:22.915Z",
+  "reportDate": "2026-12-08",
   "chambers": {
     "senate": {
-      "latestVoteDay": "2026-12-03",
+      "latestVoteDay": "2026-12-08",
       "voteDaysCovered": [
+        "2026-12-08",
+        "2026-12-07",
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
@@ -12,12 +14,10 @@
         "2026-11-20",
         "2026-11-19",
         "2026-11-18",
-        "2026-11-17",
-        "2026-11-16",
-        "2026-11-12"
+        "2026-11-17"
       ],
       "totalMembers": 100,
-      "activeCount": 97,
+      "activeCount": 99,
       "closeCalls": [
         {
           "id": "senate-119-2-291",
@@ -327,6 +327,106 @@
       ],
       "listed": [
         {
+          "bioguide": "M001169",
+          "name": "Christopher Murphy",
+          "last": "Murphy",
+          "party": "D",
+          "state": "CT",
+          "district": null,
+          "chamber": "senate",
+          "status": "IR",
+          "note": "missed all votes on 14 straight vote days — no announced return",
+          "since": "2026-11-09",
+          "streakDays": 14,
+          "latestDay": {
+            "date": "2026-12-08",
+            "missed": 3,
+            "total": 3
+          },
+          "last7": {
+            "missed": 17,
+            "total": 17
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "R000608",
+          "name": "Jacky Rosen",
+          "last": "Rosen",
+          "party": "D",
+          "state": "NV",
+          "district": null,
+          "chamber": "senate",
+          "status": "QUESTIONABLE",
+          "note": "missed 2 of 3 votes on 2026-12-08",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-08",
+            "missed": 2,
+            "total": 3
+          },
+          "last7": {
+            "missed": 2,
+            "total": 17
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "W000800",
+          "name": "Peter Welch",
+          "last": "Welch",
+          "party": "D",
+          "state": "VT",
+          "district": null,
+          "chamber": "senate",
+          "status": "QUESTIONABLE",
+          "note": "missed 2 of 3 votes on 2026-12-08",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-08",
+            "missed": 2,
+            "total": 3
+          },
+          "last7": {
+            "missed": 2,
+            "total": 17
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "B001243",
+          "name": "Marsha Blackburn",
+          "last": "Blackburn",
+          "party": "R",
+          "state": "TN",
+          "district": null,
+          "chamber": "senate",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-07",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-08",
+            "missed": 0,
+            "total": 3
+          },
+          "last7": {
+            "missed": 1,
+            "total": 17
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
           "bioguide": "K000377",
           "name": "Mark Kelly",
           "last": "Kelly",
@@ -334,18 +434,43 @@
           "state": "AZ",
           "district": null,
           "chamber": "senate",
-          "status": "OUT",
-          "note": "missed all 6 votes on 2026-12-03",
-          "since": "2026-12-03",
-          "streakDays": 1,
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-03",
+          "since": null,
+          "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-03",
-            "missed": 6,
-            "total": 6
+            "date": "2026-12-08",
+            "missed": 0,
+            "total": 3
           },
           "last7": {
             "missed": 6,
-            "total": 14
+            "total": 17
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "M001176",
+          "name": "Jeff Merkley",
+          "last": "Merkley",
+          "party": "D",
+          "state": "OR",
+          "district": null,
+          "chamber": "senate",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-07",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-08",
+            "missed": 0,
+            "total": 3
+          },
+          "last7": {
+            "missed": 1,
+            "total": 17
           },
           "reason": null,
           "detail": null,
@@ -359,343 +484,93 @@
           "state": "MN",
           "district": null,
           "chamber": "senate",
-          "status": "OUT",
-          "note": "missed all 6 votes on 2026-12-03",
-          "since": "2026-12-03",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-03",
-            "missed": 6,
-            "total": 6
-          },
-          "last7": {
-            "missed": 6,
-            "total": 14
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "M001169",
-          "name": "Christopher Murphy",
-          "last": "Murphy",
-          "party": "D",
-          "state": "CT",
-          "district": null,
-          "chamber": "senate",
-          "status": "IR",
-          "note": "missed all votes on 12 straight vote days — no announced return",
-          "since": "2026-11-09",
-          "streakDays": 12,
-          "latestDay": {
-            "date": "2026-12-03",
-            "missed": 6,
-            "total": 6
-          },
-          "last7": {
-            "missed": 14,
-            "total": 14
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "C001088",
-          "name": "Christopher A. Coons",
-          "last": "Coons",
-          "party": "D",
-          "state": "DE",
-          "district": null,
-          "chamber": "senate",
-          "status": "QUESTIONABLE",
-          "note": "missed 3 of 6 votes on 2026-12-03",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-03",
-            "missed": 3,
-            "total": 6
-          },
-          "last7": {
-            "missed": 3,
-            "total": 14
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "D000563",
-          "name": "Richard J. Durbin",
-          "last": "Durbin",
-          "party": "D",
-          "state": "IL",
-          "district": null,
-          "chamber": "senate",
-          "status": "QUESTIONABLE",
-          "note": "missed 3 of 6 votes on 2026-12-03",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-03",
-            "missed": 3,
-            "total": 6
-          },
-          "last7": {
-            "missed": 3,
-            "total": 14
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "G000555",
-          "name": "Kirsten E. Gillibrand",
-          "last": "Gillibrand",
-          "party": "D",
-          "state": "NY",
-          "district": null,
-          "chamber": "senate",
-          "status": "QUESTIONABLE",
-          "note": "missed 3 of 6 votes on 2026-12-03",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-03",
-            "missed": 3,
-            "total": 6
-          },
-          "last7": {
-            "missed": 3,
-            "total": 14
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "K000394",
-          "name": "Andy Kim",
-          "last": "Kim",
-          "party": "D",
-          "state": "NJ",
-          "district": null,
-          "chamber": "senate",
-          "status": "QUESTIONABLE",
-          "note": "missed 3 of 6 votes on 2026-12-03",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-03",
-            "missed": 3,
-            "total": 6
-          },
-          "last7": {
-            "missed": 3,
-            "total": 14
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "K000367",
-          "name": "Amy Klobuchar",
-          "last": "Klobuchar",
-          "party": "D",
-          "state": "MN",
-          "district": null,
-          "chamber": "senate",
-          "status": "QUESTIONABLE",
-          "note": "missed 3 of 6 votes on 2026-12-03",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-03",
-            "missed": 3,
-            "total": 6
-          },
-          "last7": {
-            "missed": 3,
-            "total": 14
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "M000355",
-          "name": "Mitch McConnell",
-          "last": "McConnell",
-          "party": "R",
-          "state": "KY",
-          "district": null,
-          "chamber": "senate",
-          "status": "QUESTIONABLE",
-          "note": "missed 3 of 6 votes on 2026-12-03",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-03",
-            "missed": 3,
-            "total": 6
-          },
-          "last7": {
-            "missed": 3,
-            "total": 14
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "P000595",
-          "name": "Gary C. Peters",
-          "last": "Peters",
-          "party": "D",
-          "state": "MI",
-          "district": null,
-          "chamber": "senate",
-          "status": "QUESTIONABLE",
-          "note": "missed 3 of 6 votes on 2026-12-03",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-03",
-            "missed": 3,
-            "total": 6
-          },
-          "last7": {
-            "missed": 3,
-            "total": 14
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "W000817",
-          "name": "Elizabeth Warren",
-          "last": "Warren",
-          "party": "D",
-          "state": "MA",
-          "district": null,
-          "chamber": "senate",
-          "status": "QUESTIONABLE",
-          "note": "missed 3 of 6 votes on 2026-12-03",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-03",
-            "missed": 3,
-            "total": 6
-          },
-          "last7": {
-            "missed": 3,
-            "total": 14
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "F000463",
-          "name": "Deb Fischer",
-          "last": "Fischer",
-          "party": "R",
-          "state": "NE",
-          "district": null,
-          "chamber": "senate",
           "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-11-30",
+          "note": "back on the floor after sitting out 2026-12-03",
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-03",
+            "date": "2026-12-08",
             "missed": 0,
-            "total": 6
+            "total": 3
           },
           "last7": {
-            "missed": 1,
-            "total": 14
+            "missed": 6,
+            "total": 17
           },
           "reason": null,
           "detail": null,
           "reasonSource": null
         },
         {
-          "bioguide": "M000934",
-          "name": "Jerry Moran",
-          "last": "Moran",
+          "bioguide": "T000278",
+          "name": "Tommy Tuberville",
+          "last": "Tuberville",
           "party": "R",
-          "state": "KS",
+          "state": "AL",
           "district": null,
           "chamber": "senate",
           "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-11-30",
+          "note": "back on the floor after sitting out 2026-12-07",
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-03",
+            "date": "2026-12-08",
             "missed": 0,
-            "total": 6
+            "total": 3
           },
           "last7": {
             "missed": 1,
-            "total": 14
+            "total": 17
           },
           "reason": null,
           "detail": null,
           "reasonSource": null
         },
         {
-          "bioguide": "R000584",
-          "name": "James E. Risch",
-          "last": "Risch",
-          "party": "R",
-          "state": "ID",
+          "bioguide": "W000790",
+          "name": "Raphael G. Warnock",
+          "last": "Warnock",
+          "party": "D",
+          "state": "GA",
           "district": null,
           "chamber": "senate",
           "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-11-30",
+          "note": "back on the floor after sitting out 2026-12-07",
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-03",
-            "missed": 1,
-            "total": 6
+            "date": "2026-12-08",
+            "missed": 0,
+            "total": 3
           },
           "last7": {
             "missed": 2,
-            "total": 14
+            "total": 17
           },
           "reason": null,
           "detail": null,
           "reasonSource": null
         },
         {
-          "bioguide": "T000476",
-          "name": "Thom Tillis",
-          "last": "Tillis",
-          "party": "R",
-          "state": "NC",
+          "bioguide": "W000779",
+          "name": "Ron Wyden",
+          "last": "Wyden",
+          "party": "D",
+          "state": "OR",
           "district": null,
           "chamber": "senate",
           "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-11-30",
+          "note": "back on the floor after sitting out 2026-12-07",
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-03",
+            "date": "2026-12-08",
             "missed": 0,
-            "total": 6
+            "total": 3
           },
           "last7": {
-            "missed": 2,
-            "total": 14
+            "missed": 1,
+            "total": 17
           },
           "reason": null,
           "detail": null,
