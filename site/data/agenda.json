@@ -1,44 +1,79 @@
 {
-  "generatedAt": "2026-12-08T22:05:22.970Z",
-  "reportDate": "2026-12-08",
-  "recordIssueDate": "2026-12-07",
+  "generatedAt": "2026-12-10T00:56:59.629Z",
+  "reportDate": "2026-12-09",
+  "recordIssueDate": "2026-12-08",
   "available": true,
-  "headline": "Senate passes four bills on aviation, parks, border security, and ZIP codes as debate over Saudi nuclear deal and judicial confirmations looms.",
+  "headline": "Senate passes 42 post office and site designations while postponing controversial Saudi nuclear agreement vote!",
   "chambers": {
     "senate": {
-      "nextMeeting": "Tuesday, December 8 at 10:00 AM",
-      "lastSessionSummary": "The Senate passed four substantive bills Monday: the Aviation Innovation and Global Competitiveness Act updating FAA type certification, the National Park System Long-Term Lease Investment Act, the Shadow Wolves Improvement Act enhancing border security programs, and the CIPZIP Act establishing a ZIP Code pilot program. The chamber also approved three commemorative resolutions and a resolution authorizing en bloc consideration of nominations.",
+      "nextMeeting": "Wednesday, December 9 at 10:00 AM",
+      "lastSessionSummary": "The Senate confirmed federal judge Trevor Scott Pemberton and advanced judge Zachary Paul West's nomination to close debate, clearing the path for a final vote. The chamber also passed 42 bills renaming postal facilities and designating national sites, including the Grand Village of the Natchez Indians National Heritage Area and anti-doping and peace corps measures. A motion to proceed to the U.S.-Saudi Arabia nuclear cooperation agreement failed 49-50.",
       "onTheFloor": [
         {
-          "measure": "H.R. 2913",
-          "title": "Ukraine Support Act - authorize support for Ukraine",
-          "status": "Cloture motion ripening date TBD by Majority Leader"
+          "measure": "S. Con. Res. 40",
+          "title": "Budget Resolution setting Congressional budget for fiscal year 2027",
+          "status": "Motion to proceed vote scheduled for 11:45 AM Wednesday"
         },
         {
           "measure": "S.J. Res. 221",
-          "title": "Congressional disapproval of civilian nuclear cooperation agreement with Saudi Arabia",
-          "status": "Motion to proceed vote scheduled 5:30 PM Tuesday"
-        },
-        {
-          "measure": "Trevor Scott Pemberton nomination",
-          "title": "Confirmation vote for U.S. District Judge, Northern District of Oklahoma",
-          "status": "Cloture vote 11:30 AM Tuesday, confirmation vote 2:15 PM if cloture invoked"
+          "title": "Congressional disapproval of U.S.-Saudi Arabia nuclear cooperation agreement",
+          "status": "Motion to proceed failed 49-50"
         },
         {
           "measure": "Zachary Paul West nomination",
-          "title": "Confirmation vote for U.S. District Judge, Eastern District of Oklahoma",
-          "status": "Cloture vote follows Pemberton vote"
+          "title": "United States District Judge for Eastern District of Oklahoma",
+          "status": "Cloture passed 53-44, final vote to be scheduled"
+        },
+        {
+          "measure": "S. 3878",
+          "title": "Grand Village of the Natchez Indians and Jefferson College National Park affiliation",
+          "status": "Passed"
+        },
+        {
+          "measure": "S. 233",
+          "title": "Restoring Confidence in the World Anti-Doping Agency Act",
+          "status": "Passed with amendments"
+        },
+        {
+          "measure": "S. 1939",
+          "title": "BARK Act providing protections for pet food donations",
+          "status": "Passed"
         }
       ]
     },
     "house": {
-      "nextMeeting": "Tuesday, December 8 at 12:00 PM",
-      "lastSessionSummary": "The House was not in session on Monday, December 7. The chamber will reconvene Tuesday to consider measures under suspension of the rules.",
+      "nextMeeting": "Wednesday, December 9 at 10:00 AM",
+      "lastSessionSummary": "The House passed 23 measures under suspension of the rules, including post office designations, the Terrorism Risk Insurance Program Reauthorization Act (379-23), and the Officer John Barnes Public Safety Officers' Benefit Program Expansion Act (392-8). Debate on the Theodore Roosevelt Presidential Library Act was postponed. The chamber also agreed to print a revised edition of the Rules and Manual.",
       "onTheFloor": [
         {
-          "measure": "Measures under suspension of the rules",
-          "title": "Various legislative business",
-          "status": "Scheduled for Tuesday consideration"
+          "measure": "S. 4395",
+          "title": "Terrorism Risk Insurance Program Reauthorization Act extending coverage for terror-related losses",
+          "status": "Passed 379-23"
+        },
+        {
+          "measure": "S. 3897",
+          "title": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act",
+          "status": "Passed 392-8"
+        },
+        {
+          "measure": "H.R. 10443",
+          "title": "American Procurement Improvement Act strengthening disability employment programs",
+          "status": "Passed"
+        },
+        {
+          "measure": "S. 2934",
+          "title": "Protecting Americans from Russian Litigation Act limiting civil actions affected by sanctions",
+          "status": "Passed"
+        },
+        {
+          "measure": "S. 675",
+          "title": "Theodore Roosevelt Presidential Library Act",
+          "status": "Debate under suspension postponed for further consideration"
+        },
+        {
+          "measure": "Various post office designations",
+          "title": "Multiple bills renaming postal facilities nationwide",
+          "status": "Passed under suspension"
         }
       ]
     }
@@ -46,33 +81,33 @@
   "committees": [
     {
       "chamber": "senate",
-      "committee": "Committee on the Judiciary",
-      "topic": "Judicial nominations - business meeting to consider 11 district court nominees and 2 circuit court nominees including Gregory Todd Butler for Fifth Circuit and James Cody Hiland for Eighth Circuit, plus Arthur Kleinschmidt for Assistant Attorney General"
+      "committee": "Energy and Natural Resources",
+      "topic": "Hearings on federal land management, national heritage areas, critical minerals strategy, and resource conservation bills including Oregon wilderness designations and Alaska Native land programs"
     },
     {
       "chamber": "senate",
-      "committee": "Committee on Commerce, Science, and Transportation",
-      "topic": "Nominations - Peter Feldman for CPSC Commissioner, Christopher Mufarrige for Federal Trade Commissioner, Loren Smith Jr. for Assistant Secretary of Transportation"
-    },
-    {
-      "chamber": "senate",
-      "committee": "Committee on Energy and Natural Resources",
-      "topic": "Federal lands, conservation, and mineral resources - 25+ bills including border security land authorization, coal council reauthorization, and outdoor recreation"
-    },
-    {
-      "chamber": "house",
-      "committee": "Committee on Foreign Affairs - Europe Subcommittee",
-      "topic": "Baltic security crisis - hearing on escalation and security challenges in Baltic States including spillover from Ukraine conflict"
-    },
-    {
-      "chamber": "house",
-      "committee": "Committee on Homeland Security - Subcommittee on Transportation and Maritime Security",
-      "topic": "Drone threats to critical infrastructure - lessons from Ukraine, Iran, and emerging drone security challenges"
+      "committee": "Veterans Affairs",
+      "topic": "Hearings examining management and implementation of VA's RISE initiative from blueprint to execution"
     },
     {
       "chamber": "senate",
       "committee": "Select Committee on Intelligence",
-      "topic": "Chinese transnational criminal organizations - hearings on organized crime affecting American citizens"
+      "topic": "Hearings on how China-linked transnational criminal organizations affect American citizens"
+    },
+    {
+      "chamber": "house",
+      "committee": "Rules Committee",
+      "topic": "Hearing on S. 4668 Protect College Sports Act and H.R. 11244 Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027"
+    },
+    {
+      "chamber": "house",
+      "committee": "Natural Resources Subcommittee on Federal Lands",
+      "topic": "Hearings on Wyoming public lands initiatives, land conveyances, rail-to-trails rights, and national park boundary adjustments"
+    },
+    {
+      "chamber": "house",
+      "committee": "Education and Workforce Subcommittee on Health, Employment, Labor, and Pensions",
+      "topic": "Hearing titled 'The Perfect Child: Big Bills, Bigger Questions'"
     }
   ]
 }
