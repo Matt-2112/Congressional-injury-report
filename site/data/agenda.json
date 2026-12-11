@@ -1,79 +1,74 @@
 {
-  "generatedAt": "2026-12-10T00:56:59.629Z",
-  "reportDate": "2026-12-09",
-  "recordIssueDate": "2026-12-08",
+  "generatedAt": "2026-12-11T03:23:52.506Z",
+  "reportDate": "2026-12-10",
+  "recordIssueDate": "2026-12-09",
   "available": true,
-  "headline": "Senate passes 42 post office and site designations while postponing controversial Saudi nuclear agreement vote!",
+  "headline": "Senate Democrats block budget resolution vote while House passes defense bill framework with integrated intel legislation—major holiday-break showdown looming for Trump priorities",
   "chambers": {
     "senate": {
-      "nextMeeting": "Wednesday, December 9 at 10:00 AM",
-      "lastSessionSummary": "The Senate confirmed federal judge Trevor Scott Pemberton and advanced judge Zachary Paul West's nomination to close debate, clearing the path for a final vote. The chamber also passed 42 bills renaming postal facilities and designating national sites, including the Grand Village of the Natchez Indians National Heritage Area and anti-doping and peace corps measures. A motion to proceed to the U.S.-Saudi Arabia nuclear cooperation agreement failed 49-50.",
+      "nextMeeting": "Thursday, December 10 at 10:00 AM",
+      "lastSessionSummary": "The Senate passed the Water Project Navigators Act (S. 3792) establishing a water navigation program and the Small County PILT Parity Act (S. 1175) expanding population tiers for federal payments to counties. Democrats rejected a budget resolution motion 40-58 and blocked cloture 45-50 on the Ukraine support bill (H.R. 2913), with Majority Leader Thune entering a motion to reconsider. The Charlotte Woodward Organ Transplant Discrimination Prevention Act advanced with a cloture vote scheduled for Friday.",
       "onTheFloor": [
         {
+          "measure": "S. 3792",
+          "title": "Water Project Navigators Act—establishes program to help states navigate federal water project requirements",
+          "status": "passed"
+        },
+        {
+          "measure": "S. 1175",
+          "title": "Small County PILT Parity Act—adds population tiers for federal land payments to counties",
+          "status": "passed"
+        },
+        {
           "measure": "S. Con. Res. 40",
-          "title": "Budget Resolution setting Congressional budget for fiscal year 2027",
-          "status": "Motion to proceed vote scheduled for 11:45 AM Wednesday"
+          "title": "Fiscal Year 2027 Budget Resolution",
+          "status": "motion to proceed rejected 40-58"
         },
         {
-          "measure": "S.J. Res. 221",
-          "title": "Congressional disapproval of U.S.-Saudi Arabia nuclear cooperation agreement",
-          "status": "Motion to proceed failed 49-50"
+          "measure": "H.R. 2913",
+          "title": "Ukraine Support Act—authorizes support for Ukraine",
+          "status": "cloture motion rejected 45-50; reconsideration motion pending"
         },
         {
-          "measure": "Zachary Paul West nomination",
-          "title": "United States District Judge for Eastern District of Oklahoma",
-          "status": "Cloture passed 53-44, final vote to be scheduled"
-        },
-        {
-          "measure": "S. 3878",
-          "title": "Grand Village of the Natchez Indians and Jefferson College National Park affiliation",
-          "status": "Passed"
-        },
-        {
-          "measure": "S. 233",
-          "title": "Restoring Confidence in the World Anti-Doping Agency Act",
-          "status": "Passed with amendments"
-        },
-        {
-          "measure": "S. 1939",
-          "title": "BARK Act providing protections for pet food donations",
-          "status": "Passed"
+          "measure": "H.R. 1520",
+          "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act—prohibits discrimination in organ transplant decisions based on disability",
+          "status": "cloture vote scheduled Friday, December 11"
         }
       ]
     },
     "house": {
-      "nextMeeting": "Wednesday, December 9 at 10:00 AM",
-      "lastSessionSummary": "The House passed 23 measures under suspension of the rules, including post office designations, the Terrorism Risk Insurance Program Reauthorization Act (379-23), and the Officer John Barnes Public Safety Officers' Benefit Program Expansion Act (392-8). Debate on the Theodore Roosevelt Presidential Library Act was postponed. The chamber also agreed to print a revised edition of the Rules and Manual.",
+      "nextMeeting": "Thursday, December 10 at 9:00 AM",
+      "lastSessionSummary": "The House passed 29 bills under suspension of the rules, including the Theodore Roosevelt Presidential Library Act (390-31), the Stop Insider Trading Act (296-126), and numerous national park and conservation measures. The chamber defeated an impeachment resolution against Trump 232-149 and failed to pass a congressional stock-trading ban (242-177). The House agreed to concur in Senate amendments on organ transplant protections and other measures.",
       "onTheFloor": [
         {
-          "measure": "S. 4395",
-          "title": "Terrorism Risk Insurance Program Reauthorization Act extending coverage for terror-related losses",
-          "status": "Passed 379-23"
+          "measure": "H.R. 11244",
+          "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027—authorizes defense appropriations and military personnel levels",
+          "status": "debate scheduled Thursday under closed rule"
         },
         {
-          "measure": "S. 3897",
-          "title": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act",
-          "status": "Passed 392-8"
+          "measure": "H.R. 11245",
+          "title": "Foreign Intelligence Accountability Act—reauthorizes FISA Title VII surveillance authorities",
+          "status": "debate scheduled Thursday, will be incorporated into H.R. 11244"
         },
         {
-          "measure": "H.R. 10443",
-          "title": "American Procurement Improvement Act strengthening disability employment programs",
-          "status": "Passed"
+          "measure": "S. 4668",
+          "title": "Protect College Sports Act of 2026—protects name, image, likeness rights for student athletes",
+          "status": "debate scheduled Thursday under closed rule"
         },
         {
-          "measure": "S. 2934",
-          "title": "Protecting Americans from Russian Litigation Act limiting civil actions affected by sanctions",
-          "status": "Passed"
+          "measure": "H.R. 11270",
+          "title": "Farm, Food, and National Security Act of 2026—reauthorizes USDA agricultural programs through fiscal year 2031",
+          "status": "debate scheduled Thursday under closed rule"
         },
         {
           "measure": "S. 675",
-          "title": "Theodore Roosevelt Presidential Library Act",
-          "status": "Debate under suspension postponed for further consideration"
+          "title": "Theodore Roosevelt Presidential Library Act—contributes federal funds to presidential library in North Dakota",
+          "status": "passed 390-31"
         },
         {
-          "measure": "Various post office designations",
-          "title": "Multiple bills renaming postal facilities nationwide",
-          "status": "Passed under suspension"
+          "measure": "H.R. 11235",
+          "title": "Stop Insider Trading Act—restricts stock trading by Congress members and their families",
+          "status": "passed 296-126"
         }
       ]
     }
@@ -81,33 +76,33 @@
   "committees": [
     {
       "chamber": "senate",
-      "committee": "Energy and Natural Resources",
-      "topic": "Hearings on federal land management, national heritage areas, critical minerals strategy, and resource conservation bills including Oregon wilderness designations and Alaska Native land programs"
+      "committee": "Armed Services",
+      "topic": "Nominations of Lieutenant General Patrick D. Frank (Commander, NORTHCOM/NORAD) and Lieutenant General David N. Miller Jr. (Commander, Space Command)"
     },
     {
       "chamber": "senate",
-      "committee": "Veterans Affairs",
-      "topic": "Hearings examining management and implementation of VA's RISE initiative from blueprint to execution"
-    },
-    {
-      "chamber": "senate",
-      "committee": "Select Committee on Intelligence",
-      "topic": "Hearings on how China-linked transnational criminal organizations affect American citizens"
+      "committee": "Homeland Security and Governmental Affairs",
+      "topic": "Nomination of Kirsten Davies to be National Cyber Director"
     },
     {
       "chamber": "house",
-      "committee": "Rules Committee",
-      "topic": "Hearing on S. 4668 Protect College Sports Act and H.R. 11244 Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027"
+      "committee": "Rules",
+      "topic": "Procedural rules for H.R. 11244 (Defense Authorization), H.R. 11245 (Foreign Intelligence), S. 4668 (College Sports), and H.R. 11270 (Farm Bill)"
     },
     {
       "chamber": "house",
-      "committee": "Natural Resources Subcommittee on Federal Lands",
-      "topic": "Hearings on Wyoming public lands initiatives, land conveyances, rail-to-trails rights, and national park boundary adjustments"
+      "committee": "Education and Workforce",
+      "topic": "College accreditation reform"
     },
     {
       "chamber": "house",
-      "committee": "Education and Workforce Subcommittee on Health, Employment, Labor, and Pensions",
-      "topic": "Hearing titled 'The Perfect Child: Big Bills, Bigger Questions'"
+      "committee": "Foreign Affairs—East Asia and Pacific Subcommittee",
+      "topic": "China's pharmaceutical supply chain dominance"
+    },
+    {
+      "chamber": "house",
+      "committee": "Transportation and Infrastructure",
+      "topic": "H.R. 11242 Coast Guard Support and Marine Safety Improvement Act markup"
     }
   ]
 }
