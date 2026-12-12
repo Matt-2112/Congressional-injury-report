@@ -1,74 +1,89 @@
 {
-  "generatedAt": "2026-12-11T03:23:52.506Z",
-  "reportDate": "2026-12-10",
-  "recordIssueDate": "2026-12-09",
+  "generatedAt": "2026-12-12T03:21:51.294Z",
+  "reportDate": "2026-12-11",
+  "recordIssueDate": "2026-12-10",
   "available": true,
-  "headline": "Senate Democrats block budget resolution vote while House passes defense bill framework with integrated intel legislation—major holiday-break showdown looming for Trump priorities",
+  "headline": "Senate passes 15 bills including AI toy safety and supersonic aviation, while House battles over defense and college sports on procedural votes",
   "chambers": {
     "senate": {
-      "nextMeeting": "Thursday, December 10 at 10:00 AM",
-      "lastSessionSummary": "The Senate passed the Water Project Navigators Act (S. 3792) establishing a water navigation program and the Small County PILT Parity Act (S. 1175) expanding population tiers for federal payments to counties. Democrats rejected a budget resolution motion 40-58 and blocked cloture 45-50 on the Ukraine support bill (H.R. 2913), with Majority Leader Thune entering a motion to reconsider. The Charlotte Woodward Organ Transplant Discrimination Prevention Act advanced with a cloture vote scheduled for Friday.",
+      "nextMeeting": "Friday, December 11 at 10:00 AM",
+      "lastSessionSummary": "The Senate passed 15 substantive bills on Thursday, including measures on aviation safety, obstetric care, agency guidance access, and AI-enabled toy studies. The chamber also confirmed federal judge nominee Zachary Paul West 51-46 and rejected a motion to discharge the Foreign Relations Committee on Venezuela human rights 46-50. Cloture votes on the Charlotte Woodward Organ Transplant Discrimination Prevention Act are scheduled to ripen Friday morning.",
       "onTheFloor": [
         {
-          "measure": "S. 3792",
-          "title": "Water Project Navigators Act—establishes program to help states navigate federal water project requirements",
-          "status": "passed"
-        },
-        {
-          "measure": "S. 1175",
-          "title": "Small County PILT Parity Act—adds population tiers for federal land payments to counties",
-          "status": "passed"
-        },
-        {
-          "measure": "S. Con. Res. 40",
-          "title": "Fiscal Year 2027 Budget Resolution",
-          "status": "motion to proceed rejected 40-58"
-        },
-        {
-          "measure": "H.R. 2913",
-          "title": "Ukraine Support Act—authorizes support for Ukraine",
-          "status": "cloture motion rejected 45-50; reconsideration motion pending"
-        },
-        {
           "measure": "H.R. 1520",
-          "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act—prohibits discrimination in organ transplant decisions based on disability",
-          "status": "cloture vote scheduled Friday, December 11"
+          "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act (legislative vehicle for continued appropriations)",
+          "status": "cloture motion vote expected Friday at 11:45 AM"
+        },
+        {
+          "measure": "S. 5171",
+          "title": "Children's Artificial Intelligence Toy Safety Act",
+          "status": "passed"
+        },
+        {
+          "measure": "S. 1759",
+          "title": "Supersonic Aviation Modernization Act",
+          "status": "passed"
+        },
+        {
+          "measure": "S. 2378",
+          "title": "SAFEGUARDS Act (aviation security checkpoint technology)",
+          "status": "passed"
+        },
+        {
+          "measure": "S. 5224",
+          "title": "Runway SAFE-T Act (airport driver training)",
+          "status": "passed"
+        },
+        {
+          "measure": "S. 380",
+          "title": "Rural Obstetrics Readiness Act",
+          "status": "passed"
+        },
+        {
+          "measure": "S. 252",
+          "title": "GOOD Act (access to agency guidance documents)",
+          "status": "passed"
+        },
+        {
+          "measure": "H.R. 2306",
+          "title": "Adams Memorial Commission reauthorization",
+          "status": "passed"
         }
       ]
     },
     "house": {
-      "nextMeeting": "Thursday, December 10 at 9:00 AM",
-      "lastSessionSummary": "The House passed 29 bills under suspension of the rules, including the Theodore Roosevelt Presidential Library Act (390-31), the Stop Insider Trading Act (296-126), and numerous national park and conservation measures. The chamber defeated an impeachment resolution against Trump 232-149 and failed to pass a congressional stock-trading ban (242-177). The House agreed to concur in Senate amendments on organ transplant protections and other measures.",
+      "nextMeeting": "Friday, December 11 at 9:00 AM",
+      "lastSessionSummary": "The House faced setbacks Thursday on two major procedural votes, failing to advance rules for the Defense Authorization Act and Protect College Sports Act. However, the chamber successfully passed a rule for consideration of the Farm, Food, and National Security Act 404-17, and approved H. Con. Res. 126 directing removal of U.S. Armed Forces from Iran hostilities 213-208.",
       "onTheFloor": [
         {
+          "measure": "H.R. 11270",
+          "title": "Farm, Food, and National Security Act (agricultural programs reform through 2031)",
+          "status": "rule passed 404-17; bill consideration scheduled Friday"
+        },
+        {
+          "measure": "H. Con. Res. 126",
+          "title": "Directing removal of U.S. Armed Forces from hostilities with Iran",
+          "status": "passed 213-208"
+        },
+        {
           "measure": "H.R. 11244",
-          "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027—authorizes defense appropriations and military personnel levels",
-          "status": "debate scheduled Thursday under closed rule"
+          "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+          "status": "rule failed 197-224"
         },
         {
           "measure": "H.R. 11245",
-          "title": "Foreign Intelligence Accountability Act—reauthorizes FISA Title VII surveillance authorities",
-          "status": "debate scheduled Thursday, will be incorporated into H.R. 11244"
+          "title": "Foreign Intelligence Accountability Act (reauthorize FISA Title VII)",
+          "status": "rule failed 197-224"
         },
         {
           "measure": "S. 4668",
-          "title": "Protect College Sports Act of 2026—protects name, image, likeness rights for student athletes",
-          "status": "debate scheduled Thursday under closed rule"
+          "title": "Protect College Sports Act (name, image, likeness rights for student athletes)",
+          "status": "rule failed 205-220"
         },
         {
-          "measure": "H.R. 11270",
-          "title": "Farm, Food, and National Security Act of 2026—reauthorizes USDA agricultural programs through fiscal year 2031",
-          "status": "debate scheduled Thursday under closed rule"
-        },
-        {
-          "measure": "S. 675",
-          "title": "Theodore Roosevelt Presidential Library Act—contributes federal funds to presidential library in North Dakota",
-          "status": "passed 390-31"
-        },
-        {
-          "measure": "H.R. 11235",
-          "title": "Stop Insider Trading Act—restricts stock trading by Congress members and their families",
-          "status": "passed 296-126"
+          "measure": "H. Con. Res. 128",
+          "title": "Corrections to enrollment of H.R. 1520",
+          "status": "passed"
         }
       ]
     }
@@ -76,33 +91,33 @@
   "committees": [
     {
       "chamber": "senate",
-      "committee": "Armed Services",
-      "topic": "Nominations of Lieutenant General Patrick D. Frank (Commander, NORTHCOM/NORAD) and Lieutenant General David N. Miller Jr. (Commander, Space Command)"
+      "committee": "Committee on Homeland Security and Governmental Affairs",
+      "topic": "Business meeting to consider nominations of Michael Chamberlain (Director of Office of Government Ethics), Kirsten Davies (National Cyber Director), and Michael LoSapio (Director of Cybersecurity and Infrastructure Security Agency)"
     },
     {
-      "chamber": "senate",
-      "committee": "Homeland Security and Governmental Affairs",
-      "topic": "Nomination of Kirsten Davies to be National Cyber Director"
-    },
-    {
-      "chamber": "house",
-      "committee": "Rules",
-      "topic": "Procedural rules for H.R. 11244 (Defense Authorization), H.R. 11245 (Foreign Intelligence), S. 4668 (College Sports), and H.R. 11270 (Farm Bill)"
+      "chamber": "joint",
+      "committee": "Commission on Security and Cooperation in Europe",
+      "topic": "Hearings on governing after Orban: Hungary's new leadership reforms, rebuilding, and foreign relationships"
     },
     {
       "chamber": "house",
-      "committee": "Education and Workforce",
-      "topic": "College accreditation reform"
+      "committee": "Committee on Education and Workforce",
+      "topic": "Hearing on college accreditation reform"
     },
     {
       "chamber": "house",
-      "committee": "Foreign Affairs—East Asia and Pacific Subcommittee",
-      "topic": "China's pharmaceutical supply chain dominance"
+      "committee": "Committee on Homeland Security - Cybersecurity Subcommittee",
+      "topic": "Frontier AI, encryption risks, and America's readiness for major incidents"
     },
     {
       "chamber": "house",
-      "committee": "Transportation and Infrastructure",
-      "topic": "H.R. 11242 Coast Guard Support and Marine Safety Improvement Act markup"
+      "committee": "Committee on Homeland Security - Transportation and Maritime Security Subcommittee",
+      "topic": "Emerging drone threats and security of critical infrastructure"
+    },
+    {
+      "chamber": "house",
+      "committee": "Committee on the Judiciary - Courts and AI Subcommittee",
+      "topic": "Current state of artificial intelligence policy"
     }
   ]
 }

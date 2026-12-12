@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-12-11T03:23:52.450Z",
-  "reportDate": "2026-12-10",
+  "generatedAt": "2026-12-12T03:21:51.256Z",
+  "reportDate": "2026-12-11",
   "chambers": {
     "senate": {
-      "latestVoteDay": "2026-12-10",
+      "latestVoteDay": "2026-12-11",
       "voteDaysCovered": [
+        "2026-12-11",
         "2026-12-10",
         "2026-12-09",
         "2026-12-08",
@@ -13,11 +14,10 @@
         "2026-12-02",
         "2026-12-01",
         "2026-11-30",
-        "2026-11-20",
-        "2026-11-19"
+        "2026-11-20"
       ],
       "totalMembers": 100,
-      "activeCount": 97,
+      "activeCount": 99,
       "closeCalls": [
         {
           "id": "senate-119-2-302",
@@ -243,56 +243,6 @@
       ],
       "listed": [
         {
-          "bioguide": "C001098",
-          "name": "Ted Cruz",
-          "last": "Cruz",
-          "party": "R",
-          "state": "TX",
-          "district": null,
-          "chamber": "senate",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-10",
-          "since": "2026-12-10",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-10",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 15
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "T000278",
-          "name": "Tommy Tuberville",
-          "last": "Tuberville",
-          "party": "R",
-          "state": "AL",
-          "district": null,
-          "chamber": "senate",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-10",
-          "since": "2026-12-10",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-10",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 3,
-            "total": 15
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
           "bioguide": "M001169",
           "name": "Christopher Murphy",
           "last": "Murphy",
@@ -301,17 +251,42 @@
           "district": null,
           "chamber": "senate",
           "status": "IR",
-          "note": "missed all votes on 16 straight vote days — no announced return",
+          "note": "missed all votes on 17 straight vote days — no announced return",
           "since": "2026-11-09",
-          "streakDays": 16,
+          "streakDays": 17,
           "latestDay": {
-            "date": "2026-12-10",
-            "missed": 2,
-            "total": 2
+            "date": "2026-12-11",
+            "missed": 4,
+            "total": 4
           },
           "last7": {
-            "missed": 15,
-            "total": 15
+            "missed": 13,
+            "total": 13
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "C001056",
+          "name": "John Cornyn",
+          "last": "Cornyn",
+          "party": "R",
+          "state": "TX",
+          "district": null,
+          "chamber": "senate",
+          "status": "QUESTIONABLE",
+          "note": "missed 3 of 4 votes on 2026-12-11",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-11",
+            "missed": 3,
+            "total": 4
+          },
+          "last7": {
+            "missed": 3,
+            "total": 13
           },
           "reason": null,
           "detail": null,
@@ -326,17 +301,42 @@
           "district": null,
           "chamber": "senate",
           "status": "QUESTIONABLE",
-          "note": "missed 1 of 2 votes on 2026-12-10",
+          "note": "missed 3 of 4 votes on 2026-12-11",
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
-            "missed": 1,
-            "total": 2
+            "date": "2026-12-11",
+            "missed": 3,
+            "total": 4
           },
           "last7": {
             "missed": 5,
-            "total": 15
+            "total": 13
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "S000033",
+          "name": "Bernard Sanders",
+          "last": "Sanders",
+          "party": "I",
+          "state": "VT",
+          "district": null,
+          "chamber": "senate",
+          "status": "QUESTIONABLE",
+          "note": "missed 3 of 4 votes on 2026-12-11",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-11",
+            "missed": 3,
+            "total": 4
+          },
+          "last7": {
+            "missed": 3,
+            "total": 13
           },
           "reason": null,
           "detail": null,
@@ -355,38 +355,38 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 2
+            "total": 4
           },
           "last7": {
             "missed": 1,
-            "total": 15
+            "total": 13
           },
           "reason": null,
           "detail": null,
           "reasonSource": null
         },
         {
-          "bioguide": "K000377",
-          "name": "Mark Kelly",
-          "last": "Kelly",
-          "party": "D",
-          "state": "AZ",
+          "bioguide": "C001098",
+          "name": "Ted Cruz",
+          "last": "Cruz",
+          "party": "R",
+          "state": "TX",
           "district": null,
           "chamber": "senate",
           "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-12-03",
+          "note": "back on the floor after sitting out 2026-12-10",
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 2
+            "total": 4
           },
           "last7": {
-            "missed": 6,
-            "total": 15
+            "missed": 2,
+            "total": 13
           },
           "reason": null,
           "detail": null,
@@ -405,38 +405,38 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 2
+            "total": 4
           },
           "last7": {
             "missed": 1,
-            "total": 15
+            "total": 13
           },
           "reason": null,
           "detail": null,
           "reasonSource": null
         },
         {
-          "bioguide": "S001203",
-          "name": "Tina Smith",
-          "last": "Smith",
-          "party": "D",
-          "state": "MN",
+          "bioguide": "T000278",
+          "name": "Tommy Tuberville",
+          "last": "Tuberville",
+          "party": "R",
+          "state": "AL",
           "district": null,
           "chamber": "senate",
           "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-12-03",
+          "note": "back on the floor after sitting out 2026-12-10",
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 2
+            "total": 4
           },
           "last7": {
-            "missed": 6,
-            "total": 15
+            "missed": 3,
+            "total": 13
           },
           "reason": null,
           "detail": null,
@@ -455,13 +455,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 2
+            "total": 4
           },
           "last7": {
-            "missed": 2,
-            "total": 15
+            "missed": 1,
+            "total": 13
           },
           "reason": null,
           "detail": null,
@@ -480,13 +480,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 2
+            "total": 4
           },
           "last7": {
             "missed": 1,
-            "total": 15
+            "total": 13
           },
           "reason": null,
           "detail": null,
@@ -495,8 +495,9 @@
       ]
     },
     "house": {
-      "latestVoteDay": "2026-12-10",
+      "latestVoteDay": "2026-12-11",
       "voteDaysCovered": [
+        "2026-12-11",
         "2026-12-10",
         "2026-12-09",
         "2026-12-08",
@@ -505,11 +506,10 @@
         "2026-12-01",
         "2026-11-30",
         "2026-11-19",
-        "2026-11-18",
-        "2026-11-17"
+        "2026-11-18"
       ],
       "totalMembers": 433,
-      "activeCount": 427,
+      "activeCount": 420,
       "closeCalls": [
         {
           "id": "house-2026-348",
@@ -819,6 +819,106 @@
       ],
       "listed": [
         {
+          "bioguide": "C001123",
+          "name": "Gilbert Ray Cisneros, Jr.",
+          "last": "Cisneros",
+          "party": "D",
+          "state": "CA",
+          "district": 31,
+          "chamber": "house",
+          "status": "OUT",
+          "note": "missed all 1 vote on 2026-12-11",
+          "since": "2026-12-11",
+          "streakDays": 1,
+          "latestDay": {
+            "date": "2026-12-11",
+            "missed": 1,
+            "total": 1
+          },
+          "last7": {
+            "missed": 1,
+            "total": 16
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "C001120",
+          "name": "Dan Crenshaw",
+          "last": "Crenshaw",
+          "party": "R",
+          "state": "TX",
+          "district": 2,
+          "chamber": "house",
+          "status": "OUT",
+          "note": "missed all 1 vote on 2026-12-11",
+          "since": "2026-12-11",
+          "streakDays": 1,
+          "latestDay": {
+            "date": "2026-12-11",
+            "missed": 1,
+            "total": 1
+          },
+          "last7": {
+            "missed": 2,
+            "total": 16
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "E000298",
+          "name": "Ron Estes",
+          "last": "Estes",
+          "party": "R",
+          "state": "KS",
+          "district": 4,
+          "chamber": "house",
+          "status": "OUT",
+          "note": "missed all 1 vote on 2026-12-11",
+          "since": "2026-12-11",
+          "streakDays": 1,
+          "latestDay": {
+            "date": "2026-12-11",
+            "missed": 1,
+            "total": 1
+          },
+          "last7": {
+            "missed": 1,
+            "total": 16
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "K000385",
+          "name": "Robin L. Kelly",
+          "last": "Kelly",
+          "party": "D",
+          "state": "IL",
+          "district": 2,
+          "chamber": "house",
+          "status": "OUT",
+          "note": "missed all 1 vote on 2026-12-11",
+          "since": "2026-12-11",
+          "streakDays": 1,
+          "latestDay": {
+            "date": "2026-12-11",
+            "missed": 1,
+            "total": 1
+          },
+          "last7": {
+            "missed": 1,
+            "total": 16
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
           "bioguide": "M001208",
           "name": "Lucy McBath",
           "last": "McBath",
@@ -827,16 +927,91 @@
           "district": 6,
           "chamber": "house",
           "status": "OUT",
-          "note": "missed all 8 votes on 2026-12-10",
+          "note": "missed all 1 vote on 2026-12-11",
           "since": "2026-12-10",
-          "streakDays": 1,
+          "streakDays": 2,
           "latestDay": {
-            "date": "2026-12-10",
-            "missed": 8,
-            "total": 8
+            "date": "2026-12-11",
+            "missed": 1,
+            "total": 1
           },
           "last7": {
-            "missed": 8,
+            "missed": 9,
+            "total": 16
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "M001222",
+          "name": "Max L. Miller",
+          "last": "Miller",
+          "party": "R",
+          "state": "OH",
+          "district": 7,
+          "chamber": "house",
+          "status": "OUT",
+          "note": "missed all 1 vote on 2026-12-11",
+          "since": "2026-12-11",
+          "streakDays": 1,
+          "latestDay": {
+            "date": "2026-12-11",
+            "missed": 1,
+            "total": 1
+          },
+          "last7": {
+            "missed": 3,
+            "total": 16
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "N000188",
+          "name": "Donald Norcross",
+          "last": "Norcross",
+          "party": "D",
+          "state": "NJ",
+          "district": 1,
+          "chamber": "house",
+          "status": "OUT",
+          "note": "missed all 1 vote on 2026-12-11",
+          "since": "2026-12-11",
+          "streakDays": 1,
+          "latestDay": {
+            "date": "2026-12-11",
+            "missed": 1,
+            "total": 1
+          },
+          "last7": {
+            "missed": 1,
+            "total": 16
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "O000175",
+          "name": "Andrew Ogles",
+          "last": "Ogles",
+          "party": "R",
+          "state": "TN",
+          "district": 5,
+          "chamber": "house",
+          "status": "OUT",
+          "note": "missed all 1 vote on 2026-12-11",
+          "since": "2026-12-11",
+          "streakDays": 1,
+          "latestDay": {
+            "date": "2026-12-11",
+            "missed": 1,
+            "total": 1
+          },
+          "last7": {
+            "missed": 4,
             "total": 16
           },
           "reason": null,
@@ -852,13 +1027,13 @@
           "district": 46,
           "chamber": "house",
           "status": "IR",
-          "note": "missed all votes on 14 straight vote days — no announced return",
+          "note": "missed all votes on 15 straight vote days — no announced return",
           "since": "2026-11-09",
-          "streakDays": 14,
+          "streakDays": 15,
           "latestDay": {
-            "date": "2026-12-10",
-            "missed": 8,
-            "total": 8
+            "date": "2026-12-11",
+            "missed": 1,
+            "total": 1
           },
           "last7": {
             "missed": 16,
@@ -877,13 +1052,13 @@
           "district": 19,
           "chamber": "house",
           "status": "IR",
-          "note": "missed all votes on 5 straight vote days — no announced return",
+          "note": "missed all votes on 6 straight vote days — no announced return",
           "since": "2026-12-02",
-          "streakDays": 5,
+          "streakDays": 6,
           "latestDay": {
-            "date": "2026-12-10",
-            "missed": 8,
-            "total": 8
+            "date": "2026-12-11",
+            "missed": 1,
+            "total": 1
           },
           "last7": {
             "missed": 16,
@@ -902,13 +1077,13 @@
           "district": 2,
           "chamber": "house",
           "status": "IR",
-          "note": "missed all votes on 22 straight vote days — no announced return",
+          "note": "missed all votes on 23 straight vote days — no announced return",
           "since": "2026-07-23",
-          "streakDays": 22,
+          "streakDays": 23,
           "latestDay": {
-            "date": "2026-12-10",
-            "missed": 8,
-            "total": 8
+            "date": "2026-12-11",
+            "missed": 1,
+            "total": 1
           },
           "last7": {
             "missed": 16,
@@ -952,66 +1127,16 @@
           "district": 24,
           "chamber": "house",
           "status": "IR",
-          "note": "missed all votes on 3 straight vote days — no announced return",
+          "note": "missed all votes on 4 straight vote days — no announced return",
           "since": "2026-12-08",
-          "streakDays": 3,
+          "streakDays": 4,
           "latestDay": {
-            "date": "2026-12-10",
-            "missed": 8,
-            "total": 8
-          },
-          "last7": {
-            "missed": 15,
-            "total": 16
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "M001194",
-          "name": "John R. Moolenaar",
-          "last": "Moolenaar",
-          "party": "R",
-          "state": "MI",
-          "district": 2,
-          "chamber": "house",
-          "status": "QUESTIONABLE",
-          "note": "missed 6 of 8 votes on 2026-12-10",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-10",
-            "missed": 6,
-            "total": 8
-          },
-          "last7": {
-            "missed": 6,
-            "total": 16
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "B000740",
-          "name": "Stephanie I. Bice",
-          "last": "Bice",
-          "party": "R",
-          "state": "OK",
-          "district": 5,
-          "chamber": "house",
-          "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-12-03",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 1,
-            "total": 8
+            "total": 1
           },
           "last7": {
-            "missed": 2,
+            "missed": 16,
             "total": 16
           },
           "reason": null,
@@ -1031,9 +1156,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
-            "missed": 1,
-            "total": 8
+            "date": "2026-12-11",
+            "missed": 0,
+            "total": 1
           },
           "last7": {
             "missed": 3,
@@ -1056,9 +1181,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 8
+            "total": 1
           },
           "last7": {
             "missed": 2,
@@ -1081,12 +1206,12 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
-            "missed": 1,
-            "total": 8
+            "date": "2026-12-11",
+            "missed": 0,
+            "total": 1
           },
           "last7": {
-            "missed": 6,
+            "missed": 5,
             "total": 16
           },
           "reason": null,
@@ -1106,12 +1231,12 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 8
+            "total": 1
           },
           "last7": {
-            "missed": 3,
+            "missed": 2,
             "total": 16
           },
           "reason": null,
@@ -1131,37 +1256,12 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 8
+            "total": 1
           },
           "last7": {
             "missed": 2,
-            "total": 16
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "C001121",
-          "name": "Jason Crow",
-          "last": "Crow",
-          "party": "D",
-          "state": "CO",
-          "district": 6,
-          "chamber": "house",
-          "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-12-03",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-10",
-            "missed": 0,
-            "total": 8
-          },
-          "last7": {
-            "missed": 1,
             "total": 16
           },
           "reason": null,
@@ -1181,9 +1281,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 8
+            "total": 1
           },
           "last7": {
             "missed": 2,
@@ -1206,9 +1306,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 8
+            "total": 1
           },
           "last7": {
             "missed": 2,
@@ -1231,37 +1331,12 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 8
+            "total": 1
           },
           "last7": {
             "missed": 2,
-            "total": 16
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "G000593",
-          "name": "Carlos A. Gimenez",
-          "last": "Gimenez",
-          "party": "R",
-          "state": "FL",
-          "district": 28,
-          "chamber": "house",
-          "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-12-03",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-10",
-            "missed": 0,
-            "total": 8
-          },
-          "last7": {
-            "missed": 1,
             "total": 16
           },
           "reason": null,
@@ -1281,37 +1356,12 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
-            "missed": 1,
-            "total": 8
+            "date": "2026-12-11",
+            "missed": 0,
+            "total": 1
           },
           "last7": {
             "missed": 3,
-            "total": 16
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "G000581",
-          "name": "Vicente Gonzalez",
-          "last": "Gonzalez",
-          "party": "D",
-          "state": "TX",
-          "district": 34,
-          "chamber": "house",
-          "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-12-03",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-10",
-            "missed": 0,
-            "total": 8
-          },
-          "last7": {
-            "missed": 1,
             "total": 16
           },
           "reason": null,
@@ -1331,9 +1381,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 8
+            "total": 1
           },
           "last7": {
             "missed": 2,
@@ -1356,37 +1406,12 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 8
+            "total": 1
           },
           "last7": {
             "missed": 2,
-            "total": 16
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "H001047",
-          "name": "James A. Himes",
-          "last": "Himes",
-          "party": "D",
-          "state": "CT",
-          "district": 4,
-          "chamber": "house",
-          "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-12-03",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-10",
-            "missed": 2,
-            "total": 8
-          },
-          "last7": {
-            "missed": 4,
             "total": 16
           },
           "reason": null,
@@ -1406,9 +1431,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
-            "missed": 1,
-            "total": 8
+            "date": "2026-12-11",
+            "missed": 0,
+            "total": 1
           },
           "last7": {
             "missed": 3,
@@ -1431,9 +1456,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 8
+            "total": 1
           },
           "last7": {
             "missed": 2,
@@ -1456,9 +1481,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 8
+            "total": 1
           },
           "last7": {
             "missed": 2,
@@ -1481,9 +1506,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
-            "missed": 1,
-            "total": 8
+            "date": "2026-12-11",
+            "missed": 0,
+            "total": 1
           },
           "last7": {
             "missed": 3,
@@ -1506,9 +1531,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 8
+            "total": 1
           },
           "last7": {
             "missed": 4,
@@ -1531,87 +1556,12 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 8
+            "total": 1
           },
           "last7": {
             "missed": 2,
-            "total": 16
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "M001222",
-          "name": "Max L. Miller",
-          "last": "Miller",
-          "party": "R",
-          "state": "OH",
-          "district": 7,
-          "chamber": "house",
-          "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-12-03",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-10",
-            "missed": 0,
-            "total": 8
-          },
-          "last7": {
-            "missed": 3,
-            "total": 16
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "M001216",
-          "name": "Cory Mills",
-          "last": "Mills",
-          "party": "R",
-          "state": "FL",
-          "district": 7,
-          "chamber": "house",
-          "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-12-03",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-10",
-            "missed": 1,
-            "total": 8
-          },
-          "last7": {
-            "missed": 2,
-            "total": 16
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "O000175",
-          "name": "Andrew Ogles",
-          "last": "Ogles",
-          "party": "R",
-          "state": "TN",
-          "district": 5,
-          "chamber": "house",
-          "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-12-08",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-10",
-            "missed": 1,
-            "total": 8
-          },
-          "last7": {
-            "missed": 3,
             "total": 16
           },
           "reason": null,
@@ -1631,37 +1581,12 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 8
+            "total": 1
           },
           "last7": {
             "missed": 3,
-            "total": 16
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "S000168",
-          "name": "Maria Elvira Salazar",
-          "last": "Salazar",
-          "party": "R",
-          "state": "FL",
-          "district": 27,
-          "chamber": "house",
-          "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-12-03",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-10",
-            "missed": 1,
-            "total": 8
-          },
-          "last7": {
-            "missed": 2,
             "total": 16
           },
           "reason": null,
@@ -1681,62 +1606,12 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 8
+            "total": 1
           },
           "last7": {
             "missed": 2,
-            "total": 16
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "S001214",
-          "name": "W. Gregory Steube",
-          "last": "Steube",
-          "party": "R",
-          "state": "FL",
-          "district": 17,
-          "chamber": "house",
-          "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-12-03",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-10",
-            "missed": 0,
-            "total": 8
-          },
-          "last7": {
-            "missed": 1,
-            "total": 16
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "V000081",
-          "name": "Nydia M. Velázquez",
-          "last": "Velázquez",
-          "party": "D",
-          "state": "NY",
-          "district": 7,
-          "chamber": "house",
-          "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-12-03",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-10",
-            "missed": 1,
-            "total": 8
-          },
-          "last7": {
-            "missed": 4,
             "total": 16
           },
           "reason": null,
@@ -1756,9 +1631,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 8
+            "total": 1
           },
           "last7": {
             "missed": 2,
@@ -1781,9 +1656,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "missed": 0,
-            "total": 8
+            "total": 1
           },
           "last7": {
             "missed": 7,
