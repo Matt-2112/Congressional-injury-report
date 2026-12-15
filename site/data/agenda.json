@@ -1,53 +1,33 @@
 {
-  "generatedAt": "2026-12-14T01:49:53.010Z",
-  "reportDate": "2026-12-13",
+  "generatedAt": "2026-12-15T07:47:32.842Z",
+  "reportDate": "2026-12-15",
   "recordIssueDate": "2026-12-11",
   "available": true,
-  "headline": "House routs farm bill 376-43 as Senate lines up cloture vote Monday!",
+  "headline": "House dominates the farm bill fight with a 376-43 smash while Senate lines up a Monday showdown over the amendment!",
   "chambers": {
     "senate": {
       "nextMeeting": "Monday, December 14 at 3:00 PM",
-      "lastSessionSummary": "The Senate passed 18 bills spanning agriculture, veterans benefits, environmental protections, and Native American affairs. Major highlights included passage of the Biosimilar Red Tape Elimination Act, the READ Act to strengthen literacy education, and the Stem Cell Therapeutic and Research Reauthorization Act. The Senate also agreed 82-14 to concur with the House amendment on H.R. 1520, the continuing appropriations bill that includes organ transplant anti-discrimination protections.",
+      "lastSessionSummary": "The Senate powered through nearly two dozen bills on Friday, including major victories on reading education, veterans benefits, and biological product interchangeability. The chamber also reached a critical decision point on a continuing appropriations measure, clearing the decks for a Monday showdown on the farm bill after invoking cloture on the motion to proceed.",
       "onTheFloor": [
         {
           "measure": "H.R. 11270",
-          "title": "Farm, Food, and National Security Act—provides for reform and continuation of agricultural programs through 2031",
+          "title": "Farm, Food, and National Security Act—agriculture reform through fiscal year 2031",
           "status": "Cloture vote scheduled Monday, December 14 at 5:30 PM on motion to proceed"
         },
         {
-          "measure": "S. 1954",
-          "title": "Biosimilar Red Tape Elimination Act—improves requirements for determining interchangeability of biological products",
-          "status": "Passed"
-        },
-        {
-          "measure": "S. 4689",
-          "title": "READ Act—strengthens literacy outcomes and evidence-based reading instruction in schools",
-          "status": "Passed"
-        },
-        {
-          "measure": "S. 4109",
-          "title": "Stem Cell Therapeutic and Research Reauthorization Act—reauthorizes stem cell research programs",
-          "status": "Passed"
-        },
-        {
-          "measure": "H.R. 9237",
-          "title": "Major Richard Star Take Care of America's Veterans Act—improves veterans benefits and VA administration",
-          "status": "Passed"
-        },
-        {
-          "measure": "H.R. 1520",
-          "title": "Further Continuing Appropriations with organ transplant anti-discrimination protections",
-          "status": "Agreed 82-14"
+          "measure": "James Cody Hiland nomination",
+          "title": "United States Circuit Judge for the Eighth Circuit",
+          "status": "Cloture invoked 51-41; confirmation vote no earlier than Monday, December 14 at 5:30 PM"
         }
       ]
     },
     "house": {
-      "nextMeeting": "Monday, December 14 at 12:00 PM (noon)",
-      "lastSessionSummary": "The House passed H.R. 11270, the Farm, Food, and National Security Act, with overwhelming support by a vote of 376-43. The five-year farm bill extends agricultural programs through 2031. The House also set their next meeting for Monday noon and agreed to hold five Senate bills at the desk rather than immediately referring them.",
+      "nextMeeting": "Monday, December 14 at 12:00 PM",
+      "lastSessionSummary": "The House passed the Farm, Food, and National Security Act on Friday by an overwhelming 376-43 margin, representing a rare bipartisan consensus on agricultural policy. The chamber adjourned after a productive morning-hour debate schedule was set for the week ahead.",
       "onTheFloor": [
         {
           "measure": "H.R. 11270",
-          "title": "Farm, Food, and National Security Act—comprehensive farm bill extending agricultural programs through 2031",
+          "title": "Farm, Food, and National Security Act—reform and continuation of agricultural programs through fiscal year 2031",
           "status": "Passed 376-43"
         }
       ]
@@ -55,14 +35,14 @@
   },
   "committees": [
     {
-      "chamber": "senate",
-      "committee": "Committee on Homeland Security and Governmental Affairs",
-      "topic": "Business meeting ordering favorable reports on nominations of Kirsten Davies for National Cyber Director and Michael LoSapio for CISA Director"
-    },
-    {
       "chamber": "house",
       "committee": "Committee on Rules",
-      "topic": "Markup of rules for consideration of S. 4668 (Protect College Sports Act), H.R. 11244 (National Defense Authorization Act), and H.R. 11245 (Foreign Intelligence Accountability Act)"
+      "topic": "Rule markup for S. 4668 (Protect College Sports Act), H.R. 11244 (National Defense Authorization Act), and H.R. 11245 (Foreign Intelligence Accountability Act)"
+    },
+    {
+      "chamber": "joint",
+      "committee": "Commission on Security and Cooperation in Europe",
+      "topic": "Hungary's new leadership and reforms under post-Orban government"
     }
   ]
 }
