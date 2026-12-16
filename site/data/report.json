@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-12-16T04:57:11.718Z",
-  "reportDate": "2026-12-15",
+  "generatedAt": "2026-12-16T20:05:52.066Z",
+  "reportDate": "2026-12-16",
   "chambers": {
     "senate": {
-      "latestVoteDay": "2026-12-15",
+      "latestVoteDay": "2026-12-16",
       "voteDaysCovered": [
+        "2026-12-16",
         "2026-12-15",
         "2026-12-14",
         "2026-12-11",
@@ -13,12 +14,48 @@
         "2026-12-08",
         "2026-12-07",
         "2026-12-03",
-        "2026-12-02",
-        "2026-12-01"
+        "2026-12-02"
       ],
       "totalMembers": 100,
-      "activeCount": 98,
+      "activeCount": 96,
       "closeCalls": [
+        {
+          "id": "senate-119-2-309",
+          "date": "2026-12-16",
+          "question": "Motion to Invoke Cloture: Philip Axt to be U.S. District Judge for the District of North Dakota — On the Cloture Motion",
+          "legisNum": "PN1272-2",
+          "result": "Cloture Motion Agreed to (49-47)",
+          "yeas": 49,
+          "nays": 47,
+          "margin": 2,
+          "absent": 4,
+          "absentees": [
+            {
+              "bioguide": "M000355",
+              "last": "McConnell",
+              "party": "R",
+              "state": "KY"
+            },
+            {
+              "bioguide": "M001169",
+              "last": "Murphy",
+              "party": "D",
+              "state": "CT"
+            },
+            {
+              "bioguide": "S001198",
+              "last": "Sullivan",
+              "party": "R",
+              "state": "AK"
+            },
+            {
+              "bioguide": "T000476",
+              "last": "Tillis",
+              "party": "R",
+              "state": "NC"
+            }
+          ]
+        },
         {
           "id": "senate-119-2-302",
           "date": "2026-12-10",
@@ -178,90 +215,79 @@
               "state": "CT"
             }
           ]
-        },
-        {
-          "id": "senate-119-2-279",
-          "date": "2026-11-20",
-          "question": "Motion to Invoke Cloture: Jesus A. Osete to be U.S. District Judge for the Western District of Missouri — On the Cloture Motion",
-          "legisNum": "PN1272-10",
-          "result": "Cloture Motion Agreed to (45-33)",
-          "yeas": 45,
-          "nays": 33,
-          "margin": 12,
-          "absent": 22,
-          "absentees": [
-            {
-              "bioguide": "B001243",
-              "last": "Blackburn",
-              "party": "R",
-              "state": "TN"
-            },
-            {
-              "bioguide": "B001288",
-              "last": "Booker",
-              "party": "D",
-              "state": "NJ"
-            },
-            {
-              "bioguide": "B001319",
-              "last": "Britt",
-              "party": "R",
-              "state": "AL"
-            },
-            {
-              "bioguide": "C001075",
-              "last": "Cassidy",
-              "party": "R",
-              "state": "LA"
-            },
-            {
-              "bioguide": "C001088",
-              "last": "Coons",
-              "party": "D",
-              "state": "DE"
-            },
-            {
-              "bioguide": "C001056",
-              "last": "Cornyn",
-              "party": "R",
-              "state": "TX"
-            },
-            {
-              "bioguide": "D000563",
-              "last": "Durbin",
-              "party": "D",
-              "state": "IL"
-            },
-            {
-              "bioguide": "G000574",
-              "last": "Gallego",
-              "party": "D",
-              "state": "AZ"
-            }
-          ]
         }
       ],
       "listed": [
         {
-          "bioguide": "H001089",
-          "name": "Josh Hawley",
-          "last": "Hawley",
+          "bioguide": "M000355",
+          "name": "Mitch McConnell",
+          "last": "McConnell",
           "party": "R",
-          "state": "MO",
+          "state": "KY",
           "district": null,
           "chamber": "senate",
           "status": "OUT",
-          "note": "missed all 1 vote on 2026-12-15",
-          "since": "2026-12-15",
+          "note": "missed all 1 vote on 2026-12-16",
+          "since": "2026-12-16",
           "streakDays": 1,
           "latestDay": {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "missed": 1,
             "total": 1
           },
           "last7": {
-            "missed": 2,
-            "total": 14
+            "missed": 7,
+            "total": 11
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "S001198",
+          "name": "Dan Sullivan",
+          "last": "Sullivan",
+          "party": "R",
+          "state": "AK",
+          "district": null,
+          "chamber": "senate",
+          "status": "OUT",
+          "note": "missed all 1 vote on 2026-12-16",
+          "since": "2026-12-16",
+          "streakDays": 1,
+          "latestDay": {
+            "date": "2026-12-16",
+            "missed": 1,
+            "total": 1
+          },
+          "last7": {
+            "missed": 1,
+            "total": 11
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "T000476",
+          "name": "Thom Tillis",
+          "last": "Tillis",
+          "party": "R",
+          "state": "NC",
+          "district": null,
+          "chamber": "senate",
+          "status": "OUT",
+          "note": "missed all 1 vote on 2026-12-16",
+          "since": "2026-12-16",
+          "streakDays": 1,
+          "latestDay": {
+            "date": "2026-12-16",
+            "missed": 1,
+            "total": 1
+          },
+          "last7": {
+            "missed": 1,
+            "total": 11
           },
           "reason": null,
           "detail": null,
@@ -276,17 +302,17 @@
           "district": null,
           "chamber": "senate",
           "status": "IR",
-          "note": "missed all votes on 19 straight vote days — no announced return",
+          "note": "missed all votes on 20 straight vote days — no announced return",
           "since": "2026-11-09",
-          "streakDays": 19,
+          "streakDays": 20,
           "latestDay": {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "missed": 1,
             "total": 1
           },
           "last7": {
-            "missed": 14,
-            "total": 14
+            "missed": 11,
+            "total": 11
           },
           "reason": null,
           "detail": null,
@@ -305,13 +331,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "missed": 0,
             "total": 1
           },
           "last7": {
             "missed": 1,
-            "total": 14
+            "total": 11
           },
           "reason": null,
           "detail": null,
@@ -330,13 +356,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "missed": 0,
             "total": 1
           },
           "last7": {
             "missed": 4,
-            "total": 14
+            "total": 11
           },
           "reason": null,
           "detail": null,
@@ -355,13 +381,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "missed": 0,
             "total": 1
           },
           "last7": {
             "missed": 2,
-            "total": 14
+            "total": 11
           },
           "reason": null,
           "detail": null,
@@ -380,13 +406,38 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "missed": 0,
             "total": 1
           },
           "last7": {
             "missed": 1,
-            "total": 14
+            "total": 11
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "H001089",
+          "name": "Josh Hawley",
+          "last": "Hawley",
+          "party": "R",
+          "state": "MO",
+          "district": null,
+          "chamber": "senate",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-15",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-16",
+            "missed": 0,
+            "total": 1
+          },
+          "last7": {
+            "missed": 2,
+            "total": 11
           },
           "reason": null,
           "detail": null,
@@ -405,13 +456,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "missed": 0,
             "total": 1
           },
           "last7": {
             "missed": 1,
-            "total": 14
+            "total": 11
           },
           "reason": null,
           "detail": null,
@@ -430,38 +481,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "missed": 0,
             "total": 1
           },
           "last7": {
             "missed": 3,
-            "total": 14
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "M000355",
-          "name": "Mitch McConnell",
-          "last": "McConnell",
-          "party": "R",
-          "state": "KY",
-          "district": null,
-          "chamber": "senate",
-          "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-12-14",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-15",
-            "missed": 0,
-            "total": 1
-          },
-          "last7": {
-            "missed": 6,
-            "total": 14
+            "total": 11
           },
           "reason": null,
           "detail": null,
@@ -480,13 +506,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "missed": 0,
             "total": 1
           },
           "last7": {
             "missed": 1,
-            "total": 14
+            "total": 11
           },
           "reason": null,
           "detail": null,
@@ -505,13 +531,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "missed": 0,
             "total": 1
           },
           "last7": {
             "missed": 1,
-            "total": 14
+            "total": 11
           },
           "reason": null,
           "detail": null,
@@ -530,13 +556,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "missed": 0,
             "total": 1
           },
           "last7": {
             "missed": 1,
-            "total": 14
+            "total": 11
           },
           "reason": null,
           "detail": null,
@@ -555,13 +581,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-15",
+            "date": "2026-12-16",
             "missed": 0,
             "total": 1
           },
           "last7": {
             "missed": 3,
-            "total": 14
+            "total": 11
           },
           "reason": null,
           "detail": null,
@@ -890,9 +916,9 @@
             "missed": 10,
             "total": 25
           },
-          "reason": "unable to vote",
-          "detail": "Mrs. Bice was unable to vote on December 3, 2026, and stated she would have voted YEA on Roll Call No. 339.",
-          "reasonSource": "Congressional Record 2026-12-08"
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
         },
         {
           "bioguide": "C001110",

@@ -1,64 +1,74 @@
 {
-  "generatedAt": "2026-12-16T04:57:11.759Z",
-  "reportDate": "2026-12-15",
-  "recordIssueDate": "2026-12-14",
+  "generatedAt": "2026-12-16T20:05:52.112Z",
+  "reportDate": "2026-12-16",
+  "recordIssueDate": "2026-12-15",
   "available": true,
-  "headline": "Senate passes eight bills and sets up trio of judicial confirmations for this week!",
+  "headline": "Senate passes 10-bill sweep including Olympic coins and disaster relief while House narrowly rejects defense bill rule; student-athlete rights poised for a vote!",
   "chambers": {
     "senate": {
-      "nextMeeting": "Tuesday, December 15 at 10:00 AM",
-      "lastSessionSummary": "The Senate passed eight bills on Monday covering rural healthcare, broadband deployment, semiconductor supply chains, and Native American affairs. Senate also achieved a 83-6 cloture vote to advance the Farm, Food, and National Security Act and scheduled judicial confirmations for three federal district judges to follow.",
+      "nextMeeting": "Wednesday, December 16 at 10:00 AM",
+      "lastSessionSummary": "The Senate adjourned late Tuesday evening after swiftly passing 10 bills, including commemorative Olympic coins legislation, federal emergency management workforce planning, and fire management grants for tribal governments. Sherrod Brown of Ohio was administered his oath of office, while two circuit and multiple district judge nominations advanced toward cloture votes scheduled for Wednesday and beyond.",
       "onTheFloor": [
         {
           "measure": "H.R. 11270",
-          "title": "Farm, Food, and National Security Act—reform and continuation of agricultural programs through fiscal year 2031",
-          "status": "motion to proceed agreed 83-6, post-cloture consideration continues"
+          "title": "Farm, Food, and National Security Act—reform and continuation of USDA agricultural programs through fiscal 2031",
+          "status": "cloture vote scheduled for Thursday, December 17; pending amendments filed"
         },
         {
-          "measure": "Hiland nomination",
-          "title": "James Cody Hiland to be United States Circuit Judge for the Eighth Circuit",
-          "status": "confirmation vote scheduled for 11:45 AM Tuesday"
+          "measure": "Nomination: Joseph Patrick Falvey",
+          "title": "United States District Judge for the Northern District of Indiana",
+          "status": "cloture vote pending"
         },
         {
-          "measure": "Axt nomination",
-          "title": "Philip Axt of North Dakota to be United States District Judge for the District of North Dakota",
-          "status": "cloture motion filed, vote pending"
+          "measure": "Nomination: Eric James Hamilton",
+          "title": "United States District Judge for the District of Nebraska",
+          "status": "cloture vote pending"
         },
         {
-          "measure": "Adkisson nomination",
-          "title": "Samuel D. Adkisson of Tennessee to be United States District Judge for the Eastern District of Tennessee",
-          "status": "cloture motion filed, vote pending"
+          "measure": "Nomination: Philip Lawrence Aubart",
+          "title": "United States District Judge for the Middle District of North Carolina",
+          "status": "cloture vote pending"
         },
         {
-          "measure": "Lambert nomination",
-          "title": "William Grayson Lambert of South Carolina to be United States District Judge for the District of South Carolina",
-          "status": "cloture motion filed, vote pending"
+          "measure": "Nomination: Philip Axt",
+          "title": "United States District Judge for the District of North Dakota",
+          "status": "cloture vote and confirmation vote at 2:15 PM Wednesday"
+        },
+        {
+          "measure": "Nomination: Samuel D. Adkisson",
+          "title": "United States District Judge for the Eastern District of Tennessee",
+          "status": "cloture vote and confirmation vote at 5:45 PM Wednesday"
+        },
+        {
+          "measure": "Nomination: William Grayson Lambert",
+          "title": "United States District Judge for the District of South Carolina",
+          "status": "cloture vote expected after disposition of Adkisson nomination"
         }
       ]
     },
     "house": {
-      "nextMeeting": "Tuesday, December 15 at 10:00 AM",
-      "lastSessionSummary": "The House suspended the rules and passed 15 bills on Monday covering student athlete protections, broadband strategy, civil rights cold case records, and semiconductor equipment restrictions. The House also approved two major rules by narrow votes for consideration of the defense bill, college sports legislation, and foreign intelligence reauthorization.",
+      "nextMeeting": "Wednesday, December 16 at 10:00 AM",
+      "lastSessionSummary": "The House saw mixed results on two major procedural votes Tuesday: it failed to pass the rule for consideration of the fiscal 2027 defense authorization bill (212-216), but it did pass the Protect College Sports Act protecting student-athlete NIL rights (218-205). The House also approved a resolution requiring criminal background checks for certain House employees (220-202).",
       "onTheFloor": [
         {
           "measure": "S. 4668",
-          "title": "Protect College Sports Act—protect student athlete name, image, and likeness rights",
-          "status": "rule granted 8-4, debate scheduled"
+          "title": "Protect College Sports Act—protect name, image, and likeness rights of student athletes and regulate NIL practices",
+          "status": "passed 218-205"
         },
         {
           "measure": "H.R. 11244",
-          "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027—defense spending and military personnel",
-          "status": "rule granted 8-3, debate scheduled"
+          "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027—military appropriations and personnel",
+          "status": "rule (H. Res. 1699) failed 212-216; bill not considered"
         },
         {
-          "measure": "H.R. 11245",
-          "title": "Foreign Intelligence Accountability Act—reauthorize Title VII of Foreign Intelligence Surveillance Act of 1978",
-          "status": "rule granted 7-4, debate scheduled"
+          "measure": "H. Res. 1696",
+          "title": "Amending House Rules to provide criminal background checks for certain House employees",
+          "status": "passed 220-202 suspension vote"
         },
         {
-          "measure": "H. Res. 1697",
-          "title": "Concurrence in Senate amendments to H.R. 2290 with amendments",
-          "status": "passed 358-6"
+          "measure": "H. Res. 1699",
+          "title": "Rule for consideration of defense authorization bill and Adams Memorial-Great American Heroes Act",
+          "status": "failed 212-216"
         }
       ]
     }
@@ -66,33 +76,33 @@
   "committees": [
     {
       "chamber": "senate",
-      "committee": "Committee on Banking, Housing, and Urban Affairs",
-      "topic": "Oversight hearing on Prudential regulators at 10 a.m. Tuesday"
+      "committee": "Committee on the Budget",
+      "topic": "U.S. federal budget and economic reality"
     },
     {
       "chamber": "senate",
-      "committee": "Committee on the Judiciary",
-      "topic": "Hearing on kratom and its spin-offs public health crisis at 10:30 a.m. Tuesday"
+      "committee": "Committee on Foreign Relations",
+      "topic": "Closed briefing on Venezuela update"
     },
     {
       "chamber": "senate",
-      "committee": "Subcommittee on Border Security and Immigration",
-      "topic": "Hearing on critical skilled workers bolstering America's defense industrial base at 2:30 p.m. Tuesday"
+      "committee": "Committee on the Judiciary, Subcommittee on the Constitution",
+      "topic": "Court packing and constitutional concerns"
     },
     {
       "chamber": "house",
-      "committee": "Committee on Transportation and Infrastructure",
-      "topic": "Hearing on industry perspectives for improving aviation at 10 a.m. Tuesday"
+      "committee": "Committee on Agriculture",
+      "topic": "Testimony from USDA Under Secretary Dudley Hoskins on marketing and regulatory programs"
     },
     {
       "chamber": "house",
-      "committee": "Task Force on the Declassification of Federal Secrets",
-      "topic": "Hearing on the assassination of Senator Robert F. Kennedy at 2 p.m. Tuesday"
+      "committee": "Committee on Science, Space, and Technology",
+      "topic": "Next generation weather satellites and orbital architecture optimization"
     },
     {
-      "chamber": "joint",
-      "committee": "Commission on Security and Cooperation in Europe",
-      "topic": "Briefing on deterring Russia in the Arctic and defending NATO's northern flank at 2 p.m. Tuesday"
+      "chamber": "house",
+      "committee": "Select Committee on Strategic Competition with China",
+      "topic": "American strength and enduring competition with the Chinese Communist Party"
     }
   ]
 }
