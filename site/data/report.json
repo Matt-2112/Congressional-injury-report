@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-12-15T07:47:32.796Z",
+  "generatedAt": "2026-12-16T04:57:11.718Z",
   "reportDate": "2026-12-15",
   "chambers": {
     "senate": {
-      "latestVoteDay": "2026-12-14",
+      "latestVoteDay": "2026-12-15",
       "voteDaysCovered": [
+        "2026-12-15",
         "2026-12-14",
         "2026-12-11",
         "2026-12-10",
@@ -13,11 +14,10 @@
         "2026-12-07",
         "2026-12-03",
         "2026-12-02",
-        "2026-12-01",
-        "2026-11-30"
+        "2026-12-01"
       ],
-      "totalMembers": 99,
-      "activeCount": 88,
+      "totalMembers": 100,
+      "activeCount": 98,
       "closeCalls": [
         {
           "id": "senate-119-2-302",
@@ -243,249 +243,24 @@
       ],
       "listed": [
         {
-          "bioguide": "B001243",
-          "name": "Marsha Blackburn",
-          "last": "Blackburn",
+          "bioguide": "H001089",
+          "name": "Josh Hawley",
+          "last": "Hawley",
           "party": "R",
-          "state": "TN",
+          "state": "MO",
           "district": null,
           "chamber": "senate",
           "status": "OUT",
-          "note": "missed all 1 vote on 2026-12-14",
-          "since": "2026-12-14",
+          "note": "missed all 1 vote on 2026-12-15",
+          "since": "2026-12-15",
           "streakDays": 1,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 1,
             "total": 1
           },
           "last7": {
             "missed": 2,
-            "total": 14
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "C001056",
-          "name": "John Cornyn",
-          "last": "Cornyn",
-          "party": "R",
-          "state": "TX",
-          "district": null,
-          "chamber": "senate",
-          "status": "OUT",
-          "note": "missed all 1 vote on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 1,
-            "total": 1
-          },
-          "last7": {
-            "missed": 4,
-            "total": 14
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "H000601",
-          "name": "Bill Hagerty",
-          "last": "Hagerty",
-          "party": "R",
-          "state": "TN",
-          "district": null,
-          "chamber": "senate",
-          "status": "OUT",
-          "note": "missed all 1 vote on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 1,
-            "total": 1
-          },
-          "last7": {
-            "missed": 1,
-            "total": 14
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "K000393",
-          "name": "John Kennedy",
-          "last": "Kennedy",
-          "party": "R",
-          "state": "LA",
-          "district": null,
-          "chamber": "senate",
-          "status": "OUT",
-          "note": "missed all 1 vote on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 1,
-            "total": 1
-          },
-          "last7": {
-            "missed": 1,
-            "total": 14
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "K000367",
-          "name": "Amy Klobuchar",
-          "last": "Klobuchar",
-          "party": "D",
-          "state": "MN",
-          "district": null,
-          "chamber": "senate",
-          "status": "OUT",
-          "note": "missed all 1 vote on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 1,
-            "total": 1
-          },
-          "last7": {
-            "missed": 3,
-            "total": 14
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "M000355",
-          "name": "Mitch McConnell",
-          "last": "McConnell",
-          "party": "R",
-          "state": "KY",
-          "district": null,
-          "chamber": "senate",
-          "status": "OUT",
-          "note": "missed all 1 vote on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 1,
-            "total": 1
-          },
-          "last7": {
-            "missed": 6,
-            "total": 14
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "R000584",
-          "name": "James E. Risch",
-          "last": "Risch",
-          "party": "R",
-          "state": "ID",
-          "district": null,
-          "chamber": "senate",
-          "status": "OUT",
-          "note": "missed all 1 vote on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 1,
-            "total": 1
-          },
-          "last7": {
-            "missed": 1,
-            "total": 14
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "S001184",
-          "name": "Tim Scott",
-          "last": "Scott",
-          "party": "R",
-          "state": "SC",
-          "district": null,
-          "chamber": "senate",
-          "status": "OUT",
-          "note": "missed all 1 vote on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 1,
-            "total": 1
-          },
-          "last7": {
-            "missed": 1,
-            "total": 14
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "S001208",
-          "name": "Elissa Slotkin",
-          "last": "Slotkin",
-          "party": "D",
-          "state": "MI",
-          "district": null,
-          "chamber": "senate",
-          "status": "OUT",
-          "note": "missed all 1 vote on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 1,
-            "total": 1
-          },
-          "last7": {
-            "missed": 1,
-            "total": 14
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "T000278",
-          "name": "Tommy Tuberville",
-          "last": "Tuberville",
-          "party": "R",
-          "state": "AL",
-          "district": null,
-          "chamber": "senate",
-          "status": "OUT",
-          "note": "missed all 1 vote on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 1,
-            "total": 1
-          },
-          "last7": {
-            "missed": 4,
             "total": 14
           },
           "reason": null,
@@ -501,16 +276,66 @@
           "district": null,
           "chamber": "senate",
           "status": "IR",
-          "note": "missed all votes on 18 straight vote days — no announced return",
+          "note": "missed all votes on 19 straight vote days — no announced return",
           "since": "2026-11-09",
-          "streakDays": 18,
+          "streakDays": 19,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 1,
             "total": 1
           },
           "last7": {
             "missed": 14,
+            "total": 14
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "B001243",
+          "name": "Marsha Blackburn",
+          "last": "Blackburn",
+          "party": "R",
+          "state": "TN",
+          "district": null,
+          "chamber": "senate",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 1
+          },
+          "last7": {
+            "missed": 1,
+            "total": 14
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "C001056",
+          "name": "John Cornyn",
+          "last": "Cornyn",
+          "party": "R",
+          "state": "TX",
+          "district": null,
+          "chamber": "senate",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 1
+          },
+          "last7": {
+            "missed": 4,
             "total": 14
           },
           "reason": null,
@@ -530,7 +355,7 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 0,
             "total": 1
           },
@@ -543,19 +368,19 @@
           "reasonSource": null
         },
         {
-          "bioguide": "M001176",
-          "name": "Jeff Merkley",
-          "last": "Merkley",
-          "party": "D",
-          "state": "OR",
+          "bioguide": "H000601",
+          "name": "Bill Hagerty",
+          "last": "Hagerty",
+          "party": "R",
+          "state": "TN",
           "district": null,
           "chamber": "senate",
           "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-12-07",
+          "note": "back on the floor after sitting out 2026-12-14",
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 0,
             "total": 1
           },
@@ -568,19 +393,19 @@
           "reasonSource": null
         },
         {
-          "bioguide": "W000790",
-          "name": "Raphael G. Warnock",
-          "last": "Warnock",
-          "party": "D",
-          "state": "GA",
+          "bioguide": "K000393",
+          "name": "John Kennedy",
+          "last": "Kennedy",
+          "party": "R",
+          "state": "LA",
           "district": null,
           "chamber": "senate",
           "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-12-07",
+          "note": "back on the floor after sitting out 2026-12-14",
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 0,
             "total": 1
           },
@@ -593,24 +418,149 @@
           "reasonSource": null
         },
         {
-          "bioguide": "W000779",
-          "name": "Ron Wyden",
-          "last": "Wyden",
+          "bioguide": "K000367",
+          "name": "Amy Klobuchar",
+          "last": "Klobuchar",
           "party": "D",
-          "state": "OR",
+          "state": "MN",
           "district": null,
           "chamber": "senate",
           "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-12-07",
+          "note": "back on the floor after sitting out 2026-12-14",
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 1
+          },
+          "last7": {
+            "missed": 3,
+            "total": 14
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "M000355",
+          "name": "Mitch McConnell",
+          "last": "McConnell",
+          "party": "R",
+          "state": "KY",
+          "district": null,
+          "chamber": "senate",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 1
+          },
+          "last7": {
+            "missed": 6,
+            "total": 14
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "R000584",
+          "name": "James E. Risch",
+          "last": "Risch",
+          "party": "R",
+          "state": "ID",
+          "district": null,
+          "chamber": "senate",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
             "missed": 0,
             "total": 1
           },
           "last7": {
             "missed": 1,
+            "total": 14
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "S001184",
+          "name": "Tim Scott",
+          "last": "Scott",
+          "party": "R",
+          "state": "SC",
+          "district": null,
+          "chamber": "senate",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 1
+          },
+          "last7": {
+            "missed": 1,
+            "total": 14
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "S001208",
+          "name": "Elissa Slotkin",
+          "last": "Slotkin",
+          "party": "D",
+          "state": "MI",
+          "district": null,
+          "chamber": "senate",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 1
+          },
+          "last7": {
+            "missed": 1,
+            "total": 14
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "T000278",
+          "name": "Tommy Tuberville",
+          "last": "Tuberville",
+          "party": "R",
+          "state": "AL",
+          "district": null,
+          "chamber": "senate",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 1
+          },
+          "last7": {
+            "missed": 3,
             "total": 14
           },
           "reason": null,
@@ -620,8 +570,9 @@
       ]
     },
     "house": {
-      "latestVoteDay": "2026-12-14",
+      "latestVoteDay": "2026-12-15",
       "voteDaysCovered": [
+        "2026-12-15",
         "2026-12-14",
         "2026-12-11",
         "2026-12-10",
@@ -630,17 +581,114 @@
         "2026-12-03",
         "2026-12-02",
         "2026-12-01",
-        "2026-11-30",
-        "2026-11-19"
+        "2026-11-30"
       ],
       "totalMembers": 433,
-      "activeCount": 369,
+      "activeCount": 428,
       "closeCalls": [
         {
-          "id": "house-2026-348",
-          "date": "2026-12-10",
+          "id": "house-2026-358",
+          "date": "2026-12-15",
           "question": "On Ordering the Previous Question",
-          "legisNum": "H RES 1692",
+          "legisNum": "H RES 1699",
+          "result": "Passed",
+          "yeas": 213,
+          "nays": 210,
+          "margin": 3,
+          "absent": 9,
+          "absentees": [
+            {
+              "bioguide": "B000740",
+              "last": "Bice",
+              "party": "R",
+              "state": "OK"
+            },
+            {
+              "bioguide": "C001110",
+              "last": "Correa",
+              "party": "D",
+              "state": "CA"
+            },
+            {
+              "bioguide": "D000032",
+              "last": "Donalds",
+              "party": "R",
+              "state": "FL"
+            },
+            {
+              "bioguide": "D000628",
+              "last": "Dunn",
+              "party": "R",
+              "state": "FL"
+            },
+            {
+              "bioguide": "G000581",
+              "last": "Gonzalez",
+              "party": "D",
+              "state": "TX"
+            },
+            {
+              "bioguide": "H001077",
+              "last": "Higgins",
+              "party": "R",
+              "state": "LA"
+            },
+            {
+              "bioguide": "J000295",
+              "last": "Joyce",
+              "party": "R",
+              "state": "OH"
+            },
+            {
+              "bioguide": "S001215",
+              "last": "Stevens",
+              "party": "D",
+              "state": "MI"
+            }
+          ]
+        },
+        {
+          "id": "house-2026-359",
+          "date": "2026-12-15",
+          "question": "On Agreeing to the Resolution",
+          "legisNum": "H RES 1699",
+          "result": "Failed",
+          "yeas": 212,
+          "nays": 216,
+          "margin": 4,
+          "absent": 4,
+          "absentees": [
+            {
+              "bioguide": "B000740",
+              "last": "Bice",
+              "party": "R",
+              "state": "OK"
+            },
+            {
+              "bioguide": "C001110",
+              "last": "Correa",
+              "party": "D",
+              "state": "CA"
+            },
+            {
+              "bioguide": "D000032",
+              "last": "Donalds",
+              "party": "R",
+              "state": "FL"
+            },
+            {
+              "bioguide": "D000628",
+              "last": "Dunn",
+              "party": "R",
+              "state": "FL"
+            }
+          ]
+        },
+        {
+          "id": "house-2026-360",
+          "date": "2026-12-15",
+          "question": "On Ordering the Previous Question",
+          "legisNum": "H RES 1698",
           "result": "Passed",
           "yeas": 212,
           "nays": 211,
@@ -648,22 +696,22 @@
           "absent": 9,
           "absentees": [
             {
-              "bioguide": "B001302",
-              "last": "Biggs",
+              "bioguide": "B000740",
+              "last": "Bice",
               "party": "R",
-              "state": "AZ"
+              "state": "OK"
+            },
+            {
+              "bioguide": "C001103",
+              "last": "Carter",
+              "party": "R",
+              "state": "GA"
             },
             {
               "bioguide": "C001110",
               "last": "Correa",
               "party": "D",
               "state": "CA"
-            },
-            {
-              "bioguide": "C001132",
-              "last": "Crane",
-              "party": "R",
-              "state": "AZ"
             },
             {
               "bioguide": "D000032",
@@ -678,218 +726,96 @@
               "state": "FL"
             },
             {
-              "bioguide": "G000565",
-              "last": "Gosar",
+              "bioguide": "J000302",
+              "last": "Joyce",
               "party": "R",
-              "state": "AZ"
+              "state": "PA"
             },
             {
-              "bioguide": "M001208",
-              "last": "McBath",
+              "bioguide": "K000400",
+              "last": "Kamlager-Dove",
               "party": "D",
-              "state": "GA"
+              "state": "CA"
             },
             {
-              "bioguide": "M001194",
-              "last": "Moolenaar",
+              "bioguide": "M001157",
+              "last": "McCaul",
               "party": "R",
-              "state": "MI"
+              "state": "TX"
             }
           ]
         },
         {
-          "id": "house-2026-350",
-          "date": "2026-12-10",
-          "question": "On Ordering the Previous Question",
-          "legisNum": "H RES 1691",
+          "id": "house-2026-361",
+          "date": "2026-12-15",
+          "question": "On Agreeing to the Resolution",
+          "legisNum": "H RES 1698",
           "result": "Passed",
-          "yeas": 212,
-          "nays": 210,
+          "yeas": 213,
+          "nays": 211,
           "margin": 2,
-          "absent": 10,
+          "absent": 8,
           "absentees": [
             {
-              "bioguide": "C001051",
-              "last": "Carter",
+              "bioguide": "B000740",
+              "last": "Bice",
+              "party": "R",
+              "state": "OK"
+            },
+            {
+              "bioguide": "C001110",
+              "last": "Correa",
+              "party": "D",
+              "state": "CA"
+            },
+            {
+              "bioguide": "D000032",
+              "last": "Donalds",
+              "party": "R",
+              "state": "FL"
+            },
+            {
+              "bioguide": "D000628",
+              "last": "Dunn",
+              "party": "R",
+              "state": "FL"
+            },
+            {
+              "bioguide": "G000592",
+              "last": "Golden",
+              "party": "D",
+              "state": "ME"
+            },
+            {
+              "bioguide": "M000194",
+              "last": "Mace",
+              "party": "R",
+              "state": "SC"
+            },
+            {
+              "bioguide": "M001157",
+              "last": "McCaul",
               "party": "R",
               "state": "TX"
             },
             {
-              "bioguide": "C001110",
-              "last": "Correa",
+              "bioguide": "G000600",
+              "last": "Gluesenkamp Perez",
               "party": "D",
-              "state": "CA"
-            },
-            {
-              "bioguide": "D000032",
-              "last": "Donalds",
-              "party": "R",
-              "state": "FL"
-            },
-            {
-              "bioguide": "D000628",
-              "last": "Dunn",
-              "party": "R",
-              "state": "FL"
-            },
-            {
-              "bioguide": "L000598",
-              "last": "LaLota",
-              "party": "R",
-              "state": "NY"
-            },
-            {
-              "bioguide": "M001208",
-              "last": "McBath",
-              "party": "D",
-              "state": "GA"
-            },
-            {
-              "bioguide": "M001194",
-              "last": "Moolenaar",
-              "party": "R",
-              "state": "MI"
-            },
-            {
-              "bioguide": "S001189",
-              "last": "Scott",
-              "party": "R",
-              "state": "GA"
-            }
-          ]
-        },
-        {
-          "id": "house-2026-354",
-          "date": "2026-12-10",
-          "question": "On Agreeing to the Resolution",
-          "legisNum": "H CON RES 126",
-          "result": "Passed",
-          "yeas": 213,
-          "nays": 208,
-          "margin": 5,
-          "absent": 11,
-          "absentees": [
-            {
-              "bioguide": "B001321",
-              "last": "Barrett",
-              "party": "R",
-              "state": "MI"
-            },
-            {
-              "bioguide": "C001039",
-              "last": "Cammack",
-              "party": "R",
-              "state": "FL"
-            },
-            {
-              "bioguide": "C001110",
-              "last": "Correa",
-              "party": "D",
-              "state": "CA"
-            },
-            {
-              "bioguide": "D000032",
-              "last": "Donalds",
-              "party": "R",
-              "state": "FL"
-            },
-            {
-              "bioguide": "D000628",
-              "last": "Dunn",
-              "party": "R",
-              "state": "FL"
-            },
-            {
-              "bioguide": "M001208",
-              "last": "McBath",
-              "party": "D",
-              "state": "GA"
-            },
-            {
-              "bioguide": "M001215",
-              "last": "Miller-Meeks",
-              "party": "R",
-              "state": "IA"
-            },
-            {
-              "bioguide": "N000193",
-              "last": "Nunn",
-              "party": "R",
-              "state": "IA"
-            }
-          ]
-        },
-        {
-          "id": "house-2026-335",
-          "date": "2026-12-02",
-          "question": "On Ordering the Previous Question",
-          "legisNum": "H RES 1679",
-          "result": "Passed",
-          "yeas": 210,
-          "nays": 207,
-          "margin": 3,
-          "absent": 16,
-          "absentees": [
-            {
-              "bioguide": "B001322",
-              "last": "Baumgartner",
-              "party": "R",
               "state": "WA"
-            },
-            {
-              "bioguide": "B001292",
-              "last": "Beyer",
-              "party": "D",
-              "state": "VA"
-            },
-            {
-              "bioguide": "B000740",
-              "last": "Bice",
-              "party": "R",
-              "state": "OK"
-            },
-            {
-              "bioguide": "C001136",
-              "last": "Conaway",
-              "party": "D",
-              "state": "NJ"
-            },
-            {
-              "bioguide": "C001110",
-              "last": "Correa",
-              "party": "D",
-              "state": "CA"
-            },
-            {
-              "bioguide": "C001121",
-              "last": "Crow",
-              "party": "D",
-              "state": "CO"
-            },
-            {
-              "bioguide": "D000616",
-              "last": "DesJarlais",
-              "party": "R",
-              "state": "TN"
-            },
-            {
-              "bioguide": "D000032",
-              "last": "Donalds",
-              "party": "R",
-              "state": "FL"
             }
           ]
         },
         {
-          "id": "house-2026-336",
-          "date": "2026-12-02",
-          "question": "On Agreeing to the Resolution",
-          "legisNum": "H RES 1679",
-          "result": "Passed",
-          "yeas": 212,
-          "nays": 206,
-          "margin": 6,
-          "absent": 15,
+          "id": "house-2026-363",
+          "date": "2026-12-15",
+          "question": "On Motion to Commit",
+          "legisNum": "S 4668",
+          "result": "Failed",
+          "yeas": 208,
+          "nays": 209,
+          "margin": 1,
+          "absent": 14,
           "absentees": [
             {
               "bioguide": "B000740",
@@ -898,36 +824,24 @@
               "state": "OK"
             },
             {
-              "bioguide": "B001328",
-              "last": "Blair",
+              "bioguide": "C001110",
+              "last": "Correa",
               "party": "D",
-              "state": "GA"
+              "state": "CA"
             },
             {
-              "bioguide": "C001126",
-              "last": "Carey",
+              "bioguide": "C001059",
+              "last": "Costa",
+              "party": "D",
+              "state": "CA"
+            },
+            {
+              "bioguide": "D000626",
+              "last": "Davidson",
               "party": "R",
               "state": "OH"
             },
             {
-              "bioguide": "C001136",
-              "last": "Conaway",
-              "party": "D",
-              "state": "NJ"
-            },
-            {
-              "bioguide": "C001110",
-              "last": "Correa",
-              "party": "D",
-              "state": "CA"
-            },
-            {
-              "bioguide": "C001121",
-              "last": "Crow",
-              "party": "D",
-              "state": "CO"
-            },
-            {
               "bioguide": "D000032",
               "last": "Donalds",
               "party": "R",
@@ -938,111 +852,23 @@
               "last": "Dunn",
               "party": "R",
               "state": "FL"
+            },
+            {
+              "bioguide": "G000592",
+              "last": "Golden",
+              "party": "D",
+              "state": "ME"
+            },
+            {
+              "bioguide": "I000056",
+              "last": "Issa",
+              "party": "R",
+              "state": "CA"
             }
           ]
         }
       ],
       "listed": [
-        {
-          "bioguide": "A000372",
-          "name": "Rick W. Allen",
-          "last": "Allen",
-          "party": "R",
-          "state": "GA",
-          "district": 12,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 3,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "B001282",
-          "name": "Andy Barr",
-          "last": "Barr",
-          "party": "R",
-          "state": "KY",
-          "district": 6,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "B001321",
-          "name": "Tom Barrett",
-          "last": "Barrett",
-          "party": "R",
-          "state": "MI",
-          "district": 7,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 4,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "B001281",
-          "name": "Joyce Beatty",
-          "last": "Beatty",
-          "party": "D",
-          "state": "OH",
-          "district": 3,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
         {
           "bioguide": "B000740",
           "name": "Stephanie I. Bice",
@@ -1052,1371 +878,21 @@
           "district": 5,
           "chamber": "house",
           "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
+          "note": "missed all 7 votes on 2026-12-15",
           "since": "2026-12-14",
-          "streakDays": 1,
+          "streakDays": 2,
           "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
+            "date": "2026-12-15",
+            "missed": 7,
+            "total": 7
           },
           "last7": {
-            "missed": 3,
-            "total": 18
+            "missed": 10,
+            "total": 25
           },
-          "reason": "unable to vote on specified date",
-          "detail": "Mrs. Bice was unable to vote on December 3, 2026, and stated how she would have voted on Roll Call No. 339.",
+          "reason": "unable to vote",
+          "detail": "Mrs. Bice was unable to vote on December 3, 2026, and stated she would have voted YEA on Roll Call No. 339.",
           "reasonSource": "Congressional Record 2026-12-08"
-        },
-        {
-          "bioguide": "B001257",
-          "name": "Gus M. Bilirakis",
-          "last": "Bilirakis",
-          "party": "R",
-          "state": "FL",
-          "district": 12,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 3,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "B001296",
-          "name": "Brendan F. Boyle",
-          "last": "Boyle",
-          "party": "D",
-          "state": "PA",
-          "district": 2,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "B001260",
-          "name": "Vern Buchanan",
-          "last": "Buchanan",
-          "party": "R",
-          "state": "FL",
-          "district": 16,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 5,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "B001316",
-          "name": "Eric Burlison",
-          "last": "Burlison",
-          "party": "R",
-          "state": "MO",
-          "district": 7,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 3,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "C001126",
-          "name": "Mike Carey",
-          "last": "Carey",
-          "party": "R",
-          "state": "OH",
-          "district": 15,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "C001131",
-          "name": "Greg Casar",
-          "last": "Casar",
-          "party": "D",
-          "state": "TX",
-          "district": 35,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "C001066",
-          "name": "Kathy Castor",
-          "last": "Castor",
-          "party": "D",
-          "state": "FL",
-          "district": 14,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "C001080",
-          "name": "Judy Chu",
-          "last": "Chu",
-          "party": "D",
-          "state": "CA",
-          "district": 28,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "C001133",
-          "name": "Juan Ciscomani",
-          "last": "Ciscomani",
-          "party": "R",
-          "state": "AZ",
-          "district": 6,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "C001108",
-          "name": "James Comer",
-          "last": "Comer",
-          "party": "R",
-          "state": "KY",
-          "district": 1,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 4,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "C001119",
-          "name": "Angie Craig",
-          "last": "Craig",
-          "party": "D",
-          "state": "MN",
-          "district": 2,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 4,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "D000616",
-          "name": "Scott DesJarlais",
-          "last": "DesJarlais",
-          "party": "R",
-          "state": "TN",
-          "district": 4,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 3,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "D000399",
-          "name": "Lloyd Doggett",
-          "last": "Doggett",
-          "party": "D",
-          "state": "TX",
-          "district": 37,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 3,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "F000480",
-          "name": "Vince Fong",
-          "last": "Fong",
-          "party": "R",
-          "state": "CA",
-          "district": 20,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "F000472",
-          "name": "Scott Franklin",
-          "last": "Franklin",
-          "party": "R",
-          "state": "FL",
-          "district": 18,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "G000598",
-          "name": "Robert Garcia",
-          "last": "Garcia",
-          "party": "D",
-          "state": "CA",
-          "district": 42,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 4,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "G000599",
-          "name": "Daniel S. Goldman",
-          "last": "Goldman",
-          "party": "D",
-          "state": "NY",
-          "district": 10,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "H001091",
-          "name": "Ashley Hinson",
-          "last": "Hinson",
-          "party": "R",
-          "state": "IA",
-          "district": 2,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "J000310",
-          "name": "Julie Johnson",
-          "last": "Johnson",
-          "party": "D",
-          "state": "TX",
-          "district": 32,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "K000376",
-          "name": "Mike Kelly",
-          "last": "Kelly",
-          "party": "R",
-          "state": "PA",
-          "district": 16,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "K000389",
-          "name": "Ro Khanna",
-          "last": "Khanna",
-          "party": "D",
-          "state": "CA",
-          "district": 17,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 4,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "K000399",
-          "name": "Jennifer A. Kiggans",
-          "last": "Kiggans",
-          "party": "R",
-          "state": "VA",
-          "district": 2,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 4,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "L000598",
-          "name": "Nick LaLota",
-          "last": "LaLota",
-          "party": "R",
-          "state": "NY",
-          "district": 1,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 4,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "L000597",
-          "name": "Laurel M. Lee",
-          "last": "Lee",
-          "party": "R",
-          "state": "FL",
-          "district": 15,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "L000596",
-          "name": "Anna Paulina Luna",
-          "last": "Luna",
-          "party": "R",
-          "state": "FL",
-          "district": 13,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 3,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "L000603",
-          "name": "Morgan Luttrell",
-          "last": "Luttrell",
-          "party": "R",
-          "state": "TX",
-          "district": 8,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 3,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "M001157",
-          "name": "Michael T. McCaul",
-          "last": "McCaul",
-          "party": "R",
-          "state": "TX",
-          "district": 10,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 4,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "M001137",
-          "name": "Gregory W. Meeks",
-          "last": "Meeks",
-          "party": "D",
-          "state": "NY",
-          "district": 5,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "M001188",
-          "name": "Grace Meng",
-          "last": "Meng",
-          "party": "D",
-          "state": "NY",
-          "district": 6,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "M001211",
-          "name": "Mary E. Miller",
-          "last": "Miller",
-          "party": "R",
-          "state": "IL",
-          "district": 15,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 3,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "M001222",
-          "name": "Max L. Miller",
-          "last": "Miller",
-          "party": "R",
-          "state": "OH",
-          "district": 7,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-11",
-          "streakDays": 2,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 5,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "M001212",
-          "name": "Barry Moore",
-          "last": "Moore",
-          "party": "R",
-          "state": "AL",
-          "district": 1,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "N000026",
-          "name": "Troy E. Nehls",
-          "last": "Nehls",
-          "party": "R",
-          "state": "TX",
-          "district": 22,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "N000189",
-          "name": "Dan Newhouse",
-          "last": "Newhouse",
-          "party": "R",
-          "state": "WA",
-          "district": 4,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 3,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "N000188",
-          "name": "Donald Norcross",
-          "last": "Norcross",
-          "party": "D",
-          "state": "NJ",
-          "district": 1,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-11",
-          "streakDays": 2,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 3,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "R000622",
-          "name": "Josh Riley",
-          "last": "Riley",
-          "party": "D",
-          "state": "NY",
-          "district": 19,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "R000620",
-          "name": "Luz M. Rivas",
-          "last": "Rivas",
-          "party": "D",
-          "state": "CA",
-          "district": 29,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "R000614",
-          "name": "Chip Roy",
-          "last": "Roy",
-          "party": "R",
-          "state": "TX",
-          "district": 21,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 3,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "S001176",
-          "name": "Steve Scalise",
-          "last": "Scalise",
-          "party": "R",
-          "state": "LA",
-          "district": 1,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 4,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "S001145",
-          "name": "Janice D. Schakowsky",
-          "last": "Schakowsky",
-          "party": "D",
-          "state": "IL",
-          "district": 9,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 4,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "S001221",
-          "name": "Hillary J. Scholten",
-          "last": "Scholten",
-          "party": "D",
-          "state": "MI",
-          "district": 3,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "S001196",
-          "name": "Elise M. Stefanik",
-          "last": "Stefanik",
-          "party": "R",
-          "state": "NY",
-          "district": 21,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 4,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "S001214",
-          "name": "W. Gregory Steube",
-          "last": "Steube",
-          "party": "R",
-          "state": "FL",
-          "district": 17,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "S001220",
-          "name": "Dale W. Strong",
-          "last": "Strong",
-          "party": "R",
-          "state": "AL",
-          "district": 5,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 3,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "T000478",
-          "name": "Claudia Tenney",
-          "last": "Tenney",
-          "party": "R",
-          "state": "NY",
-          "district": 24,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "T000165",
-          "name": "Thomas P. Tiffany",
-          "last": "Tiffany",
-          "party": "R",
-          "state": "WI",
-          "district": 7,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 3,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "T000481",
-          "name": "Rashida Tlaib",
-          "last": "Tlaib",
-          "party": "D",
-          "state": "MI",
-          "district": 12,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "V000081",
-          "name": "Nydia M. Velázquez",
-          "last": "Velázquez",
-          "party": "D",
-          "state": "NY",
-          "district": 7,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 5,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "W000812",
-          "name": "Ann Wagner",
-          "last": "Wagner",
-          "party": "R",
-          "state": "MO",
-          "district": 2,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 3,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "W000187",
-          "name": "Maxine Waters",
-          "last": "Waters",
-          "party": "D",
-          "state": "CA",
-          "district": 43,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "W000822",
-          "name": "Bonnie Watson Coleman",
-          "last": "Watson Coleman",
-          "party": "D",
-          "state": "NJ",
-          "district": 12,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "W000806",
-          "name": "Daniel Webster",
-          "last": "Webster",
-          "party": "R",
-          "state": "FL",
-          "district": 11,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 4,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "W000816",
-          "name": "Roger Williams",
-          "last": "Williams",
-          "party": "R",
-          "state": "TX",
-          "district": 25,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "W000795",
-          "name": "Joe Wilson",
-          "last": "Wilson",
-          "party": "R",
-          "state": "SC",
-          "district": 2,
-          "chamber": "house",
-          "status": "OUT",
-          "note": "missed all 2 votes on 2026-12-14",
-          "since": "2026-12-14",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 3,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
         },
         {
           "bioguide": "C001110",
@@ -2427,17 +903,17 @@
           "district": 46,
           "chamber": "house",
           "status": "IR",
-          "note": "missed all votes on 16 straight vote days — no announced return",
+          "note": "missed all votes on 17 straight vote days — no announced return",
           "since": "2026-11-09",
-          "streakDays": 16,
+          "streakDays": 17,
           "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
+            "date": "2026-12-15",
+            "missed": 7,
+            "total": 7
           },
           "last7": {
-            "missed": 18,
-            "total": 18
+            "missed": 25,
+            "total": 25
           },
           "reason": "necessarily absent",
           "detail": "J. Luis Correa was necessarily absent on November 9, 2026 and missed votes on Roll Call No. 315 and 316.",
@@ -2452,17 +928,17 @@
           "district": 19,
           "chamber": "house",
           "status": "IR",
-          "note": "missed all votes on 7 straight vote days — no announced return",
+          "note": "missed all votes on 8 straight vote days — no announced return",
           "since": "2026-12-02",
-          "streakDays": 7,
+          "streakDays": 8,
           "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
+            "date": "2026-12-15",
+            "missed": 7,
+            "total": 7
           },
           "last7": {
-            "missed": 18,
-            "total": 18
+            "missed": 25,
+            "total": 25
           },
           "reason": null,
           "detail": null,
@@ -2477,17 +953,17 @@
           "district": 2,
           "chamber": "house",
           "status": "IR",
-          "note": "missed all votes on 24 straight vote days — no announced return",
+          "note": "missed all votes on 25 straight vote days — no announced return",
           "since": "2026-07-23",
-          "streakDays": 24,
+          "streakDays": 25,
           "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
+            "date": "2026-12-15",
+            "missed": 7,
+            "total": 7
           },
           "last7": {
-            "missed": 18,
-            "total": 18
+            "missed": 25,
+            "total": 25
           },
           "reason": null,
           "detail": null,
@@ -2519,225 +995,275 @@
           "reasonSource": null
         },
         {
-          "bioguide": "W000808",
-          "name": "Frederica S. Wilson",
-          "last": "Wilson",
-          "party": "D",
-          "state": "FL",
-          "district": 24,
-          "chamber": "house",
-          "status": "IR",
-          "note": "missed all votes on 5 straight vote days — no announced return",
-          "since": "2026-12-08",
-          "streakDays": 5,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 2,
-            "total": 2
-          },
-          "last7": {
-            "missed": 18,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "C001129",
-          "name": "Mike Collins",
-          "last": "Collins",
+          "bioguide": "A000372",
+          "name": "Rick W. Allen",
+          "last": "Allen",
           "party": "R",
           "state": "GA",
-          "district": 10,
+          "district": 12,
           "chamber": "house",
-          "status": "QUESTIONABLE",
-          "note": "missed 1 of 2 votes on 2026-12-14",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
-            "missed": 1,
-            "total": 2
-          },
-          "last7": {
-            "missed": 1,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "C001120",
-          "name": "Dan Crenshaw",
-          "last": "Crenshaw",
-          "party": "R",
-          "state": "TX",
-          "district": 2,
-          "chamber": "house",
-          "status": "QUESTIONABLE",
-          "note": "missed 1 of 2 votes on 2026-12-14",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 1,
-            "total": 2
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
           },
           "last7": {
             "missed": 3,
-            "total": 18
+            "total": 25
           },
           "reason": null,
           "detail": null,
           "reasonSource": null
         },
         {
-          "bioguide": "C001130",
-          "name": "Jasmine Crockett",
-          "last": "Crockett",
-          "party": "D",
-          "state": "TX",
-          "district": 30,
+          "bioguide": "B001282",
+          "name": "Andy Barr",
+          "last": "Barr",
+          "party": "R",
+          "state": "KY",
+          "district": 6,
           "chamber": "house",
-          "status": "QUESTIONABLE",
-          "note": "missed 1 of 2 votes on 2026-12-14",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
-            "missed": 1,
-            "total": 2
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
           },
           "last7": {
             "missed": 2,
-            "total": 18
+            "total": 25
           },
           "reason": null,
           "detail": null,
           "reasonSource": null
         },
         {
-          "bioguide": "K000375",
-          "name": "William R. Keating",
-          "last": "Keating",
-          "party": "D",
-          "state": "MA",
-          "district": 9,
-          "chamber": "house",
-          "status": "QUESTIONABLE",
-          "note": "missed 1 of 2 votes on 2026-12-14",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 1,
-            "total": 2
-          },
-          "last7": {
-            "missed": 1,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "L000582",
-          "name": "Ted Lieu",
-          "last": "Lieu",
-          "party": "D",
-          "state": "CA",
-          "district": 36,
-          "chamber": "house",
-          "status": "QUESTIONABLE",
-          "note": "missed 1 of 2 votes on 2026-12-14",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 1,
-            "total": 2
-          },
-          "last7": {
-            "missed": 1,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "R000610",
-          "name": "Guy Reschenthaler",
-          "last": "Reschenthaler",
+          "bioguide": "B001321",
+          "name": "Tom Barrett",
+          "last": "Barrett",
           "party": "R",
-          "state": "PA",
-          "district": 14,
-          "chamber": "house",
-          "status": "QUESTIONABLE",
-          "note": "missed 1 of 2 votes on 2026-12-14",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 1,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "R000575",
-          "name": "Mike Rogers",
-          "last": "Rogers",
-          "party": "R",
-          "state": "AL",
-          "district": 3,
-          "chamber": "house",
-          "status": "QUESTIONABLE",
-          "note": "missed 1 of 2 votes on 2026-12-14",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-14",
-            "missed": 1,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 18
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "V000139",
-          "name": "Matt Van Epps",
-          "last": "Van Epps",
-          "party": "R",
-          "state": "TN",
+          "state": "MI",
           "district": 7,
           "chamber": "house",
-          "status": "QUESTIONABLE",
-          "note": "missed 1 of 2 votes on 2026-12-14",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
-            "missed": 1,
-            "total": 2
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
           },
           "last7": {
-            "missed": 1,
-            "total": 18
+            "missed": 4,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "B001281",
+          "name": "Joyce Beatty",
+          "last": "Beatty",
+          "party": "D",
+          "state": "OH",
+          "district": 3,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "B001257",
+          "name": "Gus M. Bilirakis",
+          "last": "Bilirakis",
+          "party": "R",
+          "state": "FL",
+          "district": 12,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 3,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "B001296",
+          "name": "Brendan F. Boyle",
+          "last": "Boyle",
+          "party": "D",
+          "state": "PA",
+          "district": 2,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "B001260",
+          "name": "Vern Buchanan",
+          "last": "Buchanan",
+          "party": "R",
+          "state": "FL",
+          "district": 16,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 5,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "B001316",
+          "name": "Eric Burlison",
+          "last": "Burlison",
+          "party": "R",
+          "state": "MO",
+          "district": 7,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 3,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "C001126",
+          "name": "Mike Carey",
+          "last": "Carey",
+          "party": "R",
+          "state": "OH",
+          "district": 15,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "C001131",
+          "name": "Greg Casar",
+          "last": "Casar",
+          "party": "D",
+          "state": "TX",
+          "district": 35,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "C001066",
+          "name": "Kathy Castor",
+          "last": "Castor",
+          "party": "D",
+          "state": "FL",
+          "district": 14,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
           },
           "reason": null,
           "detail": null,
@@ -2756,13 +1282,63 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 0,
-            "total": 2
+            "total": 7
           },
           "last7": {
             "missed": 2,
-            "total": 18
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "C001080",
+          "name": "Judy Chu",
+          "last": "Chu",
+          "party": "D",
+          "state": "CA",
+          "district": 28,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "C001133",
+          "name": "Juan Ciscomani",
+          "last": "Ciscomani",
+          "party": "R",
+          "state": "AZ",
+          "district": 6,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
           },
           "reason": null,
           "detail": null,
@@ -2781,13 +1357,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 0,
-            "total": 2
+            "total": 7
           },
           "last7": {
             "missed": 1,
-            "total": 18
+            "total": 25
           },
           "reason": null,
           "detail": null,
@@ -2806,13 +1382,88 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 0,
-            "total": 2
+            "total": 7
           },
           "last7": {
             "missed": 5,
-            "total": 18
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "C001108",
+          "name": "James Comer",
+          "last": "Comer",
+          "party": "R",
+          "state": "KY",
+          "district": 1,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 4,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "C001119",
+          "name": "Angie Craig",
+          "last": "Craig",
+          "party": "D",
+          "state": "MN",
+          "district": 2,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 4,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "C001120",
+          "name": "Dan Crenshaw",
+          "last": "Crenshaw",
+          "party": "R",
+          "state": "TX",
+          "district": 2,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-11",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 3,
+            "total": 25
           },
           "reason": null,
           "detail": null,
@@ -2831,13 +1482,63 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 0,
-            "total": 2
+            "total": 7
           },
           "last7": {
             "missed": 2,
-            "total": 18
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "D000616",
+          "name": "Scott DesJarlais",
+          "last": "DesJarlais",
+          "party": "R",
+          "state": "TN",
+          "district": 4,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 3,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "D000399",
+          "name": "Lloyd Doggett",
+          "last": "Doggett",
+          "party": "D",
+          "state": "TX",
+          "district": 37,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 3,
+            "total": 25
           },
           "reason": null,
           "detail": null,
@@ -2856,13 +1557,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 0,
-            "total": 2
+            "total": 7
           },
           "last7": {
             "missed": 1,
-            "total": 18
+            "total": 25
           },
           "reason": null,
           "detail": null,
@@ -2881,13 +1582,88 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 0,
-            "total": 2
+            "total": 7
           },
           "last7": {
             "missed": 2,
-            "total": 18
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "F000480",
+          "name": "Vince Fong",
+          "last": "Fong",
+          "party": "R",
+          "state": "CA",
+          "district": 20,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "F000472",
+          "name": "Scott Franklin",
+          "last": "Franklin",
+          "party": "R",
+          "state": "FL",
+          "district": 18,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "G000598",
+          "name": "Robert Garcia",
+          "last": "Garcia",
+          "party": "D",
+          "state": "CA",
+          "district": 42,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 4,
+            "total": 25
           },
           "reason": null,
           "detail": null,
@@ -2906,13 +1682,38 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
-            "missed": 0,
-            "total": 2
+            "date": "2026-12-15",
+            "missed": 2,
+            "total": 7
           },
           "last7": {
-            "missed": 3,
-            "total": 18
+            "missed": 5,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "G000599",
+          "name": "Daniel S. Goldman",
+          "last": "Goldman",
+          "party": "D",
+          "state": "NY",
+          "district": 10,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
           },
           "reason": null,
           "detail": null,
@@ -2931,13 +1732,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 0,
-            "total": 2
+            "total": 7
           },
           "last7": {
             "missed": 2,
-            "total": 18
+            "total": 25
           },
           "reason": null,
           "detail": null,
@@ -2956,13 +1757,38 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 0,
-            "total": 2
+            "total": 7
           },
           "last7": {
             "missed": 2,
-            "total": 18
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "H001091",
+          "name": "Ashley Hinson",
+          "last": "Hinson",
+          "party": "R",
+          "state": "IA",
+          "district": 2,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
           },
           "reason": null,
           "detail": null,
@@ -2981,13 +1807,63 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 0,
-            "total": 2
+            "total": 7
           },
           "last7": {
             "missed": 3,
-            "total": 18
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "J000310",
+          "name": "Julie Johnson",
+          "last": "Johnson",
+          "party": "D",
+          "state": "TX",
+          "district": 32,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "K000376",
+          "name": "Mike Kelly",
+          "last": "Kelly",
+          "party": "R",
+          "state": "PA",
+          "district": 16,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
           },
           "reason": null,
           "detail": null,
@@ -3006,13 +1882,113 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 0,
-            "total": 2
+            "total": 7
           },
           "last7": {
             "missed": 1,
-            "total": 18
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "K000389",
+          "name": "Ro Khanna",
+          "last": "Khanna",
+          "party": "D",
+          "state": "CA",
+          "district": 17,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 4,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "K000399",
+          "name": "Jennifer A. Kiggans",
+          "last": "Kiggans",
+          "party": "R",
+          "state": "VA",
+          "district": 2,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 4,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "L000598",
+          "name": "Nick LaLota",
+          "last": "LaLota",
+          "party": "R",
+          "state": "NY",
+          "district": 1,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 4,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "L000597",
+          "name": "Laurel M. Lee",
+          "last": "Lee",
+          "party": "R",
+          "state": "FL",
+          "district": 15,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
           },
           "reason": null,
           "detail": null,
@@ -3031,13 +2007,63 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 0,
-            "total": 2
+            "total": 7
           },
           "last7": {
             "missed": 3,
-            "total": 18
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "L000596",
+          "name": "Anna Paulina Luna",
+          "last": "Luna",
+          "party": "R",
+          "state": "FL",
+          "district": 13,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 3,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "L000603",
+          "name": "Morgan Luttrell",
+          "last": "Luttrell",
+          "party": "R",
+          "state": "TX",
+          "district": 8,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 3,
+            "total": 25
           },
           "reason": null,
           "detail": null,
@@ -3056,13 +2082,38 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 0,
-            "total": 2
+            "total": 7
           },
           "last7": {
             "missed": 9,
-            "total": 18
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "M001157",
+          "name": "Michael T. McCaul",
+          "last": "McCaul",
+          "party": "R",
+          "state": "TX",
+          "district": 10,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 2,
+            "total": 7
+          },
+          "last7": {
+            "missed": 6,
+            "total": 25
           },
           "reason": null,
           "detail": null,
@@ -3081,13 +2132,63 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 0,
-            "total": 2
+            "total": 7
           },
           "last7": {
             "missed": 4,
-            "total": 18
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "M001137",
+          "name": "Gregory W. Meeks",
+          "last": "Meeks",
+          "party": "D",
+          "state": "NY",
+          "district": 5,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "M001188",
+          "name": "Grace Meng",
+          "last": "Meng",
+          "party": "D",
+          "state": "NY",
+          "district": 6,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
           },
           "reason": null,
           "detail": null,
@@ -3106,13 +2207,163 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 0,
-            "total": 2
+            "total": 7
           },
           "last7": {
             "missed": 2,
-            "total": 18
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "M001211",
+          "name": "Mary E. Miller",
+          "last": "Miller",
+          "party": "R",
+          "state": "IL",
+          "district": 15,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 1,
+            "total": 7
+          },
+          "last7": {
+            "missed": 4,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "M001222",
+          "name": "Max L. Miller",
+          "last": "Miller",
+          "party": "R",
+          "state": "OH",
+          "district": 7,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 1,
+            "total": 7
+          },
+          "last7": {
+            "missed": 6,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "M001212",
+          "name": "Barry Moore",
+          "last": "Moore",
+          "party": "R",
+          "state": "AL",
+          "district": 1,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "N000026",
+          "name": "Troy E. Nehls",
+          "last": "Nehls",
+          "party": "R",
+          "state": "TX",
+          "district": 22,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "N000189",
+          "name": "Dan Newhouse",
+          "last": "Newhouse",
+          "party": "R",
+          "state": "WA",
+          "district": 4,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 3,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "N000188",
+          "name": "Donald Norcross",
+          "last": "Norcross",
+          "party": "D",
+          "state": "NJ",
+          "district": 1,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 3,
+            "total": 25
           },
           "reason": null,
           "detail": null,
@@ -3131,13 +2382,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 0,
-            "total": 2
+            "total": 7
           },
           "last7": {
             "missed": 4,
-            "total": 18
+            "total": 25
           },
           "reason": null,
           "detail": null,
@@ -3156,13 +2407,513 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 0,
-            "total": 2
+            "total": 7
           },
           "last7": {
             "missed": 3,
-            "total": 18
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "R000622",
+          "name": "Josh Riley",
+          "last": "Riley",
+          "party": "D",
+          "state": "NY",
+          "district": 19,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "R000620",
+          "name": "Luz M. Rivas",
+          "last": "Rivas",
+          "party": "D",
+          "state": "CA",
+          "district": 29,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "R000614",
+          "name": "Chip Roy",
+          "last": "Roy",
+          "party": "R",
+          "state": "TX",
+          "district": 21,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 3,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "S001176",
+          "name": "Steve Scalise",
+          "last": "Scalise",
+          "party": "R",
+          "state": "LA",
+          "district": 1,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 4,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "S001145",
+          "name": "Janice D. Schakowsky",
+          "last": "Schakowsky",
+          "party": "D",
+          "state": "IL",
+          "district": 9,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 4,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "S001221",
+          "name": "Hillary J. Scholten",
+          "last": "Scholten",
+          "party": "D",
+          "state": "MI",
+          "district": 3,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "S001196",
+          "name": "Elise M. Stefanik",
+          "last": "Stefanik",
+          "party": "R",
+          "state": "NY",
+          "district": 21,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 4,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "S001214",
+          "name": "W. Gregory Steube",
+          "last": "Steube",
+          "party": "R",
+          "state": "FL",
+          "district": 17,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 1,
+            "total": 7
+          },
+          "last7": {
+            "missed": 3,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "S001220",
+          "name": "Dale W. Strong",
+          "last": "Strong",
+          "party": "R",
+          "state": "AL",
+          "district": 5,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 3,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "T000478",
+          "name": "Claudia Tenney",
+          "last": "Tenney",
+          "party": "R",
+          "state": "NY",
+          "district": 24,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "T000165",
+          "name": "Thomas P. Tiffany",
+          "last": "Tiffany",
+          "party": "R",
+          "state": "WI",
+          "district": 7,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 3,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "T000481",
+          "name": "Rashida Tlaib",
+          "last": "Tlaib",
+          "party": "D",
+          "state": "MI",
+          "district": 12,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "V000081",
+          "name": "Nydia M. Velázquez",
+          "last": "Velázquez",
+          "party": "D",
+          "state": "NY",
+          "district": 7,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 2,
+            "total": 7
+          },
+          "last7": {
+            "missed": 7,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "W000812",
+          "name": "Ann Wagner",
+          "last": "Wagner",
+          "party": "R",
+          "state": "MO",
+          "district": 2,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 3,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "W000187",
+          "name": "Maxine Waters",
+          "last": "Waters",
+          "party": "D",
+          "state": "CA",
+          "district": 43,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "W000822",
+          "name": "Bonnie Watson Coleman",
+          "last": "Watson Coleman",
+          "party": "D",
+          "state": "NJ",
+          "district": 12,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "W000806",
+          "name": "Daniel Webster",
+          "last": "Webster",
+          "party": "R",
+          "state": "FL",
+          "district": 11,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 4,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "W000816",
+          "name": "Roger Williams",
+          "last": "Williams",
+          "party": "R",
+          "state": "TX",
+          "district": 25,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 2,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "W000795",
+          "name": "Joe Wilson",
+          "last": "Wilson",
+          "party": "R",
+          "state": "SC",
+          "district": 2,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 1,
+            "total": 7
+          },
+          "last7": {
+            "missed": 4,
+            "total": 25
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "W000808",
+          "name": "Frederica S. Wilson",
+          "last": "Wilson",
+          "party": "D",
+          "state": "FL",
+          "district": 24,
+          "chamber": "house",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-14",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-15",
+            "missed": 0,
+            "total": 7
+          },
+          "last7": {
+            "missed": 18,
+            "total": 25
           },
           "reason": null,
           "detail": null,
@@ -3181,13 +2932,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-14",
+            "date": "2026-12-15",
             "missed": 0,
-            "total": 2
+            "total": 7
           },
           "last7": {
             "missed": 7,
-            "total": 18
+            "total": 25
           },
           "reason": null,
           "detail": null,

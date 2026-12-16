@@ -1,7 +1,7 @@
 {
   "B000740": {
-    "reason": "unable to vote on specified date",
-    "detail": "Mrs. Bice was unable to vote on December 3, 2026, and stated how she would have voted on Roll Call No. 339.",
+    "reason": "unable to vote",
+    "detail": "Mrs. Bice was unable to vote on December 3, 2026, and stated she would have voted YEA on Roll Call No. 339.",
     "onLeave": false,
     "source": "Congressional Record 2026-12-08",
     "date": "2026-12-08"

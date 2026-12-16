@@ -1,48 +1,98 @@
 {
-  "generatedAt": "2026-12-15T07:47:32.842Z",
+  "generatedAt": "2026-12-16T04:57:11.759Z",
   "reportDate": "2026-12-15",
-  "recordIssueDate": "2026-12-11",
+  "recordIssueDate": "2026-12-14",
   "available": true,
-  "headline": "House dominates the farm bill fight with a 376-43 smash while Senate lines up a Monday showdown over the amendment!",
+  "headline": "Senate passes eight bills and sets up trio of judicial confirmations for this week!",
   "chambers": {
     "senate": {
-      "nextMeeting": "Monday, December 14 at 3:00 PM",
-      "lastSessionSummary": "The Senate powered through nearly two dozen bills on Friday, including major victories on reading education, veterans benefits, and biological product interchangeability. The chamber also reached a critical decision point on a continuing appropriations measure, clearing the decks for a Monday showdown on the farm bill after invoking cloture on the motion to proceed.",
-      "onTheFloor": [
-        {
-          "measure": "H.R. 11270",
-          "title": "Farm, Food, and National Security Act—agriculture reform through fiscal year 2031",
-          "status": "Cloture vote scheduled Monday, December 14 at 5:30 PM on motion to proceed"
-        },
-        {
-          "measure": "James Cody Hiland nomination",
-          "title": "United States Circuit Judge for the Eighth Circuit",
-          "status": "Cloture invoked 51-41; confirmation vote no earlier than Monday, December 14 at 5:30 PM"
-        }
-      ]
-    },
-    "house": {
-      "nextMeeting": "Monday, December 14 at 12:00 PM",
-      "lastSessionSummary": "The House passed the Farm, Food, and National Security Act on Friday by an overwhelming 376-43 margin, representing a rare bipartisan consensus on agricultural policy. The chamber adjourned after a productive morning-hour debate schedule was set for the week ahead.",
+      "nextMeeting": "Tuesday, December 15 at 10:00 AM",
+      "lastSessionSummary": "The Senate passed eight bills on Monday covering rural healthcare, broadband deployment, semiconductor supply chains, and Native American affairs. Senate also achieved a 83-6 cloture vote to advance the Farm, Food, and National Security Act and scheduled judicial confirmations for three federal district judges to follow.",
       "onTheFloor": [
         {
           "measure": "H.R. 11270",
           "title": "Farm, Food, and National Security Act—reform and continuation of agricultural programs through fiscal year 2031",
-          "status": "Passed 376-43"
+          "status": "motion to proceed agreed 83-6, post-cloture consideration continues"
+        },
+        {
+          "measure": "Hiland nomination",
+          "title": "James Cody Hiland to be United States Circuit Judge for the Eighth Circuit",
+          "status": "confirmation vote scheduled for 11:45 AM Tuesday"
+        },
+        {
+          "measure": "Axt nomination",
+          "title": "Philip Axt of North Dakota to be United States District Judge for the District of North Dakota",
+          "status": "cloture motion filed, vote pending"
+        },
+        {
+          "measure": "Adkisson nomination",
+          "title": "Samuel D. Adkisson of Tennessee to be United States District Judge for the Eastern District of Tennessee",
+          "status": "cloture motion filed, vote pending"
+        },
+        {
+          "measure": "Lambert nomination",
+          "title": "William Grayson Lambert of South Carolina to be United States District Judge for the District of South Carolina",
+          "status": "cloture motion filed, vote pending"
+        }
+      ]
+    },
+    "house": {
+      "nextMeeting": "Tuesday, December 15 at 10:00 AM",
+      "lastSessionSummary": "The House suspended the rules and passed 15 bills on Monday covering student athlete protections, broadband strategy, civil rights cold case records, and semiconductor equipment restrictions. The House also approved two major rules by narrow votes for consideration of the defense bill, college sports legislation, and foreign intelligence reauthorization.",
+      "onTheFloor": [
+        {
+          "measure": "S. 4668",
+          "title": "Protect College Sports Act—protect student athlete name, image, and likeness rights",
+          "status": "rule granted 8-4, debate scheduled"
+        },
+        {
+          "measure": "H.R. 11244",
+          "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027—defense spending and military personnel",
+          "status": "rule granted 8-3, debate scheduled"
+        },
+        {
+          "measure": "H.R. 11245",
+          "title": "Foreign Intelligence Accountability Act—reauthorize Title VII of Foreign Intelligence Surveillance Act of 1978",
+          "status": "rule granted 7-4, debate scheduled"
+        },
+        {
+          "measure": "H. Res. 1697",
+          "title": "Concurrence in Senate amendments to H.R. 2290 with amendments",
+          "status": "passed 358-6"
         }
       ]
     }
   },
   "committees": [
     {
+      "chamber": "senate",
+      "committee": "Committee on Banking, Housing, and Urban Affairs",
+      "topic": "Oversight hearing on Prudential regulators at 10 a.m. Tuesday"
+    },
+    {
+      "chamber": "senate",
+      "committee": "Committee on the Judiciary",
+      "topic": "Hearing on kratom and its spin-offs public health crisis at 10:30 a.m. Tuesday"
+    },
+    {
+      "chamber": "senate",
+      "committee": "Subcommittee on Border Security and Immigration",
+      "topic": "Hearing on critical skilled workers bolstering America's defense industrial base at 2:30 p.m. Tuesday"
+    },
+    {
       "chamber": "house",
-      "committee": "Committee on Rules",
-      "topic": "Rule markup for S. 4668 (Protect College Sports Act), H.R. 11244 (National Defense Authorization Act), and H.R. 11245 (Foreign Intelligence Accountability Act)"
+      "committee": "Committee on Transportation and Infrastructure",
+      "topic": "Hearing on industry perspectives for improving aviation at 10 a.m. Tuesday"
+    },
+    {
+      "chamber": "house",
+      "committee": "Task Force on the Declassification of Federal Secrets",
+      "topic": "Hearing on the assassination of Senator Robert F. Kennedy at 2 p.m. Tuesday"
     },
     {
       "chamber": "joint",
       "committee": "Commission on Security and Cooperation in Europe",
-      "topic": "Hungary's new leadership and reforms under post-Orban government"
+      "topic": "Briefing on deterring Russia in the Arctic and defending NATO's northern flank at 2 p.m. Tuesday"
     }
   ]
 }
