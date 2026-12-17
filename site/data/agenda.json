@@ -1,74 +1,69 @@
 {
-  "generatedAt": "2026-12-16T20:05:52.112Z",
-  "reportDate": "2026-12-16",
+  "generatedAt": "2026-12-17T16:42:20.540Z",
+  "reportDate": "2026-12-17",
   "recordIssueDate": "2026-12-15",
   "available": true,
-  "headline": "Senate passes 10-bill sweep including Olympic coins and disaster relief while House narrowly rejects defense bill rule; student-athlete rights poised for a vote!",
+  "headline": "Senate advances college athlete protections while Farm Bill heads for showdown vote Thursday, as judicial nominations await cloture decisions.",
   "chambers": {
     "senate": {
       "nextMeeting": "Wednesday, December 16 at 10:00 AM",
-      "lastSessionSummary": "The Senate adjourned late Tuesday evening after swiftly passing 10 bills, including commemorative Olympic coins legislation, federal emergency management workforce planning, and fire management grants for tribal governments. Sherrod Brown of Ohio was administered his oath of office, while two circuit and multiple district judge nominations advanced toward cloture votes scheduled for Wednesday and beyond.",
+      "lastSessionSummary": "The Senate passed 13 bills on Tuesday, including commemorative coin legislation, FEMA workforce planning, and measures affecting national forests and social media fentanyl access. Sherrod Brown was sworn in as Senator from Ohio, and the chamber confirmed federal judge James Cody Hiland by 51-47. The Farm Bill remains in limbo with a cloture vote scheduled for Thursday, as three judicial nominations move through procedural votes.",
       "onTheFloor": [
         {
           "measure": "H.R. 11270",
-          "title": "Farm, Food, and National Security Act—reform and continuation of USDA agricultural programs through fiscal 2031",
-          "status": "cloture vote scheduled for Thursday, December 17; pending amendments filed"
+          "title": "Farm, Food, and National Security Act—comprehensive agricultural reform through 2031",
+          "status": "Cloture vote scheduled Thursday, December 17"
         },
         {
-          "measure": "Nomination: Joseph Patrick Falvey",
-          "title": "United States District Judge for the Northern District of Indiana",
-          "status": "cloture vote pending"
+          "measure": "Joseph Patrick Falvey nomination",
+          "title": "U.S. District Judge for Northern District of Indiana",
+          "status": "Cloture vote pending after Farm Bill disposition"
         },
         {
-          "measure": "Nomination: Eric James Hamilton",
-          "title": "United States District Judge for the District of Nebraska",
-          "status": "cloture vote pending"
+          "measure": "Eric James Hamilton nomination",
+          "title": "U.S. District Judge for District of Nebraska",
+          "status": "Cloture vote pending after Falvey nomination"
         },
         {
-          "measure": "Nomination: Philip Lawrence Aubart",
-          "title": "United States District Judge for the Middle District of North Carolina",
-          "status": "cloture vote pending"
+          "measure": "Philip Lawrence Aubart nomination",
+          "title": "U.S. District Judge for Middle District of North Carolina",
+          "status": "Cloture vote pending after Hamilton nomination"
         },
         {
-          "measure": "Nomination: Philip Axt",
-          "title": "United States District Judge for the District of North Dakota",
-          "status": "cloture vote and confirmation vote at 2:15 PM Wednesday"
+          "measure": "Philip Axt nomination",
+          "title": "U.S. District Judge for District of North Dakota",
+          "status": "Cloture vote at 11:30 AM Wednesday; confirmation vote at 2:15 PM"
         },
         {
-          "measure": "Nomination: Samuel D. Adkisson",
-          "title": "United States District Judge for the Eastern District of Tennessee",
-          "status": "cloture vote and confirmation vote at 5:45 PM Wednesday"
-        },
-        {
-          "measure": "Nomination: William Grayson Lambert",
-          "title": "United States District Judge for the District of South Carolina",
-          "status": "cloture vote expected after disposition of Adkisson nomination"
+          "measure": "Samuel D. Adkisson nomination",
+          "title": "U.S. District Judge for Eastern District of Tennessee",
+          "status": "Cloture vote after Axt; confirmation vote at 5:45 PM Wednesday"
         }
       ]
     },
     "house": {
       "nextMeeting": "Wednesday, December 16 at 10:00 AM",
-      "lastSessionSummary": "The House saw mixed results on two major procedural votes Tuesday: it failed to pass the rule for consideration of the fiscal 2027 defense authorization bill (212-216), but it did pass the Protect College Sports Act protecting student-athlete NIL rights (218-205). The House also approved a resolution requiring criminal background checks for certain House employees (220-202).",
+      "lastSessionSummary": "The House passed the Protect College Sports Act (218-205) on Tuesday, protecting student athlete name, image, and likeness rights and governing NIL compensation. Members also approved H. Res. 1696 (220-202) amending House rules to require criminal background checks for certain House employees. A procedural vote on the Defense Authorization Act rule failed 212-216, stalling consideration of that measure.",
       "onTheFloor": [
         {
           "measure": "S. 4668",
-          "title": "Protect College Sports Act—protect name, image, and likeness rights of student athletes and regulate NIL practices",
-          "status": "passed 218-205"
+          "title": "Protect College Sports Act—regulates name, image, likeness rights for student athletes",
+          "status": "Passed 218-205"
         },
         {
           "measure": "H.R. 11244",
-          "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027—military appropriations and personnel",
-          "status": "rule (H. Res. 1699) failed 212-216; bill not considered"
+          "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+          "status": "Rule failed 212-216; consideration stalled"
         },
         {
           "measure": "H. Res. 1696",
-          "title": "Amending House Rules to provide criminal background checks for certain House employees",
-          "status": "passed 220-202 suspension vote"
+          "title": "Criminal background checks for certain House employees",
+          "status": "Passed 220-202"
         },
         {
-          "measure": "H. Res. 1699",
-          "title": "Rule for consideration of defense authorization bill and Adams Memorial-Great American Heroes Act",
-          "status": "failed 212-216"
+          "measure": "H.R. 11421-11466",
+          "title": "46 bills introduced on December 15",
+          "status": "Pending committee action"
         }
       ]
     }
@@ -77,32 +72,32 @@
     {
       "chamber": "senate",
       "committee": "Committee on the Budget",
-      "topic": "U.S. federal budget and economic reality"
-    },
-    {
-      "chamber": "senate",
-      "committee": "Committee on Foreign Relations",
-      "topic": "Closed briefing on Venezuela update"
+      "topic": "U.S. federal budget hearing, Wednesday December 16, 10 AM"
     },
     {
       "chamber": "senate",
       "committee": "Committee on the Judiciary, Subcommittee on the Constitution",
-      "topic": "Court packing and constitutional concerns"
+      "topic": "Court packing and the Constitution, Wednesday December 16, 2:30 PM"
     },
     {
       "chamber": "house",
       "committee": "Committee on Agriculture",
-      "topic": "Testimony from USDA Under Secretary Dudley Hoskins on marketing and regulatory programs"
+      "topic": "Testimony from USDA Under Secretary for Marketing and Regulatory Programs, Wednesday December 16, 10 AM"
     },
     {
       "chamber": "house",
       "committee": "Committee on Science, Space, and Technology",
-      "topic": "Next generation weather satellites and orbital architecture optimization"
+      "topic": "Next generation of weather satellites and orbital architecture, Wednesday December 16, 10 AM"
     },
     {
       "chamber": "house",
-      "committee": "Select Committee on Strategic Competition with China",
-      "topic": "American strength and enduring competition with the Chinese Communist Party"
+      "committee": "Select Committee on Strategic Competition with CCP",
+      "topic": "American strength and competition with Communist China, Wednesday December 16, 10 AM"
+    },
+    {
+      "chamber": "senate",
+      "committee": "Committee on Armed Services",
+      "topic": "1,433 military nominations approved for Army, Navy, Air Force, Marines, Space Force"
     }
   ]
 }
