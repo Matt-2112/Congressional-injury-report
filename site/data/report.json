@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-12-17T16:42:20.507Z",
-  "reportDate": "2026-12-17",
+  "generatedAt": "2026-12-18T16:27:48.839Z",
+  "reportDate": "2026-12-18",
   "chambers": {
     "senate": {
-      "latestVoteDay": "2026-12-16",
+      "latestVoteDay": "2026-12-17",
       "voteDaysCovered": [
+        "2026-12-17",
         "2026-12-16",
         "2026-12-15",
         "2026-12-14",
@@ -13,11 +14,10 @@
         "2026-12-09",
         "2026-12-08",
         "2026-12-07",
-        "2026-12-03",
-        "2026-12-02"
+        "2026-12-03"
       ],
       "totalMembers": 100,
-      "activeCount": 98,
+      "activeCount": 99,
       "closeCalls": [
         {
           "id": "senate-119-2-314",
@@ -243,31 +243,6 @@
       ],
       "listed": [
         {
-          "bioguide": "M000355",
-          "name": "Mitch McConnell",
-          "last": "McConnell",
-          "party": "R",
-          "state": "KY",
-          "district": null,
-          "chamber": "senate",
-          "status": "OUT",
-          "note": "missed all 6 votes on 2026-12-16",
-          "since": "2026-12-16",
-          "streakDays": 1,
-          "latestDay": {
-            "date": "2026-12-16",
-            "missed": 6,
-            "total": 6
-          },
-          "last7": {
-            "missed": 12,
-            "total": 16
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
           "bioguide": "M001169",
           "name": "Christopher Murphy",
           "last": "Murphy",
@@ -276,91 +251,16 @@
           "district": null,
           "chamber": "senate",
           "status": "IR",
-          "note": "missed all votes on 20 straight vote days — no announced return",
+          "note": "missed all votes on 21 straight vote days — no announced return",
           "since": "2026-11-09",
-          "streakDays": 20,
+          "streakDays": 21,
           "latestDay": {
-            "date": "2026-12-16",
-            "missed": 6,
-            "total": 6
+            "date": "2026-12-17",
+            "missed": 2,
+            "total": 2
           },
           "last7": {
             "missed": 16,
-            "total": 16
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "J000312",
-          "name": "James C. Justice",
-          "last": "Justice",
-          "party": "R",
-          "state": "WV",
-          "district": null,
-          "chamber": "senate",
-          "status": "QUESTIONABLE",
-          "note": "missed 3 of 6 votes on 2026-12-16",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-16",
-            "missed": 3,
-            "total": 6
-          },
-          "last7": {
-            "missed": 4,
-            "total": 16
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "T000476",
-          "name": "Thom Tillis",
-          "last": "Tillis",
-          "party": "R",
-          "state": "NC",
-          "district": null,
-          "chamber": "senate",
-          "status": "QUESTIONABLE",
-          "note": "missed 3 of 6 votes on 2026-12-16",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-16",
-            "missed": 3,
-            "total": 6
-          },
-          "last7": {
-            "missed": 3,
-            "total": 16
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "W000805",
-          "name": "Mark R. Warner",
-          "last": "Warner",
-          "party": "D",
-          "state": "VA",
-          "district": null,
-          "chamber": "senate",
-          "status": "QUESTIONABLE",
-          "note": "missed 3 of 6 votes on 2026-12-16",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-16",
-            "missed": 3,
-            "total": 6
-          },
-          "last7": {
-            "missed": 3,
             "total": 16
           },
           "reason": null,
@@ -380,9 +280,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-16",
+            "date": "2026-12-17",
             "missed": 0,
-            "total": 6
+            "total": 2
           },
           "last7": {
             "missed": 1,
@@ -405,9 +305,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-16",
+            "date": "2026-12-17",
             "missed": 0,
-            "total": 6
+            "total": 2
           },
           "last7": {
             "missed": 4,
@@ -430,9 +330,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-16",
+            "date": "2026-12-17",
             "missed": 0,
-            "total": 6
+            "total": 2
           },
           "last7": {
             "missed": 2,
@@ -455,9 +355,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-16",
+            "date": "2026-12-17",
             "missed": 0,
-            "total": 6
+            "total": 2
           },
           "last7": {
             "missed": 1,
@@ -480,9 +380,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-16",
+            "date": "2026-12-17",
             "missed": 0,
-            "total": 6
+            "total": 2
           },
           "last7": {
             "missed": 2,
@@ -505,9 +405,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-16",
+            "date": "2026-12-17",
             "missed": 0,
-            "total": 6
+            "total": 2
           },
           "last7": {
             "missed": 1,
@@ -530,12 +430,37 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-16",
+            "date": "2026-12-17",
             "missed": 0,
-            "total": 6
+            "total": 2
           },
           "last7": {
-            "missed": 3,
+            "missed": 2,
+            "total": 16
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "M000355",
+          "name": "Mitch McConnell",
+          "last": "McConnell",
+          "party": "R",
+          "state": "KY",
+          "district": null,
+          "chamber": "senate",
+          "status": "PROBABLE",
+          "note": "back on the floor after sitting out 2026-12-16",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-17",
+            "missed": 0,
+            "total": 2
+          },
+          "last7": {
+            "missed": 11,
             "total": 16
           },
           "reason": null,
@@ -555,9 +480,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-16",
+            "date": "2026-12-17",
             "missed": 0,
-            "total": 6
+            "total": 2
           },
           "last7": {
             "missed": 1,
@@ -580,9 +505,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-16",
+            "date": "2026-12-17",
             "missed": 0,
-            "total": 6
+            "total": 2
           },
           "last7": {
             "missed": 1,
@@ -605,9 +530,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-16",
+            "date": "2026-12-17",
             "missed": 0,
-            "total": 6
+            "total": 2
           },
           "last7": {
             "missed": 1,
@@ -630,9 +555,9 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-16",
+            "date": "2026-12-17",
             "missed": 0,
-            "total": 6
+            "total": 2
           },
           "last7": {
             "missed": 3,
@@ -1115,9 +1040,9 @@
             "missed": 26,
             "total": 34
           },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
+          "reason": "unable to vote",
+          "detail": "Mrs. Bice was unable to vote on December 15, 2026, with no specific reason provided in the record.",
+          "reasonSource": "Congressional Record 2026-12-16"
         },
         {
           "bioguide": "C001110",

@@ -1,69 +1,99 @@
 {
-  "generatedAt": "2026-12-17T16:42:20.540Z",
-  "reportDate": "2026-12-17",
-  "recordIssueDate": "2026-12-15",
+  "generatedAt": "2026-12-18T16:27:48.872Z",
+  "reportDate": "2026-12-18",
+  "recordIssueDate": "2026-12-16",
   "available": true,
-  "headline": "Senate advances college athlete protections while Farm Bill heads for showdown vote Thursday, as judicial nominations await cloture decisions.",
+  "headline": "Senate passes farm bill with tweaks pending as both chambers race through final votes before recess!",
   "chambers": {
     "senate": {
-      "nextMeeting": "Wednesday, December 16 at 10:00 AM",
-      "lastSessionSummary": "The Senate passed 13 bills on Tuesday, including commemorative coin legislation, FEMA workforce planning, and measures affecting national forests and social media fentanyl access. Sherrod Brown was sworn in as Senator from Ohio, and the chamber confirmed federal judge James Cody Hiland by 51-47. The Farm Bill remains in limbo with a cloture vote scheduled for Thursday, as three judicial nominations move through procedural votes.",
+      "nextMeeting": "Thursday, December 17 at 10:00 AM",
+      "lastSessionSummary": "The Senate passed 25+ bills on Wednesday, including major measures to extend the Export-Import Bank, strengthen college data systems, secure connected vehicles against foreign adversaries, and protect student athletes' name and likeness rights. Judicial confirmations for three district judge nominees are set for cloture votes, and the Senate continues work on the Farm, Food, and National Security Act ahead of Thursday's cloture motion at 11 a.m.",
       "onTheFloor": [
         {
           "measure": "H.R. 11270",
-          "title": "Farm, Food, and National Security Act—comprehensive agricultural reform through 2031",
-          "status": "Cloture vote scheduled Thursday, December 17"
+          "title": "Farm, Food, and National Security Act",
+          "status": "Cloture vote scheduled Thursday at 11 a.m."
         },
         {
-          "measure": "Joseph Patrick Falvey nomination",
-          "title": "U.S. District Judge for Northern District of Indiana",
-          "status": "Cloture vote pending after Farm Bill disposition"
+          "measure": "S. 4668",
+          "title": "Protect College Sports Act (amended by House)",
+          "status": "Cloture motion pending"
         },
         {
-          "measure": "Eric James Hamilton nomination",
-          "title": "U.S. District Judge for District of Nebraska",
-          "status": "Cloture vote pending after Falvey nomination"
+          "measure": "S. 1353",
+          "title": "Second Division Memorial modifications extension",
+          "status": "Cloture motion pending"
         },
         {
-          "measure": "Philip Lawrence Aubart nomination",
-          "title": "U.S. District Judge for Middle District of North Carolina",
-          "status": "Cloture vote pending after Hamilton nomination"
+          "measure": "Bradford J. Kelley nomination",
+          "title": "U.S. District Judge for Eastern District of Louisiana",
+          "status": "Cloture vote Friday, December 18"
         },
         {
-          "measure": "Philip Axt nomination",
-          "title": "U.S. District Judge for District of North Dakota",
-          "status": "Cloture vote at 11:30 AM Wednesday; confirmation vote at 2:15 PM"
+          "measure": "James P. Sullivan nomination",
+          "title": "U.S. District Judge for Western District of Texas",
+          "status": "Cloture vote pending"
         },
         {
-          "measure": "Samuel D. Adkisson nomination",
-          "title": "U.S. District Judge for Eastern District of Tennessee",
-          "status": "Cloture vote after Axt; confirmation vote at 5:45 PM Wednesday"
+          "measure": "Brian S. Meyers nomination",
+          "title": "U.S. District Judge for Eastern District of North Carolina",
+          "status": "Cloture vote pending"
+        },
+        {
+          "measure": "S. 5985",
+          "title": "Export-Import Bank Reauthorization",
+          "status": "Passed"
+        },
+        {
+          "measure": "S. 2511",
+          "title": "College Transparency Act",
+          "status": "Passed with Cassidy Amendment"
         }
       ]
     },
     "house": {
-      "nextMeeting": "Wednesday, December 16 at 10:00 AM",
-      "lastSessionSummary": "The House passed the Protect College Sports Act (218-205) on Tuesday, protecting student athlete name, image, and likeness rights and governing NIL compensation. Members also approved H. Res. 1696 (220-202) amending House rules to require criminal background checks for certain House employees. A procedural vote on the Defense Authorization Act rule failed 212-216, stalling consideration of that measure.",
+      "nextMeeting": "Thursday, December 17 at 9:00 AM",
+      "lastSessionSummary": "The House passed 23 major bills on Wednesday under suspensions of the rules, including the NASA Reauthorization Act, Take Care of America's Veterans Act, and measures on trafficking victims protection and vehicle security. Five bills failed to reach the two-thirds threshold, including the defense authorization act and an amendment on voting citizenship. The House suspended proceedings on the Connected Vehicle Security Act and postponed consideration of a presidential veto.",
       "onTheFloor": [
         {
-          "measure": "S. 4668",
-          "title": "Protect College Sports Act—regulates name, image, likeness rights for student athletes",
-          "status": "Passed 218-205"
+          "measure": "H.R. 7273",
+          "title": "NASA Reauthorization Act",
+          "status": "Passed 413-10"
+        },
+        {
+          "measure": "H.R. 9237",
+          "title": "Take Care of America's Veterans Act",
+          "status": "Passed 372-51"
+        },
+        {
+          "measure": "H.R. 1144",
+          "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization",
+          "status": "Passed 376-44"
+        },
+        {
+          "measure": "S. 6019",
+          "title": "Prohibit threats to a minor (James T. Woods Act)",
+          "status": "Passed 423-0"
         },
         {
           "measure": "H.R. 11244",
-          "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
-          "status": "Rule failed 212-216; consideration stalled"
+          "title": "Michael D. Rogers Defense Authorization Act FY 2027",
+          "status": "Failed 205-216"
         },
         {
-          "measure": "H. Res. 1696",
-          "title": "Criminal background checks for certain House employees",
-          "status": "Passed 220-202"
+          "measure": "H.J. Res. 152",
+          "title": "Constitutional amendment for citizen voting only",
+          "status": "Failed 250-173"
         },
         {
-          "measure": "H.R. 11421-11466",
-          "title": "46 bills introduced on December 15",
-          "status": "Pending committee action"
+          "measure": "H.R. 11115",
+          "title": "Fuel Freedom Act (RFS phase-out)",
+          "status": "Failed 117-301"
+        },
+        {
+          "measure": "H.R. 8730",
+          "title": "Connected Vehicle Security Act",
+          "status": "Proceedings postponed"
         }
       ]
     }
@@ -72,32 +102,32 @@
     {
       "chamber": "senate",
       "committee": "Committee on the Budget",
-      "topic": "U.S. federal budget hearing, Wednesday December 16, 10 AM"
+      "topic": "United States Federal budget and fiscal reality"
     },
     {
       "chamber": "senate",
-      "committee": "Committee on the Judiciary, Subcommittee on the Constitution",
-      "topic": "Court packing and the Constitution, Wednesday December 16, 2:30 PM"
+      "committee": "Committee on Foreign Relations",
+      "topic": "Closed briefing on Venezuela"
+    },
+    {
+      "chamber": "senate",
+      "committee": "Committee on the Judiciary (Subcommittee on Constitution)",
+      "topic": "Court packing and the Constitution"
     },
     {
       "chamber": "house",
       "committee": "Committee on Agriculture",
-      "topic": "Testimony from USDA Under Secretary for Marketing and Regulatory Programs, Wednesday December 16, 10 AM"
+      "topic": "Agricultural marketing and regulatory programs"
     },
     {
       "chamber": "house",
       "committee": "Committee on Science, Space, and Technology",
-      "topic": "Next generation of weather satellites and orbital architecture, Wednesday December 16, 10 AM"
+      "topic": "Next-generation weather satellites and orbital architecture"
     },
     {
-      "chamber": "house",
-      "committee": "Select Committee on Strategic Competition with CCP",
-      "topic": "American strength and competition with Communist China, Wednesday December 16, 10 AM"
-    },
-    {
-      "chamber": "senate",
-      "committee": "Committee on Armed Services",
-      "topic": "1,433 military nominations approved for Army, Navy, Air Force, Marines, Space Force"
+      "chamber": "joint",
+      "committee": "Commission on Security and Cooperation in Europe",
+      "topic": "Russian military actions in Ukraine (scheduled Dec 17)"
     }
   ]
 }

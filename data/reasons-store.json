@@ -1,4 +1,11 @@
 {
+  "B000740": {
+    "reason": "unable to vote",
+    "detail": "Mrs. Bice was unable to vote on December 15, 2026, with no specific reason provided in the record.",
+    "onLeave": false,
+    "source": "Congressional Record 2026-12-16",
+    "date": "2026-12-16"
+  },
   "C001110": {
     "reason": "necessarily absent",
     "detail": "J. Luis Correa was necessarily absent on November 9, 2026 and missed votes on Roll Call No. 315 and 316.",
