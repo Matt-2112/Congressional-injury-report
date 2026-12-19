@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-12-18T16:27:48.839Z",
-  "reportDate": "2026-12-18",
+  "generatedAt": "2026-12-19T15:45:43.147Z",
+  "reportDate": "2026-12-19",
   "chambers": {
     "senate": {
-      "latestVoteDay": "2026-12-17",
+      "latestVoteDay": "2026-12-18",
       "voteDaysCovered": [
+        "2026-12-18",
         "2026-12-17",
         "2026-12-16",
         "2026-12-15",
@@ -13,12 +14,237 @@
         "2026-12-10",
         "2026-12-09",
         "2026-12-08",
-        "2026-12-07",
-        "2026-12-03"
+        "2026-12-07"
       ],
       "totalMembers": 100,
       "activeCount": 99,
       "closeCalls": [
+        {
+          "id": "senate-119-2-325",
+          "date": "2026-12-18",
+          "question": "Confirmation: Bradford J. Kelley, of Louisiana, to be U.S. District Judge for the Eastern District of Louisiana — On the Nomination",
+          "legisNum": "PN1272-6",
+          "result": "Nomination Confirmed (49-44)",
+          "yeas": 49,
+          "nays": 44,
+          "margin": 5,
+          "absent": 7,
+          "absentees": [
+            {
+              "bioguide": "C001088",
+              "last": "Coons",
+              "party": "D",
+              "state": "DE"
+            },
+            {
+              "bioguide": "G000555",
+              "last": "Gillibrand",
+              "party": "D",
+              "state": "NY"
+            },
+            {
+              "bioguide": "M000355",
+              "last": "McConnell",
+              "party": "R",
+              "state": "KY"
+            },
+            {
+              "bioguide": "M001169",
+              "last": "Murphy",
+              "party": "D",
+              "state": "CT"
+            },
+            {
+              "bioguide": "P000603",
+              "last": "Paul",
+              "party": "R",
+              "state": "KY"
+            },
+            {
+              "bioguide": "S000033",
+              "last": "Sanders",
+              "party": "I",
+              "state": "VT"
+            },
+            {
+              "bioguide": "T000476",
+              "last": "Tillis",
+              "party": "R",
+              "state": "NC"
+            }
+          ]
+        },
+        {
+          "id": "senate-119-2-323",
+          "date": "2026-12-18",
+          "question": "Confirmation: Philip Lawrence Aubart, of North Carolina, to be U.S. District Judge for the Middle District of North Carolina — On the Nomination",
+          "legisNum": "PN1429-1",
+          "result": "Nomination Confirmed (50-39)",
+          "yeas": 50,
+          "nays": 39,
+          "margin": 11,
+          "absent": 11,
+          "absentees": [
+            {
+              "bioguide": "C001088",
+              "last": "Coons",
+              "party": "D",
+              "state": "DE"
+            },
+            {
+              "bioguide": "D000622",
+              "last": "Duckworth",
+              "party": "D",
+              "state": "IL"
+            },
+            {
+              "bioguide": "G000555",
+              "last": "Gillibrand",
+              "party": "D",
+              "state": "NY"
+            },
+            {
+              "bioguide": "M000355",
+              "last": "McConnell",
+              "party": "R",
+              "state": "KY"
+            },
+            {
+              "bioguide": "M001169",
+              "last": "Murphy",
+              "party": "D",
+              "state": "CT"
+            },
+            {
+              "bioguide": "S000033",
+              "last": "Sanders",
+              "party": "I",
+              "state": "VT"
+            },
+            {
+              "bioguide": "S001184",
+              "last": "Scott",
+              "party": "R",
+              "state": "SC"
+            },
+            {
+              "bioguide": "W000790",
+              "last": "Warnock",
+              "party": "D",
+              "state": "GA"
+            }
+          ]
+        },
+        {
+          "id": "senate-119-2-321",
+          "date": "2026-12-18",
+          "question": "Confirmation: Eric James Hamilton, of Nebraska, to be U.S. District Judge for the District of Nebraska — On the Nomination",
+          "legisNum": "PN1429-7",
+          "result": "Nomination Confirmed (49-45)",
+          "yeas": 49,
+          "nays": 45,
+          "margin": 4,
+          "absent": 6,
+          "absentees": [
+            {
+              "bioguide": "C001113",
+              "last": "Cortez Masto",
+              "party": "D",
+              "state": "NV"
+            },
+            {
+              "bioguide": "H001079",
+              "last": "Hyde-Smith",
+              "party": "R",
+              "state": "MS"
+            },
+            {
+              "bioguide": "L000571",
+              "last": "Lummis",
+              "party": "R",
+              "state": "WY"
+            },
+            {
+              "bioguide": "M001169",
+              "last": "Murphy",
+              "party": "D",
+              "state": "CT"
+            },
+            {
+              "bioguide": "S000033",
+              "last": "Sanders",
+              "party": "I",
+              "state": "VT"
+            },
+            {
+              "bioguide": "T000476",
+              "last": "Tillis",
+              "party": "R",
+              "state": "NC"
+            }
+          ]
+        },
+        {
+          "id": "senate-119-2-319",
+          "date": "2026-12-18",
+          "question": "Confirmation: Joseph Patrick Falvey, of Indiana, to be U.S. District Judge for the Northern District of Indiana — On the Nomination",
+          "legisNum": "PN1429-5",
+          "result": "Nomination Confirmed (49-41)",
+          "yeas": 49,
+          "nays": 41,
+          "margin": 8,
+          "absent": 10,
+          "absentees": [
+            {
+              "bioguide": "B001267",
+              "last": "Bennet",
+              "party": "D",
+              "state": "CO"
+            },
+            {
+              "bioguide": "F000479",
+              "last": "Fetterman",
+              "party": "D",
+              "state": "PA"
+            },
+            {
+              "bioguide": "H001089",
+              "last": "Hawley",
+              "party": "R",
+              "state": "MO"
+            },
+            {
+              "bioguide": "J000312",
+              "last": "Justice",
+              "party": "R",
+              "state": "WV"
+            },
+            {
+              "bioguide": "K000377",
+              "last": "Kelly",
+              "party": "D",
+              "state": "AZ"
+            },
+            {
+              "bioguide": "M001169",
+              "last": "Murphy",
+              "party": "D",
+              "state": "CT"
+            },
+            {
+              "bioguide": "S001184",
+              "last": "Scott",
+              "party": "R",
+              "state": "SC"
+            },
+            {
+              "bioguide": "S001181",
+              "last": "Shaheen",
+              "party": "D",
+              "state": "NH"
+            }
+          ]
+        },
         {
           "id": "senate-119-2-314",
           "date": "2026-12-16",
@@ -79,166 +305,6 @@
               "state": "MN"
             }
           ]
-        },
-        {
-          "id": "senate-119-2-313",
-          "date": "2026-12-16",
-          "question": "Motion to Invoke Cloture: William Grayson Lambert to be U.S. District Judge for the District of South Carolina — On the Cloture Motion",
-          "legisNum": "PN1505-2",
-          "result": "Cloture Motion Agreed to (48-46)",
-          "yeas": 48,
-          "nays": 46,
-          "margin": 2,
-          "absent": 6,
-          "absentees": [
-            {
-              "bioguide": "C001075",
-              "last": "Cassidy",
-              "party": "R",
-              "state": "LA"
-            },
-            {
-              "bioguide": "J000312",
-              "last": "Justice",
-              "party": "R",
-              "state": "WV"
-            },
-            {
-              "bioguide": "M000355",
-              "last": "McConnell",
-              "party": "R",
-              "state": "KY"
-            },
-            {
-              "bioguide": "M001169",
-              "last": "Murphy",
-              "party": "D",
-              "state": "CT"
-            },
-            {
-              "bioguide": "T000476",
-              "last": "Tillis",
-              "party": "R",
-              "state": "NC"
-            },
-            {
-              "bioguide": "W000805",
-              "last": "Warner",
-              "party": "D",
-              "state": "VA"
-            }
-          ]
-        },
-        {
-          "id": "senate-119-2-312",
-          "date": "2026-12-16",
-          "question": "Confirmation: Samuel D. Adkisson, of Tennessee, to be U.S. District Judge for the Eastern District of Tennessee — On the Nomination",
-          "legisNum": "PN1272-1",
-          "result": "Nomination Confirmed (50-46)",
-          "yeas": 50,
-          "nays": 46,
-          "margin": 4,
-          "absent": 4,
-          "absentees": [
-            {
-              "bioguide": "J000312",
-              "last": "Justice",
-              "party": "R",
-              "state": "WV"
-            },
-            {
-              "bioguide": "M000355",
-              "last": "McConnell",
-              "party": "R",
-              "state": "KY"
-            },
-            {
-              "bioguide": "M001169",
-              "last": "Murphy",
-              "party": "D",
-              "state": "CT"
-            },
-            {
-              "bioguide": "W000805",
-              "last": "Warner",
-              "party": "D",
-              "state": "VA"
-            }
-          ]
-        },
-        {
-          "id": "senate-119-2-309",
-          "date": "2026-12-16",
-          "question": "Motion to Invoke Cloture: Philip Axt to be U.S. District Judge for the District of North Dakota — On the Cloture Motion",
-          "legisNum": "PN1272-2",
-          "result": "Cloture Motion Agreed to (49-47)",
-          "yeas": 49,
-          "nays": 47,
-          "margin": 2,
-          "absent": 4,
-          "absentees": [
-            {
-              "bioguide": "M000355",
-              "last": "McConnell",
-              "party": "R",
-              "state": "KY"
-            },
-            {
-              "bioguide": "M001169",
-              "last": "Murphy",
-              "party": "D",
-              "state": "CT"
-            },
-            {
-              "bioguide": "S001198",
-              "last": "Sullivan",
-              "party": "R",
-              "state": "AK"
-            },
-            {
-              "bioguide": "T000476",
-              "last": "Tillis",
-              "party": "R",
-              "state": "NC"
-            }
-          ]
-        },
-        {
-          "id": "senate-119-2-302",
-          "date": "2026-12-10",
-          "question": "Motion to Discharge S.Res. 932 from the Committee on Foreign Relations — On the Motion to Discharge",
-          "legisNum": "S.Res. 932",
-          "result": "Motion to Discharge Rejected (46-50)",
-          "yeas": 46,
-          "nays": 50,
-          "margin": 4,
-          "absent": 4,
-          "absentees": [
-            {
-              "bioguide": "C001098",
-              "last": "Cruz",
-              "party": "R",
-              "state": "TX"
-            },
-            {
-              "bioguide": "M000355",
-              "last": "McConnell",
-              "party": "R",
-              "state": "KY"
-            },
-            {
-              "bioguide": "M001169",
-              "last": "Murphy",
-              "party": "D",
-              "state": "CT"
-            },
-            {
-              "bioguide": "T000278",
-              "last": "Tuberville",
-              "party": "R",
-              "state": "AL"
-            }
-          ]
         }
       ],
       "listed": [
@@ -251,17 +317,92 @@
           "district": null,
           "chamber": "senate",
           "status": "IR",
-          "note": "missed all votes on 21 straight vote days — no announced return",
+          "note": "missed all votes on 22 straight vote days — no announced return",
           "since": "2026-11-09",
-          "streakDays": 21,
+          "streakDays": 22,
           "latestDay": {
-            "date": "2026-12-17",
-            "missed": 2,
-            "total": 2
+            "date": "2026-12-18",
+            "missed": 12,
+            "total": 12
+          },
+          "last7": {
+            "missed": 26,
+            "total": 26
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "C001088",
+          "name": "Christopher A. Coons",
+          "last": "Coons",
+          "party": "D",
+          "state": "DE",
+          "district": null,
+          "chamber": "senate",
+          "status": "QUESTIONABLE",
+          "note": "missed 6 of 12 votes on 2026-12-18",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-18",
+            "missed": 6,
+            "total": 12
+          },
+          "last7": {
+            "missed": 6,
+            "total": 26
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "M000355",
+          "name": "Mitch McConnell",
+          "last": "McConnell",
+          "party": "R",
+          "state": "KY",
+          "district": null,
+          "chamber": "senate",
+          "status": "QUESTIONABLE",
+          "note": "missed 6 of 12 votes on 2026-12-18",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-18",
+            "missed": 6,
+            "total": 12
           },
           "last7": {
             "missed": 16,
-            "total": 16
+            "total": 26
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
+        {
+          "bioguide": "S000033",
+          "name": "Bernard Sanders",
+          "last": "Sanders",
+          "party": "I",
+          "state": "VT",
+          "district": null,
+          "chamber": "senate",
+          "status": "QUESTIONABLE",
+          "note": "missed 8 of 12 votes on 2026-12-18",
+          "since": null,
+          "streakDays": 0,
+          "latestDay": {
+            "date": "2026-12-18",
+            "missed": 8,
+            "total": 12
+          },
+          "last7": {
+            "missed": 11,
+            "total": 26
           },
           "reason": null,
           "detail": null,
@@ -280,13 +421,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-17",
-            "missed": 0,
-            "total": 2
+            "date": "2026-12-18",
+            "missed": 1,
+            "total": 12
           },
           "last7": {
-            "missed": 1,
-            "total": 16
+            "missed": 2,
+            "total": 26
           },
           "reason": null,
           "detail": null,
@@ -305,38 +446,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-17",
+            "date": "2026-12-18",
             "missed": 0,
-            "total": 2
+            "total": 12
           },
           "last7": {
             "missed": 4,
-            "total": 16
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "C001098",
-          "name": "Ted Cruz",
-          "last": "Cruz",
-          "party": "R",
-          "state": "TX",
-          "district": null,
-          "chamber": "senate",
-          "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-12-10",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-17",
-            "missed": 0,
-            "total": 2
-          },
-          "last7": {
-            "missed": 2,
-            "total": 16
+            "total": 26
           },
           "reason": null,
           "detail": null,
@@ -355,13 +471,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-17",
+            "date": "2026-12-18",
             "missed": 0,
-            "total": 2
+            "total": 12
           },
           "last7": {
             "missed": 1,
-            "total": 16
+            "total": 26
           },
           "reason": null,
           "detail": null,
@@ -380,13 +496,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-17",
-            "missed": 0,
-            "total": 2
+            "date": "2026-12-18",
+            "missed": 1,
+            "total": 12
           },
           "last7": {
-            "missed": 2,
-            "total": 16
+            "missed": 3,
+            "total": 26
           },
           "reason": null,
           "detail": null,
@@ -405,13 +521,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-17",
+            "date": "2026-12-18",
             "missed": 0,
-            "total": 2
+            "total": 12
           },
           "last7": {
             "missed": 1,
-            "total": 16
+            "total": 26
           },
           "reason": null,
           "detail": null,
@@ -430,38 +546,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-17",
+            "date": "2026-12-18",
             "missed": 0,
-            "total": 2
+            "total": 12
           },
           "last7": {
             "missed": 2,
-            "total": 16
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "M000355",
-          "name": "Mitch McConnell",
-          "last": "McConnell",
-          "party": "R",
-          "state": "KY",
-          "district": null,
-          "chamber": "senate",
-          "status": "PROBABLE",
-          "note": "back on the floor after sitting out 2026-12-16",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-17",
-            "missed": 0,
-            "total": 2
-          },
-          "last7": {
-            "missed": 11,
-            "total": 16
+            "total": 26
           },
           "reason": null,
           "detail": null,
@@ -480,13 +571,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-17",
+            "date": "2026-12-18",
             "missed": 0,
-            "total": 2
+            "total": 12
           },
           "last7": {
             "missed": 1,
-            "total": 16
+            "total": 26
           },
           "reason": null,
           "detail": null,
@@ -505,13 +596,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-17",
-            "missed": 0,
-            "total": 2
+            "date": "2026-12-18",
+            "missed": 2,
+            "total": 12
           },
           "last7": {
-            "missed": 1,
-            "total": 16
+            "missed": 3,
+            "total": 26
           },
           "reason": null,
           "detail": null,
@@ -530,13 +621,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-17",
+            "date": "2026-12-18",
             "missed": 0,
-            "total": 2
+            "total": 12
           },
           "last7": {
             "missed": 1,
-            "total": 16
+            "total": 26
           },
           "reason": null,
           "detail": null,
@@ -555,13 +646,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-17",
+            "date": "2026-12-18",
             "missed": 0,
-            "total": 2
+            "total": 12
           },
           "last7": {
-            "missed": 3,
-            "total": 16
+            "missed": 1,
+            "total": 26
           },
           "reason": null,
           "detail": null,
@@ -1041,7 +1132,7 @@
             "total": 34
           },
           "reason": "unable to vote",
-          "detail": "Mrs. Bice was unable to vote on December 15, 2026, with no specific reason provided in the record.",
+          "detail": "Mrs. Bice was unable to vote on December 15, 2026, missing Roll Call No. 364.",
           "reasonSource": "Congressional Record 2026-12-16"
         },
         {

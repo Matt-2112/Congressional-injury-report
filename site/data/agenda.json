@@ -1,99 +1,69 @@
 {
-  "generatedAt": "2026-12-18T16:27:48.872Z",
-  "reportDate": "2026-12-18",
-  "recordIssueDate": "2026-12-16",
+  "generatedAt": "2026-12-19T15:45:43.189Z",
+  "reportDate": "2026-12-19",
+  "recordIssueDate": "2026-12-17",
   "available": true,
-  "headline": "Senate passes farm bill with tweaks pending as both chambers race through final votes before recess!",
+  "headline": "Senate overrides presidential veto on Epstein Files Transparency Act II, 98-1—veto-proof bipartisan majesty!",
   "chambers": {
     "senate": {
-      "nextMeeting": "Thursday, December 17 at 10:00 AM",
-      "lastSessionSummary": "The Senate passed 25+ bills on Wednesday, including major measures to extend the Export-Import Bank, strengthen college data systems, secure connected vehicles against foreign adversaries, and protect student athletes' name and likeness rights. Judicial confirmations for three district judge nominees are set for cloture votes, and the Senate continues work on the Farm, Food, and National Security Act ahead of Thursday's cloture motion at 11 a.m.",
+      "nextMeeting": "Friday, December 18 at 10:00 AM",
+      "lastSessionSummary": "The Senate spent Thursday advancing agricultural reform through H.R. 11270, with a 92-7 cloture vote clearing the way for debate. Meanwhile, the chamber made history by overwhelming the President with a 98-1 veto override on the Epstein Files Transparency Act II, sending it into law as Public Law 119-164.",
       "onTheFloor": [
         {
           "measure": "H.R. 11270",
-          "title": "Farm, Food, and National Security Act",
-          "status": "Cloture vote scheduled Thursday at 11 a.m."
+          "title": "Farm, Food, and National Security Act—reform and continuation of USDA agricultural programs through fiscal 2031",
+          "status": "cloture invoked 92-7, debate continues Friday"
         },
         {
-          "measure": "S. 4668",
-          "title": "Protect College Sports Act (amended by House)",
-          "status": "Cloture motion pending"
+          "measure": "H.R. 2290",
+          "title": "World War II Women's Memorial Location Act—authorize memorial on the National Mall",
+          "status": "House amendments pending, cloture motion filed"
         },
         {
-          "measure": "S. 1353",
-          "title": "Second Division Memorial modifications extension",
-          "status": "Cloture motion pending"
+          "measure": "H.R. 185",
+          "title": "Epstein Files Transparency Act II—strengthen enforcement of Epstein files disclosure",
+          "status": "passed via veto override, 98-1 (became Public Law 119-164)"
         },
         {
-          "measure": "Bradford J. Kelley nomination",
-          "title": "U.S. District Judge for Eastern District of Louisiana",
-          "status": "Cloture vote Friday, December 18"
+          "measure": "S. 1924",
+          "title": "Improving Mental Health Access for Students Act—add suicide prevention resources to school ID cards",
+          "status": "passed with Kennedy substitute amendment"
         },
         {
-          "measure": "James P. Sullivan nomination",
-          "title": "U.S. District Judge for Western District of Texas",
-          "status": "Cloture vote pending"
+          "measure": "S. 1784",
+          "title": "MAPS Act—establish federal medicine supply chain monitoring and risk assessment system",
+          "status": "passed with Johnson substitute amendment"
         },
         {
-          "measure": "Brian S. Meyers nomination",
-          "title": "U.S. District Judge for Eastern District of North Carolina",
-          "status": "Cloture vote pending"
+          "measure": "H.R. 6685",
+          "title": "Multiemployer Plan Participants—exempt certain workers from automatic enrollment requirements",
+          "status": "passed after committee discharge"
         },
         {
-          "measure": "S. 5985",
-          "title": "Export-Import Bank Reauthorization",
-          "status": "Passed"
-        },
-        {
-          "measure": "S. 2511",
-          "title": "College Transparency Act",
-          "status": "Passed with Cassidy Amendment"
+          "measure": "H.R. 6703",
+          "title": "Lower Health Care Premiums for All Americans Act—improve affordable health insurance access",
+          "status": "Senate concurred in House amendments"
         }
       ]
     },
     "house": {
-      "nextMeeting": "Thursday, December 17 at 9:00 AM",
-      "lastSessionSummary": "The House passed 23 major bills on Wednesday under suspensions of the rules, including the NASA Reauthorization Act, Take Care of America's Veterans Act, and measures on trafficking victims protection and vehicle security. Five bills failed to reach the two-thirds threshold, including the defense authorization act and an amendment on voting citizenship. The House suspended proceedings on the Connected Vehicle Security Act and postponed consideration of a presidential veto.",
+      "nextMeeting": "Monday, December 21 at 9:00 AM",
+      "lastSessionSummary": "The House voted decisively to override the President's veto on H.R. 185 with a 415-5 margin, far surpassing the two-thirds threshold. The chamber also approved the Senate's amendments to the Connected Vehicle Security Act on a 405-7 vote with one present.",
       "onTheFloor": [
         {
-          "measure": "H.R. 7273",
-          "title": "NASA Reauthorization Act",
-          "status": "Passed 413-10"
-        },
-        {
-          "measure": "H.R. 9237",
-          "title": "Take Care of America's Veterans Act",
-          "status": "Passed 372-51"
-        },
-        {
-          "measure": "H.R. 1144",
-          "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization",
-          "status": "Passed 376-44"
-        },
-        {
-          "measure": "S. 6019",
-          "title": "Prohibit threats to a minor (James T. Woods Act)",
-          "status": "Passed 423-0"
-        },
-        {
-          "measure": "H.R. 11244",
-          "title": "Michael D. Rogers Defense Authorization Act FY 2027",
-          "status": "Failed 205-216"
-        },
-        {
-          "measure": "H.J. Res. 152",
-          "title": "Constitutional amendment for citizen voting only",
-          "status": "Failed 250-173"
-        },
-        {
-          "measure": "H.R. 11115",
-          "title": "Fuel Freedom Act (RFS phase-out)",
-          "status": "Failed 117-301"
+          "measure": "H.R. 185",
+          "title": "Responsible Legislating Act / Epstein Files Transparency Act II—strengthen enforcement of Epstein files disclosure",
+          "status": "veto overridden 415-5 (Roll No. 379)"
         },
         {
           "measure": "H.R. 8730",
-          "title": "Connected Vehicle Security Act",
-          "status": "Proceedings postponed"
+          "title": "Connected Vehicle Security Act—prohibit importation and sale of connected vehicles linked to foreign adversaries",
+          "status": "Senate amendments concurred in, 405-7 with 1 present (Roll No. 380)"
+        },
+        {
+          "measure": "H.R. 9606",
+          "title": "Secretary of Health and Human Services oversight of child care access for low-income parents in postsecondary education",
+          "status": "reported with amendment (H. Rept. 119-939)"
         }
       ]
     }
@@ -101,33 +71,13 @@
   "committees": [
     {
       "chamber": "senate",
-      "committee": "Committee on the Budget",
-      "topic": "United States Federal budget and fiscal reality"
+      "committee": "Committee on Banking, Housing, and Urban Affairs",
+      "topic": "U.S. export controls—oversight hearing with Commerce Secretary Howard Lutnick"
     },
     {
       "chamber": "senate",
       "committee": "Committee on Foreign Relations",
-      "topic": "Closed briefing on Venezuela"
-    },
-    {
-      "chamber": "senate",
-      "committee": "Committee on the Judiciary (Subcommittee on Constitution)",
-      "topic": "Court packing and the Constitution"
-    },
-    {
-      "chamber": "house",
-      "committee": "Committee on Agriculture",
-      "topic": "Agricultural marketing and regulatory programs"
-    },
-    {
-      "chamber": "house",
-      "committee": "Committee on Science, Space, and Technology",
-      "topic": "Next-generation weather satellites and orbital architecture"
-    },
-    {
-      "chamber": "joint",
-      "committee": "Commission on Security and Cooperation in Europe",
-      "topic": "Russian military actions in Ukraine (scheduled Dec 17)"
+      "topic": "Greenland and the Arctic—closed briefing on regional developments and U.S. policy"
     }
   ]
 }
