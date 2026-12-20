@@ -1,10 +1,12 @@
 {
-  "generatedAt": "2026-12-19T15:45:43.147Z",
-  "reportDate": "2026-12-19",
+  "generatedAt": "2026-12-20T15:46:49.779Z",
+  "reportDate": "2026-12-20",
   "chambers": {
     "senate": {
-      "latestVoteDay": "2026-12-18",
+      "latestVoteDay": "2026-12-20",
       "voteDaysCovered": [
+        "2026-12-20",
+        "2026-12-19",
         "2026-12-18",
         "2026-12-17",
         "2026-12-16",
@@ -12,13 +14,42 @@
         "2026-12-14",
         "2026-12-11",
         "2026-12-10",
-        "2026-12-09",
-        "2026-12-08",
-        "2026-12-07"
+        "2026-12-09"
       ],
       "totalMembers": 100,
-      "activeCount": 99,
+      "activeCount": 98,
       "closeCalls": [
+        {
+          "id": "senate-119-2-331",
+          "date": "2026-12-20",
+          "question": "Confirmation: En Bloc Nominations Provided for Under the Provisions of S. Res. 979 — On the Nomination",
+          "legisNum": null,
+          "result": "Nomination Confirmed (50-47)",
+          "yeas": 50,
+          "nays": 47,
+          "margin": 3,
+          "absent": 3,
+          "absentees": [
+            {
+              "bioguide": "H001089",
+              "last": "Hawley",
+              "party": "R",
+              "state": "MO"
+            },
+            {
+              "bioguide": "M000355",
+              "last": "McConnell",
+              "party": "R",
+              "state": "KY"
+            },
+            {
+              "bioguide": "M001169",
+              "last": "Murphy",
+              "party": "D",
+              "state": "CT"
+            }
+          ]
+        },
         {
           "id": "senate-119-2-325",
           "date": "2026-12-18",
@@ -244,70 +275,34 @@
               "state": "NH"
             }
           ]
-        },
-        {
-          "id": "senate-119-2-314",
-          "date": "2026-12-16",
-          "question": "Confirmation: William Grayson Lambert, of South Carolina, to be U.S. District Judge for the District of South Carolina — On the Nomination",
-          "legisNum": "PN1505-2",
-          "result": "Nomination Confirmed (49-41)",
-          "yeas": 49,
-          "nays": 41,
-          "margin": 8,
-          "absent": 10,
-          "absentees": [
-            {
-              "bioguide": "G000555",
-              "last": "Gillibrand",
-              "party": "D",
-              "state": "NY"
-            },
-            {
-              "bioguide": "J000312",
-              "last": "Justice",
-              "party": "R",
-              "state": "WV"
-            },
-            {
-              "bioguide": "K000377",
-              "last": "Kelly",
-              "party": "D",
-              "state": "AZ"
-            },
-            {
-              "bioguide": "K000383",
-              "last": "King",
-              "party": "I",
-              "state": "ME"
-            },
-            {
-              "bioguide": "M000355",
-              "last": "McConnell",
-              "party": "R",
-              "state": "KY"
-            },
-            {
-              "bioguide": "M001169",
-              "last": "Murphy",
-              "party": "D",
-              "state": "CT"
-            },
-            {
-              "bioguide": "S001181",
-              "last": "Shaheen",
-              "party": "D",
-              "state": "NH"
-            },
-            {
-              "bioguide": "S001203",
-              "last": "Smith",
-              "party": "D",
-              "state": "MN"
-            }
-          ]
         }
       ],
       "listed": [
+        {
+          "bioguide": "M000355",
+          "name": "Mitch McConnell",
+          "last": "McConnell",
+          "party": "R",
+          "state": "KY",
+          "district": null,
+          "chamber": "senate",
+          "status": "OUT",
+          "note": "missed all 10 votes on 2026-12-20",
+          "since": "2026-12-19",
+          "streakDays": 2,
+          "latestDay": {
+            "date": "2026-12-20",
+            "missed": 10,
+            "total": 10
+          },
+          "last7": {
+            "missed": 25,
+            "total": 34
+          },
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
+        },
         {
           "bioguide": "M001169",
           "name": "Christopher Murphy",
@@ -317,92 +312,17 @@
           "district": null,
           "chamber": "senate",
           "status": "IR",
-          "note": "missed all votes on 22 straight vote days — no announced return",
+          "note": "missed all votes on 24 straight vote days — no announced return",
           "since": "2026-11-09",
-          "streakDays": 22,
+          "streakDays": 24,
           "latestDay": {
-            "date": "2026-12-18",
-            "missed": 12,
-            "total": 12
+            "date": "2026-12-20",
+            "missed": 10,
+            "total": 10
           },
           "last7": {
-            "missed": 26,
-            "total": 26
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "C001088",
-          "name": "Christopher A. Coons",
-          "last": "Coons",
-          "party": "D",
-          "state": "DE",
-          "district": null,
-          "chamber": "senate",
-          "status": "QUESTIONABLE",
-          "note": "missed 6 of 12 votes on 2026-12-18",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-18",
-            "missed": 6,
-            "total": 12
-          },
-          "last7": {
-            "missed": 6,
-            "total": 26
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "M000355",
-          "name": "Mitch McConnell",
-          "last": "McConnell",
-          "party": "R",
-          "state": "KY",
-          "district": null,
-          "chamber": "senate",
-          "status": "QUESTIONABLE",
-          "note": "missed 6 of 12 votes on 2026-12-18",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-18",
-            "missed": 6,
-            "total": 12
-          },
-          "last7": {
-            "missed": 16,
-            "total": 26
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "S000033",
-          "name": "Bernard Sanders",
-          "last": "Sanders",
-          "party": "I",
-          "state": "VT",
-          "district": null,
-          "chamber": "senate",
-          "status": "QUESTIONABLE",
-          "note": "missed 8 of 12 votes on 2026-12-18",
-          "since": null,
-          "streakDays": 0,
-          "latestDay": {
-            "date": "2026-12-18",
-            "missed": 8,
-            "total": 12
-          },
-          "last7": {
-            "missed": 11,
-            "total": 26
+            "missed": 34,
+            "total": 34
           },
           "reason": null,
           "detail": null,
@@ -421,13 +341,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-18",
-            "missed": 1,
-            "total": 12
+            "date": "2026-12-20",
+            "missed": 0,
+            "total": 10
           },
           "last7": {
             "missed": 2,
-            "total": 26
+            "total": 34
           },
           "reason": null,
           "detail": null,
@@ -446,13 +366,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-18",
+            "date": "2026-12-20",
             "missed": 0,
-            "total": 12
+            "total": 10
           },
           "last7": {
-            "missed": 4,
-            "total": 26
+            "missed": 1,
+            "total": 34
           },
           "reason": null,
           "detail": null,
@@ -471,13 +391,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-18",
+            "date": "2026-12-20",
             "missed": 0,
-            "total": 12
+            "total": 10
           },
           "last7": {
             "missed": 1,
-            "total": 26
+            "total": 34
           },
           "reason": null,
           "detail": null,
@@ -496,13 +416,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-18",
+            "date": "2026-12-20",
             "missed": 1,
-            "total": 12
+            "total": 10
           },
           "last7": {
             "missed": 3,
-            "total": 26
+            "total": 34
           },
           "reason": null,
           "detail": null,
@@ -521,13 +441,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-18",
+            "date": "2026-12-20",
             "missed": 0,
-            "total": 12
+            "total": 10
           },
           "last7": {
             "missed": 1,
-            "total": 26
+            "total": 34
           },
           "reason": null,
           "detail": null,
@@ -546,13 +466,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-18",
+            "date": "2026-12-20",
             "missed": 0,
-            "total": 12
+            "total": 10
           },
           "last7": {
-            "missed": 2,
-            "total": 26
+            "missed": 1,
+            "total": 34
           },
           "reason": null,
           "detail": null,
@@ -571,13 +491,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-18",
+            "date": "2026-12-20",
             "missed": 0,
-            "total": 12
+            "total": 10
           },
           "last7": {
             "missed": 1,
-            "total": 26
+            "total": 34
           },
           "reason": null,
           "detail": null,
@@ -596,13 +516,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-18",
-            "missed": 2,
-            "total": 12
+            "date": "2026-12-20",
+            "missed": 0,
+            "total": 10
           },
           "last7": {
             "missed": 3,
-            "total": 26
+            "total": 34
           },
           "reason": null,
           "detail": null,
@@ -621,13 +541,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-18",
+            "date": "2026-12-20",
             "missed": 0,
-            "total": 12
+            "total": 10
           },
           "last7": {
             "missed": 1,
-            "total": 26
+            "total": 34
           },
           "reason": null,
           "detail": null,
@@ -646,13 +566,13 @@
           "since": null,
           "streakDays": 0,
           "latestDay": {
-            "date": "2026-12-18",
+            "date": "2026-12-20",
             "missed": 0,
-            "total": 12
+            "total": 10
           },
           "last7": {
             "missed": 1,
-            "total": 26
+            "total": 34
           },
           "reason": null,
           "detail": null,

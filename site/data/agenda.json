@@ -1,83 +1,72 @@
 {
-  "generatedAt": "2026-12-19T15:45:43.189Z",
-  "reportDate": "2026-12-19",
-  "recordIssueDate": "2026-12-17",
+  "generatedAt": "2026-12-20T15:46:49.823Z",
+  "reportDate": "2026-12-20",
+  "recordIssueDate": "2026-12-18",
   "available": true,
-  "headline": "Senate overrides presidential veto on Epstein Files Transparency Act II, 98-1—veto-proof bipartisan majesty!",
+  "headline": "Senate passes massive farm bill 88-9 and confirms four judges as year-end session roars toward finish!",
   "chambers": {
     "senate": {
-      "nextMeeting": "Friday, December 18 at 10:00 AM",
-      "lastSessionSummary": "The Senate spent Thursday advancing agricultural reform through H.R. 11270, with a 92-7 cloture vote clearing the way for debate. Meanwhile, the chamber made history by overwhelming the President with a 98-1 veto override on the Epstein Files Transparency Act II, sending it into law as Public Law 119-164.",
+      "nextMeeting": "Saturday, December 19 at 9:00 AM",
+      "lastSessionSummary": "The Senate passed the Farm, Food, and National Security Act (H.R. 11270) by overwhelming 88-9 vote, reforming agricultural programs through fiscal year 2031. Four federal district judge nominations were confirmed with narrow 49-50 vote margins, and the chamber also cleared major bills on NASA authorization, pharmaceutical pricing oversight, and multiple other measures including post office designations and conservation projects.",
       "onTheFloor": [
         {
           "measure": "H.R. 11270",
-          "title": "Farm, Food, and National Security Act—reform and continuation of USDA agricultural programs through fiscal 2031",
-          "status": "cloture invoked 92-7, debate continues Friday"
+          "title": "Farm, Food, and National Security Act—reform and continuation of USDA agricultural programs through 2031",
+          "status": "passed 88-9"
         },
         {
-          "measure": "H.R. 2290",
-          "title": "World War II Women's Memorial Location Act—authorize memorial on the National Mall",
-          "status": "House amendments pending, cloture motion filed"
+          "measure": "H.R. 7273",
+          "title": "NASA Authorization Act—reauthorization of the National Aeronautics and Space Administration",
+          "status": "passed"
         },
         {
-          "measure": "H.R. 185",
-          "title": "Epstein Files Transparency Act II—strengthen enforcement of Epstein files disclosure",
-          "status": "passed via veto override, 98-1 (became Public Law 119-164)"
+          "measure": "S. 6084",
+          "title": "Space Ready Let's Go Act—NASA pilot program for common use infrastructure projects at NASA Centers",
+          "status": "passed"
         },
         {
-          "measure": "S. 1924",
-          "title": "Improving Mental Health Access for Students Act—add suicide prevention resources to school ID cards",
-          "status": "passed with Kennedy substitute amendment"
+          "measure": "S. 527",
+          "title": "Prescription Pricing for the People Act—FTC study of pharmaceutical intermediaries role in supply chain",
+          "status": "passed"
         },
         {
-          "measure": "S. 1784",
-          "title": "MAPS Act—establish federal medicine supply chain monitoring and risk assessment system",
-          "status": "passed with Johnson substitute amendment"
+          "measure": "S. 1052",
+          "title": "John D. Dingell Jr. Conservation, Management, and Recreation Act—reauthorization of Volcano Early Warning System",
+          "status": "passed"
         },
         {
-          "measure": "H.R. 6685",
-          "title": "Multiemployer Plan Participants—exempt certain workers from automatic enrollment requirements",
-          "status": "passed after committee discharge"
+          "measure": "S. 1787",
+          "title": "Dolores River National Conservation Area and Special Management Area Act—protects private water rights in Colorado",
+          "status": "passed"
         },
         {
-          "measure": "H.R. 6703",
-          "title": "Lower Health Care Premiums for All Americans Act—improve affordable health insurance access",
-          "status": "Senate concurred in House amendments"
+          "measure": "Joseph Patrick Falvey nomination",
+          "title": "United States District Judge for Northern District of Indiana",
+          "status": "confirmed 49-41"
+        },
+        {
+          "measure": "Eric James Hamilton nomination",
+          "title": "United States District Judge for District of Nebraska",
+          "status": "confirmed 49-45"
         }
       ]
     },
     "house": {
       "nextMeeting": "Monday, December 21 at 9:00 AM",
-      "lastSessionSummary": "The House voted decisively to override the President's veto on H.R. 185 with a 415-5 margin, far surpassing the two-thirds threshold. The chamber also approved the Senate's amendments to the Connected Vehicle Security Act on a 405-7 vote with one present.",
-      "onTheFloor": [
-        {
-          "measure": "H.R. 185",
-          "title": "Responsible Legislating Act / Epstein Files Transparency Act II—strengthen enforcement of Epstein files disclosure",
-          "status": "veto overridden 415-5 (Roll No. 379)"
-        },
-        {
-          "measure": "H.R. 8730",
-          "title": "Connected Vehicle Security Act—prohibit importation and sale of connected vehicles linked to foreign adversaries",
-          "status": "Senate amendments concurred in, 405-7 with 1 present (Roll No. 380)"
-        },
-        {
-          "measure": "H.R. 9606",
-          "title": "Secretary of Health and Human Services oversight of child care access for low-income parents in postsecondary education",
-          "status": "reported with amendment (H. Rept. 119-939)"
-        }
-      ]
+      "lastSessionSummary": "The House was not in session on December 18, 2026. The chamber will reconvene Monday morning to consider measures under suspension of the Rules.",
+      "onTheFloor": []
     }
   },
   "committees": [
     {
       "chamber": "senate",
-      "committee": "Committee on Banking, Housing, and Urban Affairs",
-      "topic": "U.S. export controls—oversight hearing with Commerce Secretary Howard Lutnick"
+      "committee": "Appropriations Subcommittee on Commerce, Justice, Science, and Related Agencies",
+      "topic": "Review of the Center for Advancing Innovation and Standards for Super Intelligence (hearing concluded December 17)"
     },
     {
-      "chamber": "senate",
-      "committee": "Committee on Foreign Relations",
-      "topic": "Greenland and the Arctic—closed briefing on regional developments and U.S. policy"
+      "chamber": "joint",
+      "committee": "Commission on Security and Cooperation in Europe",
+      "topic": "Another winter of Russian terror in Ukraine (hearing concluded December 17)"
     }
   ]
 }
