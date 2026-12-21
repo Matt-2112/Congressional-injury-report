@@ -1,72 +1,56 @@
 {
-  "generatedAt": "2026-12-20T15:46:49.823Z",
-  "reportDate": "2026-12-20",
-  "recordIssueDate": "2026-12-18",
+  "generatedAt": "2026-12-21T19:53:57.016Z",
+  "reportDate": "2026-12-21",
+  "recordIssueDate": "2026-12-19",
   "available": true,
-  "headline": "Senate passes massive farm bill 88-9 and confirms four judges as year-end session roars toward finish!",
+  "headline": "Senate clears the decks with bipartisan passage of college sports rights protection—71 to 27!",
   "chambers": {
     "senate": {
-      "nextMeeting": "Saturday, December 19 at 9:00 AM",
-      "lastSessionSummary": "The Senate passed the Farm, Food, and National Security Act (H.R. 11270) by overwhelming 88-9 vote, reforming agricultural programs through fiscal year 2031. Four federal district judge nominations were confirmed with narrow 49-50 vote margins, and the chamber also cleared major bills on NASA authorization, pharmaceutical pricing oversight, and multiple other measures including post office designations and conservation projects.",
+      "nextMeeting": "Monday, December 21 at 10:00 AM (pro forma session)",
+      "lastSessionSummary": "The Senate concluded a busy Saturday session by passing the Protect College Sports Act in a 71-27 vote, cementing protections for athlete name, image, and likeness rights. Lawmakers also cleared numerous technical corrections to U.S. Code and infrastructure measures, while confirming two federal judges and rejecting a cloture motion on the National Defense Authorization Act.",
       "onTheFloor": [
         {
-          "measure": "H.R. 11270",
-          "title": "Farm, Food, and National Security Act—reform and continuation of USDA agricultural programs through 2031",
-          "status": "passed 88-9"
+          "measure": "S. 4668",
+          "title": "Protect College Sports Act—protect athlete name, image, and likeness rights and promote fair competition",
+          "status": "passed 71-27"
         },
         {
-          "measure": "H.R. 7273",
-          "title": "NASA Authorization Act—reauthorization of the National Aeronautics and Space Administration",
+          "measure": "S. 1874",
+          "title": "Title VIII Nursing Workforce Reauthorization Act—reauthorize nursing workforce development programs",
           "status": "passed"
         },
         {
-          "measure": "S. 6084",
-          "title": "Space Ready Let's Go Act—NASA pilot program for common use infrastructure projects at NASA Centers",
+          "measure": "S. 1316",
+          "title": "Strong Communities Act—allow COPS grant funds for law enforcement recruits attending academies",
           "status": "passed"
         },
         {
-          "measure": "S. 527",
-          "title": "Prescription Pricing for the People Act—FTC study of pharmaceutical intermediaries role in supply chain",
+          "measure": "H.R. 11424",
+          "title": "Sam Graves Water Resources Development Act—improve U.S. rivers, harbors, and water resources",
           "status": "passed"
         },
         {
-          "measure": "S. 1052",
-          "title": "John D. Dingell Jr. Conservation, Management, and Recreation Act—reauthorization of Volcano Early Warning System",
+          "measure": "S. 6088",
+          "title": "Export Controls Modernization Act—require licenses for exports of certain integrated circuits",
           "status": "passed"
         },
         {
-          "measure": "S. 1787",
-          "title": "Dolores River National Conservation Area and Special Management Area Act—protects private water rights in Colorado",
+          "measure": "S. 2019",
+          "title": "TRAPS Act—establish task force for recognizing and averting payment scams",
           "status": "passed"
         },
         {
-          "measure": "Joseph Patrick Falvey nomination",
-          "title": "United States District Judge for Northern District of Indiana",
-          "status": "confirmed 49-41"
-        },
-        {
-          "measure": "Eric James Hamilton nomination",
-          "title": "United States District Judge for District of Nebraska",
-          "status": "confirmed 49-45"
+          "measure": "S. 4784",
+          "title": "National Defense Authorization Act for FY 2027—authorize defense appropriations and military personnel strengths",
+          "status": "cloture motion rejected 56-42"
         }
       ]
     },
     "house": {
       "nextMeeting": "Monday, December 21 at 9:00 AM",
-      "lastSessionSummary": "The House was not in session on December 18, 2026. The chamber will reconvene Monday morning to consider measures under suspension of the Rules.",
+      "lastSessionSummary": "The House did not meet on Saturday, December 19. The chamber is scheduled to reconvene on Monday to consider measures under suspension of the Rules.",
       "onTheFloor": []
     }
   },
-  "committees": [
-    {
-      "chamber": "senate",
-      "committee": "Appropriations Subcommittee on Commerce, Justice, Science, and Related Agencies",
-      "topic": "Review of the Center for Advancing Innovation and Standards for Super Intelligence (hearing concluded December 17)"
-    },
-    {
-      "chamber": "joint",
-      "committee": "Commission on Security and Cooperation in Europe",
-      "topic": "Another winter of Russian terror in Ukraine (hearing concluded December 17)"
-    }
-  ]
+  "committees": []
 }
