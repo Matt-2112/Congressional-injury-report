@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-12-21T19:53:57.016Z",
-  "reportDate": "2026-12-21",
+  "generatedAt": "2026-12-22T17:43:02.857Z",
+  "reportDate": "2026-12-22",
   "recordIssueDate": "2026-12-19",
   "available": true,
-  "headline": "Senate clears the decks with bipartisan passage of college sports rights protection—71 to 27!",
+  "headline": "Senate powers through the final stretch with college sports protections and nursing workforce bills, while the House takes a weekend breather!",
   "chambers": {
     "senate": {
       "nextMeeting": "Monday, December 21 at 10:00 AM (pro forma session)",
-      "lastSessionSummary": "The Senate concluded a busy Saturday session by passing the Protect College Sports Act in a 71-27 vote, cementing protections for athlete name, image, and likeness rights. Lawmakers also cleared numerous technical corrections to U.S. Code and infrastructure measures, while confirming two federal judges and rejecting a cloture motion on the National Defense Authorization Act.",
+      "lastSessionSummary": "The Senate on Saturday, December 19 wrapped up several major bills and nominations, most notably passing the Protect College Sports Act to protect student-athlete NIL rights on a 71-27 vote, and confirming two federal district judges. The chamber also cleared multiple technical housekeeping measures and memorials before beginning its pro forma session schedule leading into the new year.",
       "onTheFloor": [
         {
           "measure": "S. 4668",
-          "title": "Protect College Sports Act—protect athlete name, image, and likeness rights and promote fair competition",
-          "status": "passed 71-27"
+          "title": "Protect College Sports Act",
+          "status": "passed 71-27 in final concurrence vote"
         },
         {
           "measure": "S. 1874",
-          "title": "Title VIII Nursing Workforce Reauthorization Act—reauthorize nursing workforce development programs",
+          "title": "Title VIII Nursing Workforce Reauthorization Act",
           "status": "passed"
         },
         {
           "measure": "S. 1316",
-          "title": "Strong Communities Act—allow COPS grant funds for law enforcement recruits attending academies",
+          "title": "Strong Communities Act",
           "status": "passed"
         },
         {
           "measure": "H.R. 11424",
-          "title": "Sam Graves Water Resources Development Act—improve U.S. rivers, harbors, and water resources",
+          "title": "Sam Graves Water Resources Development Act",
           "status": "passed"
         },
         {
           "measure": "S. 6088",
-          "title": "Export Controls Modernization Act—require licenses for exports of certain integrated circuits",
+          "title": "Export Controls Modernization Act",
           "status": "passed"
         },
         {
           "measure": "S. 2019",
-          "title": "TRAPS Act—establish task force for recognizing and averting payment scams",
+          "title": "TRAPS Act - Task Force for Recognizing and Averting Payment Scams",
           "status": "passed"
         },
         {
           "measure": "S. 4784",
-          "title": "National Defense Authorization Act for FY 2027—authorize defense appropriations and military personnel strengths",
-          "status": "cloture motion rejected 56-42"
+          "title": "National Defense Authorization Act for Fiscal Year 2027",
+          "status": "motion to proceed rejected 56-42, cloture vote failed"
         }
       ]
     },
     "house": {
       "nextMeeting": "Monday, December 21 at 9:00 AM",
-      "lastSessionSummary": "The House did not meet on Saturday, December 19. The chamber is scheduled to reconvene on Monday to consider measures under suspension of the Rules.",
+      "lastSessionSummary": "The House did not meet on Saturday, December 19 and was not in session. The chamber is scheduled to return Monday with consideration of measures under suspension of the rules.",
       "onTheFloor": []
     }
   },
