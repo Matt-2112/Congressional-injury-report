@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T17:43:02.818Z",
-  "reportDate": "2026-12-22",
+  "generatedAt": "2026-12-23T17:22:04.950Z",
+  "reportDate": "2026-12-23",
   "chambers": {
     "senate": {
       "latestVoteDay": "2026-12-20",
@@ -594,8 +594,8 @@
         "2026-12-08",
         "2026-12-03"
       ],
-      "totalMembers": 433,
-      "activeCount": 336,
+      "totalMembers": 431,
+      "activeCount": 335,
       "closeCalls": [
         {
           "id": "house-2026-381",
@@ -798,12 +798,6 @@
               "state": "OK"
             },
             {
-              "bioguide": "B000825",
-              "last": "Boebert",
-              "party": "R",
-              "state": "CO"
-            },
-            {
               "bioguide": "C001110",
               "last": "Correa",
               "party": "D",
@@ -836,6 +830,12 @@
             {
               "bioguide": "D000032",
               "last": "Donalds",
+              "party": "R",
+              "state": "FL"
+            },
+            {
+              "bioguide": "D000628",
+              "last": "Dunn",
               "party": "R",
               "state": "FL"
             }
@@ -976,7 +976,7 @@
             "total": 28
           },
           "reason": "flight delayed",
-          "detail": "Mr. Barr's flight to Reagan National Airport was delayed an hour on December 14, 2026, causing him to miss night votes.",
+          "detail": "Mr. Barr's flight to Reagan National Airport was delayed an hour on December 14, 2026, causing him to miss the night vote series.",
           "reasonSource": "Congressional Record 2026-12-16"
         },
         {
@@ -2750,9 +2750,9 @@
             "missed": 3,
             "total": 28
           },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
+          "reason": "unable to be present",
+          "detail": "Ms. Sewell was unable to be present for Roll Call No. 381, 382, and 383 on December 21, 2026.",
+          "reasonSource": "Congressional Record 2026-12-21"
         },
         {
           "bioguide": "S000510",
@@ -2950,9 +2950,9 @@
             "missed": 5,
             "total": 28
           },
-          "reason": "absent",
-          "detail": "Ms. Tlaib was absent and not recorded for Roll Call Nos. 356 and 357.",
-          "reasonSource": "Congressional Record 2026-12-15"
+          "reason": null,
+          "detail": null,
+          "reasonSource": null
         },
         {
           "bioguide": "V000130",
@@ -3050,7 +3050,7 @@
             "missed": 5,
             "total": 28
           },
-          "reason": "flight arrived late",
+          "reason": "unavoidable circumstances, plane delayed",
           "detail": "Ms. Waters' plane arrived late on December 14, 2026, causing her to miss two votes.",
           "reasonSource": "Congressional Record 2026-12-17"
         },
@@ -3201,8 +3201,8 @@
             "total": 28
           },
           "reason": "unable to vote",
-          "detail": "Mrs. Bice was unable to vote on December 16, 2026, missing multiple roll calls.",
-          "reasonSource": "Congressional Record 2026-12-17"
+          "detail": "Mrs. Bice was unable to vote on December 16, 2026.",
+          "reasonSource": "Congressional Record 2026-12-16"
         },
         {
           "bioguide": "C001110",
@@ -3274,31 +3274,6 @@
           "last7": {
             "missed": 28,
             "total": 28
-          },
-          "reason": null,
-          "detail": null,
-          "reasonSource": null
-        },
-        {
-          "bioguide": "G000585",
-          "name": "Jimmy Gomez",
-          "last": "Gomez",
-          "party": "D",
-          "state": "CA",
-          "district": 34,
-          "chamber": "house",
-          "status": "IR",
-          "note": "missed all votes on 4 straight vote days — no announced return",
-          "since": "2026-11-19",
-          "streakDays": 4,
-          "latestDay": {
-            "date": "2026-12-02",
-            "missed": 5,
-            "total": 5
-          },
-          "last7": {
-            "missed": 11,
-            "total": 11
           },
           "reason": null,
           "detail": null,

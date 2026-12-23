@@ -1,56 +1,62 @@
 {
-  "generatedAt": "2026-12-22T17:43:02.857Z",
-  "reportDate": "2026-12-22",
-  "recordIssueDate": "2026-12-19",
+  "generatedAt": "2026-12-23T17:22:04.995Z",
+  "reportDate": "2026-12-23",
+  "recordIssueDate": "2026-12-21",
   "available": true,
-  "headline": "Senate powers through the final stretch with college sports protections and nursing workforce bills, while the House takes a weekend breather!",
+  "headline": "House passes export controls on advanced chips by overwhelming 331-0 margin while both chambers head home for the holidays!",
   "chambers": {
     "senate": {
-      "nextMeeting": "Monday, December 21 at 10:00 AM (pro forma session)",
-      "lastSessionSummary": "The Senate on Saturday, December 19 wrapped up several major bills and nominations, most notably passing the Protect College Sports Act to protect student-athlete NIL rights on a 71-27 vote, and confirming two federal district judges. The chamber also cleared multiple technical housekeeping measures and memorials before beginning its pro forma session schedule leading into the new year.",
-      "onTheFloor": [
-        {
-          "measure": "S. 4668",
-          "title": "Protect College Sports Act",
-          "status": "passed 71-27 in final concurrence vote"
-        },
-        {
-          "measure": "S. 1874",
-          "title": "Title VIII Nursing Workforce Reauthorization Act",
-          "status": "passed"
-        },
-        {
-          "measure": "S. 1316",
-          "title": "Strong Communities Act",
-          "status": "passed"
-        },
-        {
-          "measure": "H.R. 11424",
-          "title": "Sam Graves Water Resources Development Act",
-          "status": "passed"
-        },
-        {
-          "measure": "S. 6088",
-          "title": "Export Controls Modernization Act",
-          "status": "passed"
-        },
-        {
-          "measure": "S. 2019",
-          "title": "TRAPS Act - Task Force for Recognizing and Averting Payment Scams",
-          "status": "passed"
-        },
-        {
-          "measure": "S. 4784",
-          "title": "National Defense Authorization Act for Fiscal Year 2027",
-          "status": "motion to proceed rejected 56-42, cloture vote failed"
-        }
-      ]
+      "nextMeeting": "Thursday, December 24 at 7:00 AM",
+      "lastSessionSummary": "The Senate held a brief pro forma session on Monday, December 21, lasting just over one minute. No legislative business was conducted as the chamber prepared for the holiday break.",
+      "onTheFloor": []
     },
     "house": {
-      "nextMeeting": "Monday, December 21 at 9:00 AM",
-      "lastSessionSummary": "The House did not meet on Saturday, December 19 and was not in session. The chamber is scheduled to return Monday with consideration of measures under suspension of the rules.",
-      "onTheFloor": []
+      "nextMeeting": "Not in session",
+      "lastSessionSummary": "The House passed 14 bills through suspension of the rules, including major legislation on export controls for advanced semiconductors, weather forecasting improvements, and aviation security. Two measures failed to meet the 2/3 majority threshold needed for suspension passage, including the Clinical Trial Modernization Act and Haiti trade extension.",
+      "onTheFloor": [
+        {
+          "measure": "S. 6088",
+          "title": "Export Controls Modernization Act - requires licenses for exports of certain advanced integrated circuits",
+          "status": "passed 331-0"
+        },
+        {
+          "measure": "S. 3923",
+          "title": "Weather Research and Forecasting Innovation Reauthorization Act - improves NOAA weather research and forecasting",
+          "status": "passed"
+        },
+        {
+          "measure": "H.R. 8770",
+          "title": "Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act - establishes funds for aviation security investments",
+          "status": "passed"
+        },
+        {
+          "measure": "S. 3467",
+          "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act - reauthorizes pool and spa safety protections",
+          "status": "passed"
+        },
+        {
+          "measure": "S. 71",
+          "title": "Baby Changing on Board Act - requires Amtrak to install baby changing tables on passenger rail cars",
+          "status": "passed"
+        },
+        {
+          "measure": "S. 4440",
+          "title": "Clinical Trial Modernization Act - modernizes clinical trials and removes participation barriers",
+          "status": "failed 159-173"
+        },
+        {
+          "measure": "H.R. 6504",
+          "title": "Haiti Economic Lift Program Extension Act - extends duty-free trade treatment for Haiti imports",
+          "status": "failed 182-150"
+        }
+      ]
     }
   },
-  "committees": []
+  "committees": [
+    {
+      "chamber": "house",
+      "committee": "Committee on Science, Space, and Technology",
+      "topic": "The Next Generation of Weather Satellites: Optimizing America's Orbital Architecture - continuation of hearing"
+    }
+  ]
 }
