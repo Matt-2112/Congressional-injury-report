@@ -1,7 +1,7 @@
 {
   "B001282": {
-    "reason": "flight delayed",
-    "detail": "Mr. Barr's flight to Reagan National Airport was delayed an hour on December 14, 2026, causing him to miss the night vote series.",
+    "reason": "flight delay",
+    "detail": "Mr. Barr's flight to Reagan National Airport was delayed an hour on December 14, 2026, causing him to miss the Monday night vote series (Roll Call No. 356 and 357).",
     "onLeave": false,
     "source": "Congressional Record 2026-12-16",
     "date": "2026-12-16"
@@ -14,18 +14,18 @@
     "date": "2026-12-21"
   },
   "W000187": {
-    "reason": "unavoidable circumstances, plane delayed",
-    "detail": "Ms. Waters' plane arrived late on December 14, 2026, causing her to miss two votes.",
+    "reason": "unavoidable circumstances, delayed flight",
+    "detail": "Ms. Waters' plane arrived late on December 14, 2026, causing her to miss two votes (Roll Call No. 356 and 357).",
     "onLeave": false,
     "source": "Congressional Record 2026-12-17",
     "date": "2026-12-17"
   },
   "B000740": {
     "reason": "unable to vote",
-    "detail": "Mrs. Bice was unable to vote on December 16, 2026.",
+    "detail": "Mrs. Bice was unable to vote on December 16, 2026, missing multiple roll calls.",
     "onLeave": false,
-    "source": "Congressional Record 2026-12-16",
-    "date": "2026-12-16"
+    "source": "Congressional Record 2026-12-17",
+    "date": "2026-12-17"
   },
   "C001110": {
     "reason": "necessarily absent",

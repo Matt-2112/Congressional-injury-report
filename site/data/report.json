@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T17:22:04.950Z",
-  "reportDate": "2026-12-23",
+  "generatedAt": "2026-12-24T17:27:39.059Z",
+  "reportDate": "2026-12-24",
   "chambers": {
     "senate": {
       "latestVoteDay": "2026-12-20",
@@ -975,8 +975,8 @@
             "missed": 5,
             "total": 28
           },
-          "reason": "flight delayed",
-          "detail": "Mr. Barr's flight to Reagan National Airport was delayed an hour on December 14, 2026, causing him to miss the night vote series.",
+          "reason": "flight delay",
+          "detail": "Mr. Barr's flight to Reagan National Airport was delayed an hour on December 14, 2026, causing him to miss the Monday night vote series (Roll Call No. 356 and 357).",
           "reasonSource": "Congressional Record 2026-12-16"
         },
         {
@@ -3050,8 +3050,8 @@
             "missed": 5,
             "total": 28
           },
-          "reason": "unavoidable circumstances, plane delayed",
-          "detail": "Ms. Waters' plane arrived late on December 14, 2026, causing her to miss two votes.",
+          "reason": "unavoidable circumstances, delayed flight",
+          "detail": "Ms. Waters' plane arrived late on December 14, 2026, causing her to miss two votes (Roll Call No. 356 and 357).",
           "reasonSource": "Congressional Record 2026-12-17"
         },
         {
@@ -3201,8 +3201,8 @@
             "total": 28
           },
           "reason": "unable to vote",
-          "detail": "Mrs. Bice was unable to vote on December 16, 2026.",
-          "reasonSource": "Congressional Record 2026-12-16"
+          "detail": "Mrs. Bice was unable to vote on December 16, 2026, missing multiple roll calls.",
+          "reasonSource": "Congressional Record 2026-12-17"
         },
         {
           "bioguide": "C001110",

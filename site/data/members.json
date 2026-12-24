@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:22:12.034Z",
+  "generatedAt": "2026-12-24T17:27:49.265Z",
   "sessionYear": 2026,
   "members": [
     {
@@ -4043,8 +4043,8 @@
       "status": {
         "status": "OUT",
         "note": "missed all 3 votes on 2026-12-21",
-        "reason": "unavoidable circumstances, plane delayed",
-        "detail": "Ms. Waters' plane arrived late on December 14, 2026, causing her to miss two votes.",
+        "reason": "unavoidable circumstances, delayed flight",
+        "detail": "Ms. Waters' plane arrived late on December 14, 2026, causing her to miss two votes (Roll Call No. 356 and 357).",
         "since": "2026-12-21",
         "last7": {
           "missed": 5,
@@ -4573,8 +4573,8 @@
       "status": {
         "status": "OUT",
         "note": "missed all 3 votes on 2026-12-21",
-        "reason": "flight delayed",
-        "detail": "Mr. Barr's flight to Reagan National Airport was delayed an hour on December 14, 2026, causing him to miss the night vote series.",
+        "reason": "flight delay",
+        "detail": "Mr. Barr's flight to Reagan National Airport was delayed an hour on December 14, 2026, causing him to miss the Monday night vote series (Roll Call No. 356 and 357).",
         "since": "2026-12-21",
         "last7": {
           "missed": 5,
@@ -8214,7 +8214,7 @@
         "status": "IR",
         "note": "missed all votes on 5 straight vote days — no announced return",
         "reason": "unable to vote",
-        "detail": "Mrs. Bice was unable to vote on December 16, 2026.",
+        "detail": "Mrs. Bice was unable to vote on December 16, 2026, missing multiple roll calls.",
         "since": "2026-12-14",
         "last7": {
           "missed": 28,
