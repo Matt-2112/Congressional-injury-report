@@ -1,10 +1,10 @@
 {
-  "B001282": {
-    "reason": "flight delay",
-    "detail": "Mr. Barr's flight to Reagan National Airport was delayed an hour on December 14, 2026, causing him to miss the Monday night vote series (Roll Call No. 356 and 357).",
+  "S001216": {
+    "reason": "severe weather, flight cancellations",
+    "detail": "Ms. Schrier was unable to travel to Washington, D.C. on December 21, 2026, due to unexpected severe weather in the Pacific Northwest with all timely flights cancelled or delayed.",
     "onLeave": false,
-    "source": "Congressional Record 2026-12-16",
-    "date": "2026-12-16"
+    "source": "Congressional Record 2026-12-24",
+    "date": "2026-12-24"
   },
   "S001185": {
     "reason": "unable to be present",
@@ -14,15 +14,15 @@
     "date": "2026-12-21"
   },
   "W000187": {
-    "reason": "unavoidable circumstances, delayed flight",
-    "detail": "Ms. Waters' plane arrived late on December 14, 2026, causing her to miss two votes (Roll Call No. 356 and 357).",
+    "reason": "late plane arrival",
+    "detail": "Ms. Waters' plane arrived late on December 14, 2026, due to unavoidable circumstances, causing her to miss two votes.",
     "onLeave": false,
     "source": "Congressional Record 2026-12-17",
     "date": "2026-12-17"
   },
   "B000740": {
     "reason": "unable to vote",
-    "detail": "Mrs. Bice was unable to vote on December 16, 2026, missing multiple roll calls.",
+    "detail": "Mrs. Bice was unable to vote on December 16, 2026, but no specific reason was provided.",
     "onLeave": false,
     "source": "Congressional Record 2026-12-17",
     "date": "2026-12-17"

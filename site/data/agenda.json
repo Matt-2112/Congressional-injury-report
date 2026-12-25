@@ -1,67 +1,20 @@
 {
-  "generatedAt": "2026-12-24T17:27:39.111Z",
-  "reportDate": "2026-12-24",
-  "recordIssueDate": "2026-12-21",
+  "generatedAt": "2026-12-25T17:29:23.122Z",
+  "reportDate": "2026-12-25",
+  "recordIssueDate": "2026-12-24",
   "available": true,
-  "headline": "House passes Export Controls Modernization Act 331-0 as Congress heads toward holiday break!",
+  "headline": "Congress takes a holiday breather on Christmas Eve with both chambers in pro forma mode!",
   "chambers": {
     "senate": {
-      "nextMeeting": "Thursday, December 24 at 7:00 AM",
-      "lastSessionSummary": "The Senate met in pro forma session on Monday, December 21, lasting just 38 seconds before adjourning. No legislative business was conducted.",
+      "nextMeeting": "Monday, December 28 at 1:00 PM",
+      "lastSessionSummary": "The Senate convened briefly in pro forma session on Thursday morning at 7:00 a.m., lasting just 25 seconds before adjourning. No business was conducted as members observed the Christmas holiday.",
       "onTheFloor": []
     },
     "house": {
-      "nextMeeting": "Thursday, December 24 at 10:00 AM",
-      "lastSessionSummary": "The House passed 14 bills by suspension of the rules on Monday, including the Export Controls Modernization Act (331-0) and measures on weather forecasting, aviation security, and pool safety. Two measures failed to pass, including the Clinical Trial Modernization Act and Haiti trade extensions.",
-      "onTheFloor": [
-        {
-          "measure": "S. 6088",
-          "title": "Export Controls Modernization Act - requires licenses for exports of certain integrated circuits",
-          "status": "passed 331-0"
-        },
-        {
-          "measure": "S. 3923",
-          "title": "Weather Research and Forecasting Innovation Reauthorization Act - improves NOAA weather research and forecasting",
-          "status": "passed by suspension"
-        },
-        {
-          "measure": "S. 3467",
-          "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act - reauthorizes pool and spa safety standards",
-          "status": "passed by suspension"
-        },
-        {
-          "measure": "S. 71",
-          "title": "Baby Changing on Board Act - requires Amtrak to install changing tables in passenger rail bathrooms",
-          "status": "passed by suspension"
-        },
-        {
-          "measure": "H.R. 8770",
-          "title": "Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act - establishes funds for aviation security investments",
-          "status": "passed by suspension"
-        },
-        {
-          "measure": "S. 282",
-          "title": "Katahdin Woods and Waters National Monument Access Act - provides regional access to Maine national monument",
-          "status": "passed by suspension"
-        },
-        {
-          "measure": "S. 4440",
-          "title": "Clinical Trial Modernization Act - modernizes clinical trials and removes participation barriers",
-          "status": "failed 159-173"
-        },
-        {
-          "measure": "H.R. 6504",
-          "title": "Haiti Economic Lift Program Extension Act - extends duty-free treatment for Haiti imports",
-          "status": "failed 182-150"
-        }
-      ]
+      "nextMeeting": "Monday, December 28 at 10:30 AM",
+      "lastSessionSummary": "The House met for a brief pro forma session on Christmas Eve morning, adjourning after just nine minutes. Representative Boebert's resignation from Colorado's 4th District was recorded, reducing the House to 431 members. Twelve bills and one resolution were introduced during the minimal activity.",
+      "onTheFloor": []
     }
   },
-  "committees": [
-    {
-      "chamber": "house",
-      "committee": "Committee on Science, Space, and Technology",
-      "topic": "The Next Generation of Weather Satellites: Optimizing America's Orbital Architecture (continuation hearing)"
-    }
-  ]
+  "committees": []
 }
