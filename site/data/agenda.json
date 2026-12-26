@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-25T17:29:23.122Z",
-  "reportDate": "2026-12-25",
+  "generatedAt": "2026-12-26T16:32:41.148Z",
+  "reportDate": "2026-12-26",
   "recordIssueDate": "2026-12-24",
   "available": true,
-  "headline": "Congress takes a holiday breather on Christmas Eve with both chambers in pro forma mode!",
+  "headline": "Congress takes a holiday breather with both chambers in minimal session on Christmas Eve!",
   "chambers": {
     "senate": {
       "nextMeeting": "Monday, December 28 at 1:00 PM",
-      "lastSessionSummary": "The Senate convened briefly in pro forma session on Thursday morning at 7:00 a.m., lasting just 25 seconds before adjourning. No business was conducted as members observed the Christmas holiday.",
+      "lastSessionSummary": "The Senate convened in pro forma session for just 25 seconds on Christmas Eve morning before adjourning until Monday. No legislative business was conducted.",
       "onTheFloor": []
     },
     "house": {
       "nextMeeting": "Monday, December 28 at 10:30 AM",
-      "lastSessionSummary": "The House met for a brief pro forma session on Christmas Eve morning, adjourning after just nine minutes. Representative Boebert's resignation from Colorado's 4th District was recorded, reducing the House to 431 members. Twelve bills and one resolution were introduced during the minimal activity.",
+      "lastSessionSummary": "The House met briefly in administrative session on Christmas Eve, introducing 12 bills and one resolution. Representative Boebert's resignation from Colorado's Fourth District was noted, reducing the House to 431 members.",
       "onTheFloor": []
     }
   },
