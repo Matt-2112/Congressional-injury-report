@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-26T16:32:41.148Z",
-  "reportDate": "2026-12-26",
+  "generatedAt": "2026-12-27T17:22:58.042Z",
+  "reportDate": "2026-12-27",
   "recordIssueDate": "2026-12-24",
   "available": true,
-  "headline": "Congress takes a holiday breather with both chambers in minimal session on Christmas Eve!",
+  "headline": "Congress takes a holiday breather with minimal floor action on Christmas Eve!",
   "chambers": {
     "senate": {
       "nextMeeting": "Monday, December 28 at 1:00 PM",
-      "lastSessionSummary": "The Senate convened in pro forma session for just 25 seconds on Christmas Eve morning before adjourning until Monday. No legislative business was conducted.",
+      "lastSessionSummary": "The Senate held a brief pro forma session on Thursday morning, meeting at 7:00 a.m. and adjourning within 25 seconds. No legislative business was conducted as Congress observes the Christmas holiday.",
       "onTheFloor": []
     },
     "house": {
       "nextMeeting": "Monday, December 28 at 10:30 AM",
-      "lastSessionSummary": "The House met briefly in administrative session on Christmas Eve, introducing 12 bills and one resolution. Representative Boebert's resignation from Colorado's Fourth District was noted, reducing the House to 431 members.",
+      "lastSessionSummary": "The House convened for a minimal nine-minute session on Christmas Eve, processing routine housekeeping matters including Representative Lauren Boebert's resignation from Colorado's Fourth District, effective December 21. The whole number of the House is now 431 members, and 12 new bills plus one resolution were introduced.",
       "onTheFloor": []
     }
   },

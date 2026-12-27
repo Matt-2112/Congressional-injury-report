@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:32:44.540Z",
+  "generatedAt": "2026-12-27T17:23:04.777Z",
   "sessionYear": 2026,
   "members": [
     {
@@ -4043,8 +4043,8 @@
       "status": {
         "status": "OUT",
         "note": "missed all 3 votes on 2026-12-21",
-        "reason": "unavoidable circumstances, late arrival",
-        "detail": "Ms. Waters' plane arrived late on December 14, 2026, causing her to miss two votes.",
+        "reason": "late plane arrival",
+        "detail": "Plane arrived late on December 14, 2026 due to unavoidable circumstances, causing her to miss two votes.",
         "since": "2026-12-21",
         "last7": {
           "missed": 5,
@@ -7323,8 +7323,8 @@
       "status": {
         "status": "OUT",
         "note": "missed all 3 votes on 2026-12-21",
-        "reason": "severe weather, flight delays",
-        "detail": "Ms. Schrier was unable to travel to Washington, D.C. on December 21, 2026, due to unexpected severe weather in the Pacific Northwest with all timely flights cancelled or delayed.",
+        "reason": "severe weather, flight cancellations",
+        "detail": "Unable to travel to Washington, D.C. on December 21, 2026 due to unexpected severe weather in the Pacific Northwest with all timely flights cancelled or delayed.",
         "since": "2026-12-21",
         "last7": {
           "missed": 3,
@@ -8213,8 +8213,8 @@
       "status": {
         "status": "IR",
         "note": "missed all votes on 5 straight vote days — no announced return",
-        "reason": "absent, reason not stated",
-        "detail": "Mrs. Bice was unable to vote on December 16, 2026, but provided no explanation for the absence.",
+        "reason": "unable to vote",
+        "detail": "Was unable to vote on December 16, 2026 but provided no reason for absence.",
         "since": "2026-12-14",
         "last7": {
           "missed": 28,

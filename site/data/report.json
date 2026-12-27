@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T16:32:41.106Z",
-  "reportDate": "2026-12-26",
+  "generatedAt": "2026-12-27T17:22:57.988Z",
+  "reportDate": "2026-12-27",
   "chambers": {
     "senate": {
       "latestVoteDay": "2026-12-20",
@@ -2725,8 +2725,8 @@
             "missed": 3,
             "total": 28
           },
-          "reason": "severe weather, flight delays",
-          "detail": "Ms. Schrier was unable to travel to Washington, D.C. on December 21, 2026, due to unexpected severe weather in the Pacific Northwest with all timely flights cancelled or delayed.",
+          "reason": "severe weather, flight cancellations",
+          "detail": "Unable to travel to Washington, D.C. on December 21, 2026 due to unexpected severe weather in the Pacific Northwest with all timely flights cancelled or delayed.",
           "reasonSource": "Congressional Record 2026-12-24"
         },
         {
@@ -3050,8 +3050,8 @@
             "missed": 5,
             "total": 28
           },
-          "reason": "unavoidable circumstances, late arrival",
-          "detail": "Ms. Waters' plane arrived late on December 14, 2026, causing her to miss two votes.",
+          "reason": "late plane arrival",
+          "detail": "Plane arrived late on December 14, 2026 due to unavoidable circumstances, causing her to miss two votes.",
           "reasonSource": "Congressional Record 2026-12-17"
         },
         {
@@ -3200,8 +3200,8 @@
             "missed": 28,
             "total": 28
           },
-          "reason": "absent, reason not stated",
-          "detail": "Mrs. Bice was unable to vote on December 16, 2026, but provided no explanation for the absence.",
+          "reason": "unable to vote",
+          "detail": "Was unable to vote on December 16, 2026 but provided no reason for absence.",
           "reasonSource": "Congressional Record 2026-12-17"
         },
         {
